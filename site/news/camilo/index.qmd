@@ -2,7 +2,10 @@
 title: Welcome, Camilo!
 date: '2023-05-22'
 description: Camilo Parada-Rojas joins the Chang and Grunwald labs.
+image: featured.jpg
 ---
 We warmly welcome postdoc Camilo Parada-Rojas to the Grunwald and Chang labs. He will use a range of comparative and population genomic tools to understand Phytophthora emergence. Currently, he is busy sequencing genomes using Oxford nanopore. 
 
 Camilo graduated with a PhD from @QuesadaLabNCSU.
+
+![Camilo Parada-Rojas.](featured.jpg){width=260}
