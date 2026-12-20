@@ -3,6 +3,110 @@ title: "Software, databases & resources"
 subtitle: "Open-source tools from the lab — free to use, with tutorials. Source code on [GitHub](https://github.com/grunwaldlab); data and code on [OSF](https://osf.io/qg3sc/)."
 ---
 
+## Interactive visualization
+
+Our JavaScript widgets run in any web browser and power the R and Python packages below. Both demos are live: zoom, pan, recolor by metadata, collapse clades, and export SVG or PNG from the widget menu.
+
+::: widget-demo
+::: widget-head
+<div>
+<div class="tool-head"><h3>heat-tree</h3><span class="lang js">JavaScript</span></div>
+
+Interactive phylogenetic and taxonomic trees with metadata mapped to color, size and labels; circular or rectangular layouts.
+
+<div class="links">[Documentation](https://grunwaldlab.github.io/heat-tree/) [GitHub](https://github.com/grunwaldlab/heat-tree) [R package](https://grunwaldlab.github.io/heattree/) [Python package](https://grunwaldlab.github.io/heattree_py/) [Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC)</div>
+</div>
+:::
+
+```{=html}
+<div id="demo-heattree" class="widget-stage" data-widget="heattree" aria-label="Interactive phylogenetic tree demo"><div class="widget-loading">Loading interactive tree…</div></div>
+```
+
+[Example data: MLSA tree of 86 *Agrobacterium* and *Rhizobium* strains colored by host type, from Weisberg et al. 2020, *Science* 368:eaba5256.]{.widget-credit}
+:::
+
+::: widget-demo
+::: widget-head
+<div>
+<div class="tool-head"><h3>msnwidget</h3><span class="lang js">JavaScript</span></div>
+
+Interactive minimum spanning networks from aligned FASTA, VCF or distance data, with metadata coloring, grouping, clustering and SVG/PNG/PDF export.
+
+<div class="links">[GitHub](https://github.com/grunwaldlab/msnwidget) [R package](https://github.com/grunwaldlab/msnwidgetR) [Python package](https://github.com/grunwaldlab/msnwidget_py)</div>
+</div>
+:::
+
+```{=html}
+<div id="demo-msn" class="widget-stage" data-widget="msn" aria-label="Interactive minimum spanning network demo"><div class="widget-loading">Loading interactive network…</div></div>
+```
+
+[Example data: GBS genotypes of 94 *Phytophthora rubi* isolates (615 variants) colored by state, from Tabima et al. 2018, *MPMI* 31:614–622. Edge weights count differing genotype calls.]{.widget-credit}
+:::
+
+```{=html}
+<link rel="stylesheet" href="widgets/msnwidget.css">
+<script>
+(() => {
+  const load = src => new Promise((ok, fail) => {
+    const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fail;
+    document.head.appendChild(s);
+  });
+  const fail = (el, err) => { el.innerHTML = '<div class="widget-loading">The demo could not load.</div>'; console.error(err); };
+
+  async function startHeatTree(el) {
+    await load("widgets/heat-tree.iife.min.js");
+    const [tree, meta] = await Promise.all([
+      fetch("widgets/data/weisberg_2020_mlsa.tre").then(r => r.text()),
+      fetch("widgets/data/weisberg_2020_metadata.tsv").then(r => r.text()),
+    ]);
+    el.innerHTML = "";
+    HeatTree.heatTree("#demo-heattree", [{
+      name: "Weisberg et al. 2020 MLSA",
+      tree: tree,
+      metadata: [{ name: "Strain metadata", data: meta }],
+      aesthetics: { tipLabelColor: "host_type" },
+    }], { layout: "circular", autoZoom: "Both", manualZoomAndPanEnabled: true });
+  }
+
+  async function startMsn(el) {
+    await load("widgets/msnwidget.iife.min.js");
+    const [vcfRes, metaRes] = await Promise.all([
+      fetch("widgets/data/prubi_gbs.vcf.gz.bin"),
+      fetch("widgets/data/population_data.gbs.txt"),
+    ]);
+    const bytes = new Uint8Array(await vcfRes.arrayBuffer());
+    const vcfInput = bytes[0] === 0x1f && bytes[1] === 0x8b
+      ? { compressedVcf: bytes, compressedFormat: "vcf.gz" }
+      : { vcf: new TextDecoder().decode(bytes) };
+    el.innerHTML = "";
+    const w = window.msnwidget.msnWidget(el, {
+      name: "Phytophthora rubi GBS (Tabima et al. 2018)",
+      ...vcfInput,
+      metadata: await metaRes.text(),
+      metadataIdColumn: "AccessID",
+    }, {
+      colorBy: "State",
+      measure: { mode: "count", title: "Different genotype calls", unit: "genotype calls" },
+    });
+    await w.ready;
+    setTimeout(() => { try { w.fit(); } catch (e) {} }, 2500);
+  }
+
+  const starters = { heattree: startHeatTree, msn: startMsn };
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      io.unobserve(e.target);
+      starters[e.target.dataset.widget](e.target).catch(err => fail(e.target, err));
+    }
+  }, { rootMargin: "300px" });
+  document.querySelectorAll(".widget-stage").forEach(el => io.observe(el));
+})();
+</script>
+```
+
+## Packages & pipelines
+
 ::: card-grid
 
 ::: {.tool-card .featured}
@@ -16,6 +120,22 @@ A population genomic pipeline for pathogen identification, variant detection and
 <div class="links">[Pipeline docs](https://nf-co.re/pathogensurveillance) [GitHub](https://github.com/nf-core/pathogensurveillance) [Preprint](https://doi.org/10.1101/2025.10.31.685798)</div>
 <div class="badges">![](https://img.shields.io/github/v/release/nf-core/pathogensurveillance) ![](https://img.shields.io/github/stars/nf-core/pathogensurveillance?style=social)</div>
 </div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>heat-tree</h3><span class="lang js">JavaScript</span></div>
+
+The browser library behind `heattree` and `heattree_py`: interactive, embeddable phylogenetic trees. Try it above.
+
+<div class="links">[Docs](https://grunwaldlab.github.io/heat-tree/) [GitHub](https://github.com/grunwaldlab/heat-tree) [Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>msnwidget</h3><span class="lang js">JavaScript</span></div>
+
+Interactive minimum spanning networks for genomic data, with R and Python wrappers. Try it above.
+
+<div class="links">[GitHub](https://github.com/grunwaldlab/msnwidget) [R](https://github.com/grunwaldlab/msnwidgetR) [Python](https://github.com/grunwaldlab/msnwidget_py)</div>
 :::
 
 ::: tool-card

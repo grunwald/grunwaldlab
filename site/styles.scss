@@ -98,6 +98,7 @@ code { color: $rust; background: rgba($rust, .07); }
     padding: .2rem .55rem; border-radius: 999px; background: rgba($leaf,.2); color: $moss; }
   .lang.py { background: rgba(#3776ab,.12); color: #2b5b85; }
   .lang.nf { background: rgba(#24b064,.14); color: #1b7a46; }
+  .lang.js { background: rgba(#e8b400,.18); color: #7a5d00; }
   .lang.web { background: rgba($rust,.12); color: $rust; }
   p { color: $muted; font-size: .95rem; margin: .6rem 0 .9rem; flex-grow: 1; }
   .links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .88rem; font-weight: 600;
@@ -153,3 +154,18 @@ table.alumni { font-size: .95rem; td:first-child { font-weight: 600; white-space
 .nav-footer { font-size: .9rem; a { color: #f3d3bd; } img { background: #fff; border-radius: 8px; padding: 4px; margin: 0 .3rem; } }
 .quarto-listing .card { border-radius: 14px; border-color: rgba($forest,.09); }
 .listing-title, .card-title { font-family: $headings-font-family; }
+
+/* ---------- Live widget demos ---------- */
+.widget-demo { background: #fff; border: 1px solid rgba($forest,.09); border-radius: 16px; padding: 1.3rem 1.4rem 1rem; margin: 1.4rem 0 2rem;
+  h3 { font-family: $font-family-monospace; font-size: 1.05rem; margin: 0; color: $forest; }
+  .tool-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+  .lang { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+    padding: .2rem .55rem; border-radius: 999px; }
+  .widget-head p { color: $muted; font-size: .95rem; margin: .5rem 0 .6rem; }
+  .links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .88rem; font-weight: 600; a { text-decoration: none; } }
+}
+.widget-stage { width: 100%; height: 600px; margin-top: 1rem; border-radius: 12px; border: 1px solid rgba($forest,.08); background: #fbfcfa; overflow: hidden; position: relative;
+  @media (max-width: 700px) { height: 480px; } }
+.widget-loading { position: absolute; inset: 0; display: grid; place-items: center; color: $muted; font-size: .95rem; }
+.widget-credit { display: block; font-size: .82rem; color: $muted; margin-top: .6rem; }
+.lang.js { background: rgba(#e8b400,.18); color: #7a5d00; }
