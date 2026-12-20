@@ -1,0 +1,43 @@
+# Weekly check for new papers in OpenAlex (linked by ORCID 0000-0003-1656-7602).
+# New entries are added to site/data/lab-biblio.bib and proposed as a pull request,
+# so you can review (or fix) them before they appear on the website.
+name: Update publications from OpenAlex
+on:
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays, 7:17 am Pacific
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Look for new publications
+        working-directory: site
+        env:
+          OPENALEX_MAILTO: ${{ vars.OPENALEX_MAILTO }}
+        run: python3 scripts/update_from_openalex.py
+      - name: Read summary
+        id: summary
+        run: |
+          if [ -f site/new-publications.md ]; then
+            { echo "body<<EOF"; cat site/new-publications.md; echo "EOF"; } >> "$GITHUB_OUTPUT"
+            rm site/new-publications.md
+          fi
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/new-publications
+          commit-message: "Add new publications from OpenAlex"
+          title: "New publications found"
+          body: |
+            ${{ steps.summary.outputs.body }}
+
+            Review the new entries at the top of `site/data/lab-biblio.bib` (marked "Added automatically from OpenAlex"), fix anything that looks off, then merge.
+          add-paths: site/data/lab-biblio.bib
+          delete-branch: true

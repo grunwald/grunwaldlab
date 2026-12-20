@@ -140,7 +140,7 @@ def main():
             title = re.sub(r"\\textit|\\emph|\\it\b", "", title).strip()
             journal = clean(e.get("container-title"))
             vol = e.get("volume", "")
-            page = clean(e.get("page", "")).replace("--", "–")
+            page = re.sub(r"(?<=\d)\s*[-–]+\s*(?=\d)", "–", clean(e.get("page", "")))
             ref = f"{fmt_authors(e.get('author', []))} {y}. {title}. "
             if journal:
                 ref += f"*{journal}*"
