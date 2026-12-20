@@ -74,7 +74,7 @@ Comparative and evolutionary genomics of *Phytophthora*, from the Mexican origin
 :::
 
 ::: theme-card
-![](images/heat-tree.png){alt="Heat-trees made with the metacoder R package"}
+![](images/heat-tree.jpg){alt="Heat-trees made with the metacoder R package"}
 
 ::: body
 ### Tools for surveillance

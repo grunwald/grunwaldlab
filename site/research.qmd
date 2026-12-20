@@ -67,5 +67,5 @@ We have developed widely used R and Python packages, including `poppr`, `vcfR`, 
 
 </div>
 
-![Heat-trees produced with our `metacoder` R package [@Foster_2017].](images/heat-tree.png)
+![Heat-trees produced with our `metacoder` R package [@Foster_2017].](images/heat-tree.jpg)
 :::

@@ -64,7 +64,7 @@ img = REPO / "static/img"
 for src, name in [
     (img / "headers/bolinas2.cropped.jpg", "hero-sod.jpg"),
     (img / "ramorum emergence.png", "ramorum-emergence.png"),
-    (img / "journal.pcbi.1005404.g005.PNG", "heat-tree.png"),
+    (img / "journal.pcbi.1005404.g005.PNG", "heat-tree.jpg"),
     (img / "Goss2014PNAS-figure2.jpg", "infestans-origin.jpg"),
     (img / "nf-core-logo.png", "nf-core-logo.png"),
     (img / "ars_logo.png", "ars-logo.png"),
