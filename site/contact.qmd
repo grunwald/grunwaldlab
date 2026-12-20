@@ -1,5 +1,5 @@
 ---
-title: "Contact & joining the lab"
+title: "Contact"
 ---
 
 :::: {.columns}
@@ -16,11 +16,6 @@ Corvallis, OR 97330, USA
 nik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu<br>
 Phone: +1 (541) 738-4049
 
-## Joining the lab
-
-We welcome inquiries from prospective graduate students, postdoctoral scientists and visiting scientists. Graduate students join through the [Department of Botany and Plant Pathology](https://bpp.oregonstate.edu/) or other graduate programs at Oregon State University.
-
-When you write, please include a short description of your research interests and your CV.
 
 :::
 

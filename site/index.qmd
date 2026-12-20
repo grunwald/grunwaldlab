@@ -94,10 +94,3 @@ Pipelines, packages and databases for pathogen diagnostics, population genomics 
 :::
 :::
 
-::: home-section
-::: callout-cta
-## Join us
-
-We welcome inquiries from prospective graduate students, postdocs and visiting scientists interested in plant pathogen genomics and computational biology. [Get in touch →](contact.qmd)
-:::
-:::
