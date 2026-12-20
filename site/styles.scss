@@ -195,3 +195,6 @@ img.team-photo, .team-photo img { width: 100%; border-radius: 18px; }
   figcaption { font-size: .85rem; color: $muted; margin-top: .45rem; }
 }
 img.dashboard, .dashboard img { width: 100%; border-radius: 12px; border: 1px solid rgba($forest,.1); background: #fff; }
+
+/* Keep faces in frame on news cards (portrait photos) */
+.quarto-listing .card-img-top img, .quarto-listing img.card-img-top { object-fit: cover; object-position: center 20%; }
