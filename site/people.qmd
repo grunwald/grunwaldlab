@@ -53,7 +53,7 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 | [Logan Blair](https://scholar.google.com/citations?user=6pnLWcAAAAAJ) | Postdoc, Oregon State University |
 | [Fernanda Iruegas Bocardo](https://scholar.google.com/citations?user=JIc7VPUAAAAJ) | Assistant Research Professor, Penn State University |
 | [Ricardo I. Alcalá-Briseño](https://plantpath.psu.edu/directory/ria5282) | Assistant Professor, Penn State University |
-| [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) | Postdoc, Brown University |
+| [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) (née Carleson) | Postdoc, Brown University |
 | [Andrew Tupper](https://uncw.edu/profiles/t/tuppera) | Research Computing & Data Professional, UNC Wilmington |
 | [Alexandra Weisberg](https://weisberglab.com) | Assistant Professor, Oregon State University |
 | [Brian Knaus](https://scholar.google.com/citations?user=19wcuSwAAAAJ) | Research Associate, Oregon State University |
@@ -73,7 +73,7 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 
 | Name | Degree | Current position |
 |---|---|---|
-| [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) | PhD, Plant Pathology, 2023 | Postdoc, Brown University |
+| [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) (née Carleson) | PhD, Plant Pathology, 2023 | Postdoc, Brown University |
 | [Zach Foster](https://scholar.google.com/citations?user=A_KrMroAAAAJ) | PhD, Molecular & Cellular Biology, 2020 | Postdoc, USDA ARS HCRU |
 | [Shankar Shakya](https://scholar.google.com/citations?user=qlUOXgEAAAAJ) | PhD, Plant Pathology, 2019 | Data Scientist, Ball Horticultural |
 | [Javier Tabima](http://people.oregonstate.edu/~tabimaj/) | PhD, Plant Pathology, 2017 | Assistant Professor, Clark University |
