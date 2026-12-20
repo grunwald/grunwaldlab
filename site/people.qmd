@@ -3,6 +3,8 @@ title: "People"
 subtitle: "The team, past and present"
 ---
 
+![The Chang and Grünwald labs.](images/lab-group-current.jpg){.team-photo}
+
 ::: pi
 ![](images/grunwald.jpg){alt="Niklaus J. Grünwald"}
 
@@ -12,7 +14,7 @@ subtitle: "The team, past and present"
 
 [Distinguished Senior Research Scientist, USDA ARS · Professor (Courtesy), Dept. of Botany & Plant Pathology, Oregon State University]{.role}
 
-Nik leads the lab's work on the ecology, evolution and genomics of emerging plant pathogens. His interests include pathogen emergence and evolution, population genomics, computational tools, and open and reproducible science. PhD in Ecology (1997) and BSc in Plant Science (1992), UC Davis.
+Nik leads the lab's work on the ecology, evolution and genomics of emerging plant pathogens. His interests include pathogen emergence and evolution, population genomics, computational tools, and open and reproducible science. He has served as President of the American Phytopathological Society (APS). PhD in Ecology (1997) and BSc in Plant Science (1992), UC Davis.
 
 [[Google Scholar](https://scholar.google.com/citations?user=t55Dt5sAAAAJ&hl=en) [ORCID](https://orcid.org/0000-0003-1656-7602) [GitHub](https://github.com/grunwaldlab) [Bluesky](https://bsky.app/profile/grunwald.bsky.social) [LinkedIn](https://www.linkedin.com/in/niklausgrunwald/)]{.socials}
 
@@ -122,6 +124,7 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 |---|---|---|
 | Atticus Inman | NIFA REEU | 2024 |
 | Rachel Burns | NIFA REEU | 2024 |
+| Claire Worthy | REEU, OSU | 2025 |
 | Riley Buchanan | OSU | 2023–24 |
 | Mireia Roig-Paül | OSU | 2021–23 |
 | Stepheny Schelsky | NIFA REEU, OSU | 2019 |
@@ -144,4 +147,18 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 
 : {.alumni}
 
+:::
+
+## Lab life
+
+::: gallery
+![The Grünwald and Chang labs in 2023.](images/lab-group-2023.jpg)
+
+![Nick Cauldron's PhD graduation at Oregon State University, 2023.](images/cauldron-graduation-2023.jpg)
+
+![At the APS meeting in Denver: Nik Grünwald, Shankar Shakya and Jeff Chang.](images/aps-denver-shakya-chang.jpg)
+
+![As APS President, Nik hosts keynote speaker Charity Dean at Plant Health 2024.](images/aps-keynote-plant-health-2024.jpg)
+
+![Nik moderates an APS session on plant health technology and innovation at Plant Health 2024.](images/aps-panel-plant-health-2024.jpg)
 :::

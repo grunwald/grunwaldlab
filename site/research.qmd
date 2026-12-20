@@ -22,6 +22,14 @@ The sudden oak death pathogen *Phytophthora ramorum* is our model for understand
 ![Inferred migration pathways of the three clonal lineages of *P. ramorum*.](images/ramorum-emergence.png)
 :::
 
+::: photo-strip
+![Tanoak and oak mortality from sudden oak death, Marin County, California. Photo courtesy Marin County Fire Dept.](images/sod-aerial-marin.jpg)
+
+![Ramorum leaf blight on rhododendron in a nursery.](images/ramorum-leaf-blight.jpg)
+
+![Eradication of an infested stand in an Oregon forest. Photo: Everett Hansen, Oregon State University.](images/sod-eradication.jpg)
+:::
+
 ::: {.theme-block .flip}
 <div>
 
@@ -36,6 +44,12 @@ Comparative and population genomics let us trace where pathogens came from and h
 ![Ancestral state reconstruction places the root of *Phytophthora* clade 1c in Mexico (Goss et al. 2014).](images/infestans-origin.jpg)
 :::
 
+::: {.photo-strip .two}
+![Potato field destroyed by late blight, caused by *P. infestans*.](images/late-blight-field.jpg)
+
+![Our model of *Phytophthora* evolution: sexual, diploid populations at the center of origin in central Mexico give rise by migration to clonal, often triploid lineages elsewhere that rise and fall.](images/phytophthora-evolution-model.jpg)
+:::
+
 ::: theme-block
 <div>
 
@@ -47,13 +61,7 @@ Whole genome sequencing offers an organism-agnostic way to respond to new pathog
 
 </div>
 
-::: {.tool-card .featured style="grid-template-columns: 1fr; grid-column: auto;"}
-![](images/nf-core-logo.png){.nf alt="nf-core" style="max-width: 260px;"}
-
-`nf-core/pathogensurveillance` runs on any Linux system, handles short- and long-read data and mixed prokaryote/eukaryote samples, and produces interactive HTML reports.
-
-[See the pipeline →](tools.qmd)
-:::
+![The PathogenSurveillance pipeline runs any mix of prokaryote and eukaryote samples from raw reads to identification, phylogenies and variant calls. [See the pipeline →](tools.qmd)](images/pathogensurveillance-pipeline.jpg)
 :::
 
 ::: {.theme-block .flip}
@@ -68,4 +76,24 @@ We have developed widely used R and Python packages, including `poppr`, `vcfR`, 
 </div>
 
 ![Heat-trees produced with our `metacoder` R package [@Foster_2017].](images/heat-tree.jpg)
+:::
+
+::: theme-block
+<div>
+
+[Theme 5]{.eyebrow}
+
+## *Phytophthora* diseases of nursery crops
+
+Many *Phytophthora* species cause root rot and foliar blight of ornamental nursery crops, and nurseries can move pathogens long distances. We survey the *Phytophthora* species present in Oregon nurseries, with a focus on rhododendron, and study their diversity, aggressiveness and seasonal epidemiology in field experiments to support disease management in the nursery industry.
+
+</div>
+
+![Rhododendron root rot: a healthy plant (left) beside an infected plant (right).](images/rhododendron-root-rot.jpg)
+:::
+
+::: {.photo-strip .two}
+![Sampling for *Phytophthora* in an Oregon nursery.](images/nursery-survey.jpg)
+
+![Rhododendron field planting affected by *Phytophthora* root rot.](images/rhododendron-field.jpg)
 :::

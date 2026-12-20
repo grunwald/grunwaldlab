@@ -169,3 +169,29 @@ table.alumni { font-size: .95rem; td:first-child { font-weight: 600; white-space
 .widget-loading { position: absolute; inset: 0; display: grid; place-items: center; color: $muted; font-size: .95rem; }
 .widget-credit { display: block; font-size: .82rem; color: $muted; margin-top: .6rem; }
 .lang.js { background: rgba(#e8b400,.18); color: #7a5d00; }
+
+/* ---------- Photos ---------- */
+.theme-card img.top { object-position: top; }
+.photo-strip { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin: -1.5rem 0 3.5rem;
+  &.two { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  @media (max-width: 700px) { grid-template-columns: 1fr !important; }
+  figure { margin: 0; }
+  img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+  &.two img { aspect-ratio: 16 / 10; object-fit: contain; background: #fff; border: 1px solid rgba($forest,.08); }
+  figcaption { font-size: .82rem; color: $muted; margin-top: .4rem; }
+}
+.team-band { display: grid; grid-template-columns: 1.5fr 1fr; gap: 2.5rem; align-items: center;
+  @media (max-width: 860px) { grid-template-columns: 1fr; }
+  img { width: 100%; border-radius: 18px; display: block; }
+  figure { margin: 0; }
+  h2 { font-size: 2rem; border: none; margin: .2rem 0 .8rem; }
+  p { color: $muted; }
+  a { font-weight: 700; text-decoration: none; }
+}
+img.team-photo, .team-photo img { width: 100%; border-radius: 18px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin: 1rem 0 2rem;
+  figure { margin: 0; }
+  img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+  figcaption { font-size: .85rem; color: $muted; margin-top: .45rem; }
+}
+img.dashboard, .dashboard img { width: 100%; border-radius: 12px; border: 1px solid rgba($forest,.1); background: #fff; }

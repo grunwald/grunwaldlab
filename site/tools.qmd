@@ -5,7 +5,9 @@ subtitle: "Open-source tools from the lab — free to use, with tutorials. Sourc
 
 ## Interactive visualization
 
-Our JavaScript widgets run in any web browser and power the R and Python packages below. Both demos are live: zoom, pan, recolor by metadata, collapse clades, and export SVG or PNG from the widget menu.
+Our JavaScript widgets run in any web browser and power the R and Python packages below. The demos are live: zoom, pan, recolor by metadata and export images from each widget's menu. Together, the three widgets make up the interactive reports of the PathogenSurveillance pipeline.
+
+![A PathogenSurveillance report for 29 *Xanthomonas hortorum* samples: minimum spanning network, sample map and core-gene phylogeny.](images/pathogensurveillance-dashboard.jpg){.dashboard}
 
 ::: widget-demo
 ::: widget-head
@@ -41,6 +43,24 @@ Interactive minimum spanning networks from aligned FASTA, VCF or distance data, 
 ```
 
 [Example data: GBS genotypes of 94 *Phytophthora rubi* isolates (615 variants) colored by state, from Tabima et al. 2018, *MPMI* 31:614–622. Edge weights count differing genotype calls.]{.widget-credit}
+:::
+
+::: widget-demo
+::: widget-head
+<div>
+<div class="tool-head"><h3>meta-map-widget</h3><span class="lang js">JavaScript</span></div>
+
+Interactive maps of sample locations, with markers colored and sized by any metadata column; nearby samples cluster into pie charts as you zoom out. Built on Leaflet and OpenStreetMap.
+
+<div class="links">[GitHub](https://github.com/grunwaldlab/meta-map-widget)</div>
+</div>
+:::
+
+```{=html}
+<div id="demo-map" class="widget-stage" data-widget="map" aria-label="Interactive sample map demo"><div class="widget-loading">Loading interactive map…</div></div>
+```
+
+[Example data: the 10-sample bacterial test set shipped with PathogenSurveillance, colored by species; locations are illustrative.]{.widget-credit}
 :::
 
 ```{=html}
@@ -92,7 +112,14 @@ Interactive minimum spanning networks from aligned FASTA, VCF or distance data, 
     setTimeout(() => { try { w.fit(); } catch (e) {} }, 2500);
   }
 
-  const starters = { heattree: startHeatTree, msn: startMsn };
+  async function startMap(el) {
+    await load("widgets/meta-map-widget.iife.min.js");
+    const tsv = await fetch("widgets/data/pathogensurveillance-test-samples.tsv").then(r => r.text());
+    el.innerHTML = "";
+    PSMapWidget("demo-map", tsv, { minRadius: 6, maxRadius: 22, idColumns: ["sample_id"] });
+  }
+
+  const starters = { heattree: startHeatTree, msn: startMsn, map: startMap };
   const io = new IntersectionObserver(entries => {
     for (const e of entries) {
       if (!e.isIntersecting) continue;
@@ -136,6 +163,14 @@ The browser library behind `heattree` and `heattree_py`: interactive, embeddable
 Interactive minimum spanning networks for genomic data, with R and Python wrappers. Try it above.
 
 <div class="links">[GitHub](https://github.com/grunwaldlab/msnwidget) [R](https://github.com/grunwaldlab/msnwidgetR) [Python](https://github.com/grunwaldlab/msnwidget_py)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>meta-map-widget</h3><span class="lang js">JavaScript</span></div>
+
+Interactive sample maps colored and sized by metadata, with pie-chart clustering. Try it above.
+
+<div class="links">[GitHub](https://github.com/grunwaldlab/meta-map-widget)</div>
 :::
 
 ::: tool-card

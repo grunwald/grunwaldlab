@@ -3,11 +3,13 @@ pagetitle: "Grünwald Lab · Emerging plant pathogens"
 page-layout: custom
 section-divs: false
 listing:
-  id: latest-news
+  id: home-news
   contents: "news/*/index.qmd"
   sort: "date desc"
   type: grid
   max-items: 3
+  sort-ui: false
+  filter-ui: false
   fields: [image, date, title, description]
   image-height: 190px
   image-placeholder: images/news-placeholder.jpg
@@ -56,7 +58,7 @@ The genus *Phytophthora* contains some of the most destructive pathogens of agri
 
 ::: card-grid
 ::: theme-card
-![](images/ramorum-emergence.png){alt="Migration pathways of the sudden oak death pathogen"}
+![](images/sod-aerial-marin.jpg){alt="Aerial view of oak and tanoak mortality from sudden oak death in Marin County, California"}
 
 ::: body
 ### Emergence & migration
@@ -65,7 +67,7 @@ How exotic pathogens like *P. ramorum* arrive, spread and adapt — reconstructe
 :::
 
 ::: theme-card
-![](images/infestans-origin.jpg){alt="Ancestral state reconstruction of Phytophthora clade 1c"}
+![](images/late-blight-field.jpg){alt="Potato field devastated by late blight"}
 
 ::: body
 ### Origins & evolution
@@ -74,7 +76,7 @@ Comparative and evolutionary genomics of *Phytophthora*, from the Mexican origin
 :::
 
 ::: theme-card
-![](images/heat-tree.jpg){alt="Heat-trees made with the metacoder R package"}
+![](images/pathogensurveillance-pipeline.jpg){.top alt="Subway-map diagram of the PathogenSurveillance pipeline"}
 
 ::: body
 ### Tools for surveillance
@@ -85,12 +87,36 @@ Pipelines, packages and databases for pathogen diagnostics, population genomics 
 :::
 
 ::: home-section
+::: team-band
+![](images/lab-group-current.jpg){alt="Members of the Chang and Grünwald labs standing in front of tropical plants"}
+
+::: team-text
+[The team]{.eyebrow}
+
+## People make the science
+
+We work closely with the lab of Jeff Chang at Oregon State University. Meet our postdocs, technicians and alumni, who now work in universities, government and industry around the world.
+
+[Meet the lab →](people.qmd)
+:::
+:::
+:::
+
+::: home-section
 ::: section-head
 ## Latest news
 [All news →](news/index.qmd)
 :::
 
-::: {#latest-news}
+::: {#home-news}
 :::
+
+```{=html}
+<script>
+// Quarto omits the pagination list when all items fit on one page; list.js still expects it.
+(() => { const c = document.getElementById("listing-home-news");
+  if (c && !c.querySelector(".pagination")) { const u = document.createElement("ul"); u.className = "pagination"; u.hidden = true; c.appendChild(u); } })();
+</script>
+```
 :::
 
