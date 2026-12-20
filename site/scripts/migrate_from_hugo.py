@@ -8,7 +8,7 @@ import shutil
 from pathlib import Path
 
 import yaml
-from PIL import Image
+from PIL import Image, ImageOps
 
 REPO = Path(__file__).resolve().parents[2]
 SITE = REPO / "site"
@@ -16,7 +16,7 @@ SITE = REPO / "site"
 
 def resize(src, dst, max_px=1600):
     dst.parent.mkdir(parents=True, exist_ok=True)
-    im = Image.open(src)
+    im = ImageOps.exif_transpose(Image.open(src))
     im.thumbnail((max_px, max_px))
     if dst.suffix.lower() in (".jpg", ".jpeg"):
         im.convert("RGB").save(dst, quality=82)
@@ -45,7 +45,7 @@ for post in sorted((REPO / "content/post").iterdir()):
         new["description"] = re.sub(r"\s+", " ", meta["summary"]).strip()
     out_dir = SITE / "news" / slug(post.name)
     out_dir.mkdir(parents=True, exist_ok=True)
-    feats = sorted(post.glob("featured.*"))
+    feats = sorted(p for p in post.iterdir() if p.stem.lower() == "featured")
     if feats:
         f = feats[0]
         dst = out_dir / ("featured.jpg" if f.suffix.lower() in (".jpg", ".jpeg") else "featured.png")

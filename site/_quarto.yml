@@ -45,8 +45,8 @@ website:
       **Grünwald Lab** · Horticultural Crops Research Unit, USDA ARS<br>
       3420 NW Orchard Ave., Corvallis, OR 97330
     center: |
-      [![](images/ars-logo.png){width=56 alt="USDA ARS"}](https://www.ars.usda.gov/)
-      [![](images/osu-logo.jpg){width=56 alt="Oregon State University"}](https://bpp.oregonstate.edu/)
+      [![](/images/ars-logo.png){width=56 alt="USDA ARS"}](https://www.ars.usda.gov/)
+      [![](/images/osu-logo.jpg){width=56 alt="Oregon State University"}](https://bpp.oregonstate.edu/)
     right:
       - icon: github
         href: https://github.com/grunwaldlab
