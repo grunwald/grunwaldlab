@@ -9,7 +9,10 @@ description: Healthy plants are the foundation for life on our planet. They prod
   the American Phytopathological Society created Plantopia so you can explore the
   world of plant health in company with plant pathologists—people on a mission to
   protect plants and our food supply.
+image: featured.jpg
 ---
 **About this Episode**
 
 I joined host Matt Kasson for an engaging conversation about emerging Phytophthora diseases, the importance of interdisciplinary research and collaboration in addressing global agricultural challenges, and exciting developments in plant health research, including gene editing, high-throughput data analysis, and robotic phenotyping.
+
+![Matt Kasson, host of the Plantopia podcast.](featured.jpg){width=300}
