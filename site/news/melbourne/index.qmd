@@ -1,0 +1,13 @@
+---
+title: National Phytophthora Preparedness Workshop, Melbourne, Australia
+date: '2019-06-06'
+subtitle: Thanks for inviting me to speak at the _Phytophthora_ workshop
+description: Thanks for inviting me to give a keynote talk at the National _Phytophthora_
+  preparedness workshop in Melbourne, Australia.
+image: featured.jpg
+---
+I was honored to be invited to present our research on translational applications of genomics to manage _Phytophthora_ pathogens at the workshop convened in Melbourne, Australia by Biosecurity Queensland of the Department of Agriculture and Fisheries. The workshop provided me with a deep appreciation for all the excellent work being done in Australia.
+
+![](featured.jpg)
+
+*Image credit: Biosecurity Queensland, Department of Agriculture and Fisheries*

@@ -1,0 +1,147 @@
+---
+title: "People"
+subtitle: "The team, past and present"
+---
+
+::: pi
+![](images/grunwald.jpg){alt="Niklaus J. Grünwald"}
+
+<div>
+
+## Niklaus J. Grünwald
+
+[Distinguished Senior Research Scientist, USDA ARS · Professor (Courtesy), Dept. of Botany & Plant Pathology, Oregon State University]{.role}
+
+Nik leads the lab's work on the ecology, evolution and genomics of emerging plant pathogens. His interests include pathogen emergence and evolution, population genomics, computational tools, and open and reproducible science. PhD in Ecology (1997) and BSc in Plant Science (1992), UC Davis.
+
+[[Google Scholar](https://scholar.google.com/citations?user=t55Dt5sAAAAJ&hl=en) [ORCID](https://orcid.org/0000-0003-1656-7602) [GitHub](https://github.com/grunwaldlab) [Bluesky](https://bsky.app/profile/grunwald.bsky.social) [LinkedIn](https://www.linkedin.com/in/niklausgrunwald/)]{.socials}
+
+</div>
+:::
+
+## Postdoctoral scientists
+
+```{=html}
+<div class="people-grid">
+  <div class="person-card"><div class="avatar">TB</div><div><div class="name"><a href="https://scholar.google.com/citations?user=NBIW3skAAAAJ">Teddy Borland</a></div><div class="meta">Co-supervised with Jeff Chang &amp; Walt Mahaffee</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#b5532a">UD</div><div><div class="name"><a href="https://scholar.google.com/citations?user=XIBQqM0AAAAJ">Upasana Dhakal</a></div><div class="meta">Co-supervised with Jeff Chang</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#4d7c8a">ZF</div><div><div class="name"><a href="https://scholar.google.com/citations?user=A_KrMroAAAAJ">Zach Foster</a></div><div class="meta">Computational tools &amp; pipelines</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#7a5c99">HJ</div><div><div class="name"><a href="https://scholar.google.com/citations?user=jqOiw_oAAAAJ">Hayden Johnson</a></div><div class="meta">Co-supervised with Jessie Uehling</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#8a6d1f">MS</div><div><div class="name"><a href="https://scholar.google.com/citations?user=9kVZPAYAAAAJ">Martha Sudermann</a></div><div class="meta">USDA NIFA postdoctoral fellow · co-supervised with Jeff Chang</div></div></div>
+</div>
+```
+
+## Lab manager & technicians
+
+```{=html}
+<div class="people-grid">
+  <div class="person-card"><div class="avatar">CP</div><div><div class="name">Caroline Press</div><div class="meta">Lab manager · Biological Sciences Technician</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#b5532a">VF</div><div><div class="name">Val Fieland</div><div class="meta">Biological Sciences Technician</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#4d7c8a">KF</div><div><div class="name">Karan Fairchild</div><div class="meta">Biological Sciences Technician</div></div></div>
+</div>
+```
+
+## Alumni
+
+::: {.panel-tabset}
+
+### Postdoctoral scientists
+
+| Name | Current position |
+|---|---|
+| [Camilo H. Parada-Rojas](https://cals.cornell.edu/people/camilo-h-parada-rojas) | Assistant Professor, Cornell University |
+| [Logan Blair](https://scholar.google.com/citations?user=6pnLWcAAAAAJ) | Postdoc, Oregon State University |
+| [Fernanda Iruegas Bocardo](https://scholar.google.com/citations?user=JIc7VPUAAAAJ) | Assistant Research Professor, Penn State University |
+| [Ricardo I. Alcalá-Briseño](https://plantpath.psu.edu/directory/ria5282) | Assistant Professor, Penn State University |
+| [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) | Postdoc, Brown University |
+| [Andrew Tupper](https://uncw.edu/profiles/t/tuppera) | Research Computing & Data Professional, UNC Wilmington |
+| [Alexandra Weisberg](https://weisberglab.com) | Assistant Professor, Oregon State University |
+| [Brian Knaus](https://scholar.google.com/citations?user=19wcuSwAAAAJ) | Research Associate, Oregon State University |
+| [Felipe Albornoz](http://blogs.oregonstate.edu/joneslab/jones-lab-group/dr-felipe-albornoz/) | Co-supervised with Andy Jones |
+| [Ebba Peterson](https://www.researchgate.net/profile/Ebba_Peterson) | Research Associate, Oregon State University |
+| [Sydney Everhart](https://www.canr.msu.edu/psm/) | Professor & Chair, Plant, Soil and Microbial Sciences, Michigan State University |
+| [Jane Stewart](http://bspm.agsci.colostate.edu/people-button/faculty/jane-stewart/) | Associate Professor, Plant Pathology, University of Georgia |
+| [Stephanie Bollmann](http://ib.oregonstate.edu/faculty/bollmans/Stephanie-Bollmann) | Center for Genome Research and Biocomputing, Oregon State University |
+| [Erica M. Goss](http://www.epi.ufl.edu/people/faculty-profiles/erica-goss/) | Professor, Emerging Pathogens Institute, University of Florida |
+| [Virginia McDonald](https://www.linkedin.com/in/virginia-mcdonald-35340aa/) | Chaffey College |
+| Isadora Jimenez-Díaz | |
+| [Sylvia Fernandez-Pavía](https://www.labpv-umsnh.mx/our-team/) | Universidad Michoacana de San Nicolás de Hidalgo, Mexico |
+
+: {.alumni}
+
+### Graduate students
+
+| Name | Degree | Current position |
+|---|---|---|
+| [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) | PhD, Plant Pathology, 2023 | Postdoc, Brown University |
+| [Zach Foster](https://scholar.google.com/citations?user=A_KrMroAAAAJ) | PhD, Molecular & Cellular Biology, 2020 | Postdoc, USDA ARS HCRU |
+| [Shankar Shakya](https://scholar.google.com/citations?user=qlUOXgEAAAAJ) | PhD, Plant Pathology, 2019 | Data Scientist, Ball Horticultural |
+| [Javier Tabima](http://people.oregonstate.edu/~tabimaj/) | PhD, Plant Pathology, 2017 | Assistant Professor, Clark University |
+| [Zhian Kamvar](https://zkamvar.netlify.com/) | PhD, Plant Pathology, 2016 | Software Engineer, Imperial College |
+| [Hank Raizen](https://www.linkedin.com/in/hank-raizen-96485969/) | MSc, Plant Pathology, 2013 | Wetland Scientist, Statec |
+| [Clare Taylor](https://www.linkedin.com/in/clarertaylor/) | MSc, Plant Pathology, 2011 | Applied Sciences, Watsonville, CA |
+| Megan Kitner | MSc, Plant Pathology, 2008 | |
+
+: {.alumni}
+
+### Visiting scientists
+
+| Name | Year | Home institution |
+|---|---|---|
+| Dr. Tetyana Tsykun | 2023 | Goethe University, Frankfurt, Germany |
+| Dr. Martin Mullet | 2020 | Mendel University, Brno, Czech Republic |
+| Mohamed Zouaoui | 2019 | University of Tunis, Tunisia |
+| Dr. Preeti Panda | 2018 | SCION, Rotorua, New Zealand |
+| Amir Bahramisharif | 2018 | Heinrich-Heine-Universität Düsseldorf, Germany |
+| Fernanda Proaño Cuenca | 2018 | Oklahoma State University |
+| Qiuyu Sun | 2017–18 | China Agricultural University, Beijing, China |
+| Iva Franic | 2016 | CABI, Delémont, Switzerland |
+| Geneviève Arsenault-Labrecque | 2016 | Université Laval, Quebec City, Canada |
+| Lien Bertier | 2016 | UC Davis, Davis, CA |
+| Simren Brar | 2016 | Massey University, New Zealand |
+| Mafe Mideros | 2016 | Universidad de los Andes, Bogotá, Colombia |
+| Dr. Nari Williams | 2015 | SCION, Rotorua, New Zealand |
+| Yongzhao Diao | 2014 | China Agricultural University, Beijing, China |
+| Prof. Marcos Gomes da Cunha | 2014 | Universidade Federal de Goiás, Brazil |
+| Jenna Gilkes | 2013 | University of the West Indies, Barbados |
+| Dr. Richard O'Hanlon | 2013 | Teagasc / Dept. of Agriculture, Food and the Marine, Ireland |
+| Antonio Biasi | 2013 | Università Mediterranea di Reggio Calabria, Italy |
+| Javier F. Tabima Restrepo | 2012 | Universidad de los Andes, Bogotá, Colombia |
+| Yulia Semina | 2012 | All-Russian Research Institute of Phytopathology, Russia |
+| Dr. Mónica Berbegal Martínez | 2011 | Universidad Politécnica de Valencia, Spain |
+| Martha Cardenas Toquica | 2010 | Universidad de los Andes, Bogotá, Colombia |
+| Efrén Remesal | 2007 | Instituto de Agricultura Sostenible, CSIC, Córdoba, Spain |
+| Julien Bonneau | 2006 | ENITAC, Clermont-Ferrand, France |
+
+: {.alumni}
+
+### Undergraduate & high school
+
+| Name | Program | Years |
+|---|---|---|
+| Claire Worthy | OSU | 2025 |
+| Atticus Inman | NIFA REEU | 2024 |
+| Rachel Burns | NIFA REEU | 2024 |
+| Riley Buchanan | OSU | 2023–24 |
+| Mireia Roig-Paül | OSU | 2021–23 |
+| Stepheny Schelsky | NIFA REEU, OSU | 2019 |
+| Kathryn Mulkey | OSU | 2018 |
+| Jonah Brooks | USDA AFRI REEU | 2014 |
+| Ciera Gray | USDA AFRI REEU | 2014 |
+| Eric Fritz | USDA AFRI REEU | 2013 |
+| Olivia Lorenz | USDA AFRI REEU | 2013 |
+| Kimberly Bellingham | USDA AFRI REEU | 2012 |
+| Taylor Nowlin | USDA AFRI REEU | 2012 |
+| Johanna Steinbrenner | | 2012–13 |
+| Ian Brasted | USDA AFRI REEU | 2011–12 |
+| Deepthika Ennamuri | USDA AFRI REEU | 2011 |
+| Stephanie Brewer | | |
+| Kim Henslee | | |
+| Molly Elliott | | |
+| Robert Hohf | | |
+| Andrew Skaar | Philomath High School | 2008 |
+| Sarah Fiedler | Prosser High School | 2003 |
+
+: {.alumni}
+
+:::

@@ -1,0 +1,16 @@
+---
+title: "News"
+subtitle: "Awards, new papers, software releases and lab life"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  fields: [image, date, title, description]
+  image-height: 200px
+  image-placeholder: ../images/news-placeholder.jpg
+  max-description-length: 160
+  date-format: "MMMM D, YYYY"
+  feed: true
+  page-size: 12
+---

@@ -1,0 +1,168 @@
+---
+title: "Software, databases & resources"
+subtitle: "Open-source tools from the lab — free to use, with tutorials. Source code on [GitHub](https://github.com/grunwaldlab); data and code on [OSF](https://osf.io/qg3sc/)."
+---
+
+::: card-grid
+
+::: {.tool-card .featured}
+![](images/nf-core-logo.png){.nf alt="nf-core"}
+
+<div>
+<div class="tool-head"><h3>nf-core/pathogensurveillance</h3><span class="lang nf">Nextflow</span></div>
+
+A population genomic pipeline for pathogen identification, variant detection and biosurveillance. Takes raw short or long reads from prokaryotes and/or eukaryotes and produces interactive reports with phylogenies and minimum spanning networks.
+
+<div class="links">[Pipeline docs](https://nf-co.re/pathogensurveillance) [GitHub](https://github.com/nf-core/pathogensurveillance) [Preprint](https://doi.org/10.1101/2025.10.31.685798)</div>
+<div class="badges">![](https://img.shields.io/github/v/release/nf-core/pathogensurveillance) ![](https://img.shields.io/github/stars/nf-core/pathogensurveillance?style=social)</div>
+</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>poppr</h3><span class="lang">R</span></div>
+
+Population genetic analysis of clonal, partially clonal and sexual populations.
+
+<div class="links">[Paper](https://peerj.com/articles/281/) [Primer](https://grunwaldlab.github.io/Population_Genetics_in_R/) [GitHub](https://github.com/grunwaldlab/poppr) [News](https://grunwaldlab.github.io/poppr/)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/poppr) ![](https://cranlogs.r-pkg.org/badges/grand-total/poppr)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>vcfR</h3><span class="lang">R</span></div>
+
+Quality control, manipulation and visualization of variant call format (VCF) data.
+
+<div class="links">[Paper](https://doi.org/10.1111/1755-0998.12549) [Docs](https://knausb.github.io/vcfR_documentation/) [GitHub](https://github.com/knausb/vcfR)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/vcfR) ![](https://cranlogs.r-pkg.org/badges/grand-total/vcfR)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>metacoder</h3><span class="lang">R</span></div>
+
+Heat-trees and tools for visualizing and manipulating microbiome community data.
+
+<div class="links">[Paper](https://doi.org/10.1371/journal.pcbi.1005404) [Docs](https://grunwaldlab.github.io/metacoder_documentation/) [GitHub](https://github.com/grunwaldlab/metacoder)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/metacoder) ![](https://cranlogs.r-pkg.org/badges/grand-total/metacoder)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>heattree</h3><span class="lang">R</span></div>
+
+Visualize, edit and export phylogenetic trees with an interactive viewer/editor.
+
+<div class="links">[Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC) [GitHub](https://github.com/grunwaldlab/heattree)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/heattree) ![](https://cranlogs.r-pkg.org/badges/grand-total/heattree)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>heattree_py</h3><span class="lang py">Python</span></div>
+
+The same interactive phylogenetic tree viewer/editor, for Python and Jupyter.
+
+<div class="links">[Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC) [GitHub](https://github.com/grunwaldlab/heattree_py)</div>
+<div class="badges">![](https://img.shields.io/pypi/v/heattree_py?label=pypi) ![](https://static.pepy.tech/badge/heattree_py)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>krisp</h3><span class="lang py">Python</span></div>
+
+Design CRISPR-Cas and PCR-based diagnostic assays from whole genome or VCF data.
+
+<div class="links">[Paper](https://doi.org/10.1371/journal.pcbi.1012139) [GitHub](https://github.com/grunwaldlab/krisp)</div>
+<div class="badges">![](https://img.shields.io/pypi/v/KRISP?label=pypi) ![](https://static.pepy.tech/badge/KRISP)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>demulticoder</h3><span class="lang">R</span></div>
+
+Simultaneous analysis of multiplexed metabarcodes.
+
+<div class="links">[GitHub](https://github.com/grunwaldlab/demulticoder)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/demulticoder) ![](https://cranlogs.r-pkg.org/badges/grand-total/demulticoder)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>taxa</h3><span class="lang">R</span></div>
+
+Classes and methods for hierarchical and taxonomic data (rOpenSci).
+
+<div class="links">[Paper](https://f1000research.com/articles/7-272/v1) [GitHub](https://github.com/ropensci/taxa)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/taxa) ![](https://cranlogs.r-pkg.org/badges/grand-total/taxa)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>effectR</h3><span class="lang">R</span></div>
+
+Predict candidate RxLR and CRN effectors in pathogen genomes.
+
+<div class="links">[Paper](https://doi.org/10.1094/MPMI-10-18-0279-TA) [GitHub](https://github.com/grunwaldlab/effectR)</div>
+<div class="badges">![](https://www.r-pkg.org/badges/version/effectR) ![](https://cranlogs.r-pkg.org/badges/grand-total/effectR)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>popprxl</h3><span class="lang">R</span></div>
+
+Import GenAlEx Excel data into `poppr`.
+
+<div class="links">[GitHub](https://github.com/grunwaldlab/popprxl)</div>
+<div class="badges">![](https://cranlogs.r-pkg.org/badges/grand-total/popprxl)</div>
+:::
+
+:::
+
+## Databases & web tools
+
+::: card-grid
+
+::: tool-card
+<div class="tool-head"><h3>Phytophthora-ID</h3><span class="lang web">Web</span></div>
+
+Identify *Phytophthora* species and genotypes using BLAST and R.
+
+<div class="links">[Open site](http://phytophthora-id.org/)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>OomyceteDB</h3><span class="lang web">Database</span></div>
+
+Curated, aligned and annotated oomycete *rps10* barcode sequences for metabarcoding, downloadable or searchable by BLAST.
+
+<div class="links">[Open site](http://oomycetedb.cgrb.oregonstate.edu/)</div>
+:::
+
+::: tool-card
+<div class="tool-head"><h3>Microbe-ID</h3><span class="lang web">Web</span></div>
+
+A customizable toolbox for sequence-based species identification and marker-based strain identification.
+
+<div class="links">[Open site](http://microbe-id.org/)</div>
+:::
+
+:::
+
+## Tutorials & primers
+
+::: card-grid
+
+::: tool-card
+### Population genetics & genomics in R {style="font-family: inherit;"}
+Hands-on primer built around `poppr` and `vcfR`.
+
+<div class="links">[Read the primer](https://grunwaldlab.github.io/Population_Genetics_in_R/)</div>
+:::
+
+::: tool-card
+### Microbiome community data in R {style="font-family: inherit;"}
+Workshop materials for analyzing amplicon and community data with `metacoder` and `taxa`.
+
+<div class="links">[Read the tutorial](https://grunwaldlab.github.io/analysis_of_microbiome_community_data_in_r/)</div>
+:::
+
+::: tool-card
+### Reproducible science in R {style="font-family: inherit;"}
+Practices for reproducible, version-controlled data analysis.
+
+<div class="links">[Read the guide](https://grunwaldlab.github.io/Reproducible-science-in-R/)</div>
+:::
+
+:::

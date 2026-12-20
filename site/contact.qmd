@@ -1,0 +1,33 @@
+---
+title: "Contact & joining the lab"
+---
+
+:::: {.columns}
+::: {.column width="55%"}
+
+## Get in touch
+
+**Niklaus J. Grünwald**<br>
+Horticultural Crops Research Unit<br>
+USDA Agricultural Research Service<br>
+3420 NW Orchard Ave.<br>
+Corvallis, OR 97330, USA
+
+nik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu<br>
+Phone: +1 (541) 738-4049
+
+## Joining the lab
+
+We welcome inquiries from prospective graduate students, postdoctoral scientists and visiting scientists. Graduate students join through the [Department of Botany and Plant Pathology](https://bpp.oregonstate.edu/) or other graduate programs at Oregon State University.
+
+When you write, please include a short description of your research interests and your CV.
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="40%"}
+<iframe title="Map: USDA ARS Horticultural Crops Research Unit, Corvallis" width="100%" height="340" style="border:0;border-radius:14px" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-123.2950%2C44.5680%2C-123.2750%2C44.5800&amp;layer=mapnik&amp;marker=44.5740%2C-123.2850"></iframe>
+:::
+::::

@@ -1,0 +1,173 @@
+"""Build publications.qmd content from the lab BibTeX file.
+
+Run automatically before each render (see `pre-render` in _quarto.yml).
+To add a paper: add its entry to data/lab-biblio.bib and re-render.
+Duplicates (same title) are dropped; output is grouped by year, newest first,
+formatted in APS (Phytopathology) style.
+"""
+import json
+import re
+import subprocess
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+BIB = ROOT / "data" / "lab-biblio.bib"
+OUT = ROOT / "_publications-list.md"
+
+# Names to bold (PI). Add lab members' family names here to highlight them too.
+HIGHLIGHT = {"grünwald", "grunwald"}
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def initials(given):
+    parts = re.split(r"[\s.]+", given or "")
+    out = []
+    for p in parts:
+        if not p:
+            continue
+        if "-" in p:
+            out.append("-".join(q[0] + "." for q in p.split("-") if q))
+        else:
+            out.append(p[0] + ".")
+    return " ".join(out)
+
+
+def fmt_author(a, first):
+    fam = a.get("family") or a.get("literal") or ""
+    ini = initials(a.get("given", ""))
+    name = f"{fam}, {ini}"  # APS style: Family, I. I. for every author
+    name = name.strip(", ")
+    if norm(fam) in {norm(h) for h in HIGHLIGHT}:
+        name = f"**{name}**"
+    return name
+
+
+def fmt_authors(auth):
+    names = [fmt_author(a, i == 0) for i, a in enumerate(auth)
+             if (a.get("family") or a.get("literal") or "").lower() != "others"]
+    if any((a.get("family") or a.get("literal") or "").lower() == "others" for a in auth):
+        names.append("et al.")
+    if len(names) <= 1:
+        out = "".join(names)
+    elif names[-1] == "et al.":
+        out = ", ".join(names[:-1]) + ", et al."
+    else:
+        out = ", ".join(names[:-1]) + f", and {names[-1]}"
+    return out if out.endswith(".") or out.endswith(".**") else out + "."
+
+
+def raw_titles(bibtext):
+    """Titles exactly as typed in the .bib (pandoc would sentence-case them)."""
+    titles = {}
+    for m in re.finditer(r"@\w+\s*\{\s*([^,\s]+)\s*,", bibtext):
+        key, i = m.group(1), m.end()
+        end = bibtext.find("\n@", i)
+        chunk = bibtext[i:end if end > 0 else None]
+        t = re.search(r"\btitle\s*=\s*", chunk, re.I)
+        if not t:
+            continue
+        j = t.end()
+        if chunk[j] == "{":
+            depth, k = 0, j
+            while k < len(chunk):
+                depth += chunk[k] == "{"
+                depth -= chunk[k] == "}"
+                if depth == 0:
+                    break
+                k += 1
+            titles[key] = chunk[j + 1:k]
+        elif chunk[j] == '"':
+            titles[key] = chunk[j + 1:chunk.find('"', j + 1)]
+    return titles
+
+
+LATEX = {r'\"\i': "ï", r'\"i': "ï", r'\"u': "ü", r'\"o': "ö", r'\"a': "ä",
+         r"\'e": "é", r"\'a": "á", r"\'i": "í", r"\'o": "ó", r"\~n": "ñ",
+         r"\_": " ", r"\&": "&"}
+
+
+def clean(s):
+    s = re.sub(r"[{}]", "", s or "")
+    for k, v in LATEX.items():
+        s = s.replace(k, v)
+    return s.replace("\n", " ").strip()
+
+
+def doi_url(d):
+    if not d:
+        return ""
+    d = d.strip()
+    d = re.sub(r"^https?://(dx\.)?doi\.org/", "", d)
+    return f"https://doi.org/{d}"
+
+
+def main():
+    data = json.loads(subprocess.run(
+        ["pandoc", str(BIB), "-t", "csljson"], check=True,
+        capture_output=True, text=True).stdout)
+
+    raw = raw_titles(BIB.read_text(encoding="utf-8"))
+    seen, by_year = set(), defaultdict(list)
+    for e in data:
+        key = norm(e.get("title"))
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        try:
+            year = e["issued"]["date-parts"][0][0]
+        except (KeyError, IndexError):
+            year = "In press"
+        by_year[year].append(e)
+
+    years = sorted((y for y in by_year if isinstance(y, int)), reverse=True)
+    if "In press" in by_year:
+        years = ["In press"] + years
+
+    total = sum(len(v) for v in by_year.values())
+    lines = [f'<p class="pub-count">{total} publications, {years[-1]}–{max(y for y in years if isinstance(y, int))}</p>\n']
+    for y in years:
+        lines.append(f"\n## {y}\n")
+        entries = sorted(by_year[y], key=lambda e: norm(
+            (e.get("author") or [{}])[0].get("family", "")))
+        for e in entries:
+            title = clean(raw.get(e["id"], e.get("title"))).rstrip(".")
+            title = re.sub(r"\\textit|\\emph|\\it\b", "", title).strip()
+            journal = clean(e.get("container-title"))
+            vol = e.get("volume", "")
+            page = clean(e.get("page", "")).replace("--", "–")
+            ref = f"{fmt_authors(e.get('author', []))} {y}. {title}. "
+            if journal:
+                ref += f"*{journal}*"
+                if vol:
+                    ref += f" {vol}"
+                if page:
+                    ref += f":{page}" if vol else f" {page}"
+                ref += "."
+            url = doi_url(e.get("DOI")) or e.get("URL", "")
+            if url:
+                ref += f' <a class="pub-link" href="{url}">DOI</a>'
+            lines.append(f"::: pub\n{ref}\n:::\n")
+    OUT.write_text("\n".join(lines), encoding="utf-8")
+
+    # CSL-JSON copies (titles as typed) for pages that cite with [@key]
+    for bib in sorted((ROOT / "data").glob("*.bib")):
+        items = json.loads(subprocess.run(["pandoc", str(bib), "-t", "csljson"],
+                           check=True, capture_output=True, text=True).stdout)
+        titles = raw_titles(bib.read_text(encoding="utf-8"))
+        for it in items:
+            if it["id"] in titles:
+                it["title"] = clean(titles[it["id"]])
+            if it.get("DOI"):
+                it["DOI"] = doi_url(it["DOI"]).replace("https://doi.org/", "")
+        bib.with_suffix(".json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Wrote {total} unique publications ({len(data) - total} duplicates/blank removed)")
+
+
+if __name__ == "__main__":
+    main()

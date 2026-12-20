@@ -1,0 +1,19 @@
+---
+title: Congratulations, Dr. Tabima!
+date: '2018-08-11'
+description: Congratulations to Javier Tabima on graduating with a Ph.D. in Plant
+  Pathology from Oregon State University.
+image: featured.jpg
+---
+:clap: Congratulations to [**Javier Tabima**](http://people.oregonstate.edu/~tabimaj/), who graduated with a stellar record with a Ph.D. in Plant Pathology from Oregon State University. Besides getting many travel awards, Javier has also been awarded several prestigious awards including:
+
+- CAS Savery Outstanding Doctoral Student Award. 2017. College of Agricultural
+Sciences, Oregon State University
+- Lenore Bayley Fellow (2016-2017). Oregon State University. [Link at OSU](http://gradschool.oregonstate.edu/awards/recipients/javier-tabima).
+- Invited Oral Presentation “Searching for genomic signatures of host jumping onto
+raspberry and strawberry in two Phytophthora sister taxa”. American
+- Invited special session talk: “Plant Pathologist of the Future”, American Phytopathological Society meeting. 2016. Representing APS Pacific Division.
+
+![](featured.jpg)
+
+*Image credit: NJ Grünwald*

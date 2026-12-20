@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - images/
+  pre-render: python3 scripts/build_publications.py
+  render:
+    - "*.qmd"
+    - "news/**/*.qmd"
+
+website:
+  title: "Grünwald Lab"
+  description: "Ecology, evolution and genomics of emerging plant pathogens — USDA ARS and Oregon State University."
+  site-url: "https://grunwald.github.io/grunwaldlab/"
+  repo-url: "https://github.com/grunwald/grunwaldlab"
+  favicon: images/logo.svg
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: false
+  open-graph: true
+  navbar:
+    logo: images/logo.svg
+    title: "Grünwald Lab"
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Software
+        href: tools.qmd
+      - text: People
+        href: people.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: News
+        href: news/index.qmd
+      - text: Contact
+        href: contact.qmd
+      - icon: github
+        href: https://github.com/grunwaldlab
+        aria-label: GitHub
+  page-footer:
+    background: "#16291d"
+    left: |
+      **Grünwald Lab** · Horticultural Crops Research Unit, USDA ARS<br>
+      3420 NW Orchard Ave., Corvallis, OR 97330
+    center: |
+      [![](images/ars-logo.png){width=56 alt="USDA ARS"}](https://www.ars.usda.gov/)
+      [![](images/osu-logo.jpg){width=56 alt="Oregon State University"}](https://bpp.oregonstate.edu/)
+    right:
+      - icon: github
+        href: https://github.com/grunwaldlab
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=t55Dt5sAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: person-badge
+        href: https://orcid.org/0000-0003-1656-7602
+        aria-label: ORCID
+      - icon: rss
+        href: news/index.xml
+
+format:
+  html:
+    grid:
+      body-width: 1040px
+    theme: [litera, styles.scss]
+    from: markdown+emoji
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: false
+
+execute:
+  freeze: auto

@@ -1,0 +1,71 @@
+---
+title: "Research"
+subtitle: "Ecology, evolution and genomics of emerging plant pathogens"
+bibliography: [data/lab-biblio.json, data/research-refs.json]
+csl: data/aps.csl
+reference-section-title: "Selected references"
+---
+
+The lab is part of the USDA ARS Horticultural Crops Research Unit in Corvallis, Oregon, and affiliated with the Department of Botany and Plant Pathology at Oregon State University. We focus on how plant pathogens emerge and spread, and on building approaches to detect and characterize them.
+
+::: theme-block
+<div>
+
+[Theme 1]{.eyebrow}
+
+## Emergence & migration of exotic pathogens
+
+The sudden oak death pathogen *Phytophthora ramorum* is our model for understanding pathogen emergence. Using evolutionary and population genetic analyses, we documented how it emerged [@Grunwald2012emergence; @Goss2009PLospathogens]. Infections occur in Europe and North America, where distinct clonal lineages (EU1, NA1, NA2 and others) are found [@Grunwald2008ramorum]. Ancient divergence of these lineages indicates that *P. ramorum* originated from reproductively isolated populations and underwent several global migration events [@goss2009Ancient]. Genomic biosurveillance has since detected a sexual hybrid in the field [@hamelin2022genomic].
+
+</div>
+
+![Inferred migration pathways of the three clonal lineages of *P. ramorum*.](images/ramorum-emergence.png)
+:::
+
+::: {.theme-block .flip}
+<div>
+
+[Theme 2]{.eyebrow}
+
+## Origins & evolution of *Phytophthora*
+
+Comparative and population genomics let us trace where pathogens came from and how they adapt to new hosts. For example, phylogeographic analyses point to central Mexico as the center of origin of *P. infestans*, the cause of potato late blight and the Irish famine [@Goss2014IrishFamine]. We also study other emerging pathogens, including bacteria [@Davise01280_18].
+
+</div>
+
+![Ancestral state reconstruction places the root of *Phytophthora* clade 1c in Mexico (Goss et al. 2014).](images/infestans-origin.jpg)
+:::
+
+::: theme-block
+<div>
+
+[Theme 3]{.eyebrow}
+
+## Genomic surveillance & diagnostics
+
+Whole genome sequencing offers an organism-agnostic way to respond to new pathogen threats. We develop open, automated workflows that take raw reads to species- and strain-level identification, such as the nf-core pipeline **PathogenSurveillance** [@foster2025pathogensurveillance], and tools for designing CRISPR and PCR-based diagnostic assays from genome data, such as **krisp** [@foster2024krisp].
+
+</div>
+
+::: {.tool-card .featured style="grid-template-columns: 1fr; grid-column: auto;"}
+![](images/nf-core-logo.png){.nf alt="nf-core" style="max-width: 260px;"}
+
+`nf-core/pathogensurveillance` runs on any Linux system, handles short- and long-read data and mixed prokaryote/eukaryote samples, and produces interactive HTML reports.
+
+[See the pipeline →](tools.qmd)
+:::
+:::
+
+::: {.theme-block .flip}
+<div>
+
+[Theme 4]{.eyebrow}
+
+## Computational tools for population genomics & microbiomes
+
+We have developed widely used R and Python packages, including `poppr`, `vcfR`, `metacoder`, `taxa`, `effectR` and `heattree` [@Kamvar_2014; @Grunwald2015Novel; @Grunwald2016_vcfr; @Knaus_2018inferring; @Foster_2017; @Foster_2018; @tabima2018effectr]. These tools characterize pathogen emergence using population genetics, genomics and community ecology of microbiomes, and come with extensive educational resources.
+
+</div>
+
+![Heat-trees produced with our `metacoder` R package [@Foster_2017].](images/heat-tree.png)
+:::

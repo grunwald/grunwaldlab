@@ -1,0 +1,103 @@
+---
+pagetitle: "Grünwald Lab · Emerging plant pathogens"
+page-layout: custom
+section-divs: false
+listing:
+  id: latest-news
+  contents: "news/*/index.qmd"
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  fields: [image, date, title, description]
+  image-height: 190px
+  image-placeholder: images/news-placeholder.jpg
+  max-description-length: 140
+  date-format: "MMM D, YYYY"
+---
+
+```{=html}
+<div class="hero" style="background-image: linear-gradient(100deg, rgba(14,30,20,.92) 0%, rgba(14,30,20,.72) 45%, rgba(14,30,20,.15) 100%), url('images/hero-sod.jpg');">
+  <div class="hero-inner">
+    <div class="eyebrow">USDA ARS &middot; Oregon State University &middot; Corvallis, Oregon</div>
+    <h1>How plant pathogens emerge &mdash; and the tools to stop them</h1>
+    <p class="lead">We study the ecology, evolution and genomics of emerging plant pathogens, especially <em>Phytophthora</em>, and build open-source software that helps others do the same.</p>
+    <a class="btn-hero solid" href="research.html">Explore our research</a>
+    <a class="btn-hero ghost" href="tools.html">Software &amp; databases</a>
+  </div>
+  <div class="credit">Tanoak mortality from sudden oak death, Bolinas, California</div>
+</div>
+```
+
+::: home-section
+::: intro
+<div>
+
+[About the lab]{.eyebrow}
+
+[We combine genomics, epidemiology and bioinformatics with translational research to address some of the fundamental challenges posed by plant diseases.]{.big}
+
+The genus *Phytophthora* contains some of the most destructive pathogens of agricultural and forest crops — from *P. ramorum*, the exotic cause of sudden oak death, to *P. infestans*, the cause of the Irish potato famine. Much of our work aims at practical outcomes for disease management, diagnostics and biosurveillance.
+
+</div>
+
+::: stats
+<div><strong>215</strong><span>publications since 1994</span></div>
+<div><strong>14</strong><span>open-source tools &amp; databases</span></div>
+<div><strong>70+</strong><span>trainees &amp; visiting scientists</span></div>
+:::
+:::
+:::
+
+::: home-section
+::: section-head
+## Research themes
+[All research →](research.qmd)
+:::
+
+::: card-grid
+::: theme-card
+![](images/ramorum-emergence.png){alt="Migration pathways of the sudden oak death pathogen"}
+
+::: body
+### Emergence & migration
+How exotic pathogens like *P. ramorum* arrive, spread and adapt — reconstructed from population genetic and genomic data.
+:::
+:::
+
+::: theme-card
+![](images/infestans-origin.jpg){alt="Ancestral state reconstruction of Phytophthora clade 1c"}
+
+::: body
+### Origins & evolution
+Comparative and evolutionary genomics of *Phytophthora*, from the Mexican origin of the potato late blight pathogen to new host jumps.
+:::
+:::
+
+::: theme-card
+![](images/heat-tree.png){alt="Heat-trees made with the metacoder R package"}
+
+::: body
+### Tools for surveillance
+Pipelines, packages and databases for pathogen diagnostics, population genomics and microbiome analysis.
+:::
+:::
+:::
+:::
+
+::: home-section
+::: section-head
+## Latest news
+[All news →](news/index.qmd)
+:::
+
+::: {#latest-news}
+:::
+:::
+
+::: home-section
+::: callout-cta
+## Join us
+
+We welcome inquiries from prospective graduate students, postdocs and visiting scientists interested in plant pathogen genomics and computational biology. [Get in touch →](contact.qmd)
+:::
+:::

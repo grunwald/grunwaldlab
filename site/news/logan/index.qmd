@@ -1,0 +1,6 @@
+---
+title: Welcome, Logan!
+date: '2024-04-01'
+description: Logan Blair joins the Grunwald lab.
+---
+We warmly welcome USDA ARS postdoc Logan Blair to the Grunwald lab. He will join the team to further develop the `nf-core\pathogensurveillance` computational pipeline to diagnose pathogens using whole genome sequences. He will also conduct population genomic research on **Phytophthora** pathogens.
