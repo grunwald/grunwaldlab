@@ -20,6 +20,15 @@ OUT = ROOT / "_publications-list.md"
 HIGHLIGHT = {"grünwald", "grunwald"}
 
 
+def pandoc_cmd():
+    """Standalone pandoc if installed, else the copy bundled with Quarto
+    (GitHub Actions only has the bundled one)."""
+    import shutil
+    if shutil.which("pandoc"):
+        return ["pandoc"]
+    return ["quarto", "pandoc"]
+
+
 def norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", s.lower())
@@ -109,7 +118,7 @@ def doi_url(d):
 
 def main():
     data = json.loads(subprocess.run(
-        ["pandoc", str(BIB), "-t", "csljson"], check=True,
+        pandoc_cmd() + [str(BIB), "-t", "csljson"], check=True,
         capture_output=True, text=True).stdout)
 
     raw = raw_titles(BIB.read_text(encoding="utf-8"))
@@ -157,7 +166,7 @@ def main():
 
     # CSL-JSON copies (titles as typed) for pages that cite with [@key]
     for bib in sorted((ROOT / "data").glob("*.bib")):
-        items = json.loads(subprocess.run(["pandoc", str(bib), "-t", "csljson"],
+        items = json.loads(subprocess.run(pandoc_cmd() + [str(bib), "-t", "csljson"],
                            check=True, capture_output=True, text=True).stdout)
         titles = raw_titles(bib.read_text(encoding="utf-8"))
         for it in items:
