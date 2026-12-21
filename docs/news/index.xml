@@ -128,12 +128,19 @@
 <p>Teddy completed her PhD with Dave Gent. Her dissertation, <em>A multifaceted investigation of</em> Fusarium sambucinum <em>and Fusarium canker of hop: Insights into an emerging plant disease in the United States</em>, examined a disease that is newly emerging in U.S. hop production.</p>
 <p>In our labs, Teddy will develop new ways to detect and characterize plant pathogens in air samples, combining metagenomic sequencing with a range of computational approaches.</p>
 <p>Welcome, Teddy!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/teddy-borland/featured.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Teddy Borland.</figcaption>
+</figure>
+</div>
 
 
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/teddy-borland/</guid>
   <pubDate>Tue, 31 Mar 2026 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/teddy-borland/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Preprint and first release of PathogenSurveillance</title>
