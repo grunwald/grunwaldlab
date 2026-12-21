@@ -1,9 +1,10 @@
 [
   {
-    "listing": "/news/index.html",
+    "listing": "/index.html",
     "items": [
       "/news/claire-worthy/index.html",
       "/news/heat-tree-paper/index.html",
+      "/news/teddy-borland/index.html",
       "/news/pathogensurveillance/index.html",
       "/news/hayden-johnson/index.html",
       "/news/plantopia-podcast/index.html",
@@ -29,10 +30,11 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/news/index.html",
     "items": [
       "/news/claire-worthy/index.html",
       "/news/heat-tree-paper/index.html",
+      "/news/teddy-borland/index.html",
       "/news/pathogensurveillance/index.html",
       "/news/hayden-johnson/index.html",
       "/news/plantopia-podcast/index.html",

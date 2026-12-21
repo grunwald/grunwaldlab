@@ -1,0 +1,13 @@
+---
+title: "Welcome, Teddy!"
+date: 2026-03-31
+description: "Dr. Teddy Borland joins the lab as a postdoc to detect plant pathogens in air samples using metagenomic sequencing."
+---
+
+Please join us in welcoming [Dr. Theodora (Teddy) Borland](https://www.linkedin.com/in/theodora-borland-6298a52b0/), who has joined us as a **postdoctoral scientist** working with Walt Mahaffee, Jeff Chang and Nik Grünwald.
+
+Teddy completed her PhD with Dave Gent. Her dissertation, *A multifaceted investigation of* Fusarium sambucinum *and Fusarium canker of hop: Insights into an emerging plant disease in the United States*, examined a disease that is newly emerging in U.S. hop production.
+
+In our labs, Teddy will develop new ways to detect and characterize plant pathogens in air samples, combining metagenomic sequencing with a range of computational approaches.
+
+Welcome, Teddy!
