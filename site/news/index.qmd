@@ -1,5 +1,7 @@
 ---
 title: "News"
+aliases:
+  - /post/index.html
 subtitle: "Awards, new papers, software releases and lab life"
 listing:
   contents: "*/index.qmd"

@@ -7,6 +7,8 @@ description: Thanks for inviting me to give a seminar and workshop on our R popu
   blight resistance and population structure of _Phytophthora infestans_' in Lima,
   Peru.
 image: featured.jpg
+aliases:
+  - /post/cip-workshop/index.html
 ---
 I was lucky to be invited to a workshop that also featured my dear colleague Jim Bradeen. We both gave a seminar on our work. I then gave a hands-on workshop on conducting population genomic data analysis in R. It was fun working with a very active group of colleagues from South America. I thank Willmer Perez and Jorge Andrade for inviting me. 
 

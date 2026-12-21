@@ -1,9 +1,12 @@
 project:
   type: website
-  output-dir: _site
+  output-dir: ../docs
   resources:
     - images/
     - widgets/
+    - files/
+    - img/
+    - .nojekyll
   pre-render: python3 scripts/build_publications.py
   render:
     - "*.qmd"

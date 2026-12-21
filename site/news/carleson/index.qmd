@@ -4,6 +4,8 @@ date: '2021-08-18'
 description: Congratulations to Nick on the award of a competitive USDA NIFA predoctoral
   fellowship.
 image: featured.png
+aliases:
+  - /post/carleson/index.html
 ---
 Congratulations to Nick Carelson for obtaining a competitive USDA NIFA predoctoral fellowship. The grant aims to cultivate future academic, industry, or government leaders who can solve emerging agricultural challenges of the 21st century. Nick's award will support his research on evolutionary genomics of the sudden oak death pathogen, Phytophthora ramorum.
 

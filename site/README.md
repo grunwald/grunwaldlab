@@ -47,6 +47,8 @@ Text of the post.
 The home page shows the three newest posts automatically; there is also an RSS feed at `news/index.xml`.
 
 ## Publishing
-`.github/workflows/quarto-site.yml` renders the site and pushes it to the `gh-pages` branch. It runs only when started manually (Actions tab → *Build and publish Quarto site* → *Run workflow*). After the first run, switch GitHub Pages (Settings → Pages) to serve from `gh-pages`.
+GitHub Pages serves the `docs/` folder on `main`. You don't need to render or commit `docs/` yourself: whenever a change to `site/` reaches `main`, the *Build website* workflow (`.github/workflows/build-site.yml`) renders the site into `docs/` and commits it. To rebuild by hand: Actions tab → *Build website* → *Run workflow*. To render locally: `cd site && quarto render` (writes to `../docs`).
+
+Old addresses keep working: each news post redirects from its old `/post/...` URL, and the PDFs and images under `files/` and `img/` are kept at their old paths. The old Hugo/blogdown source in the repository root is no longer used to build the site.
 
 `scripts/migrate_from_hugo.py` was a one-off script used to copy the old posts and images over.

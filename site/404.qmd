@@ -1,0 +1,5 @@
+---
+title: "Page not found"
+---
+
+The page you were looking for has moved or no longer exists. Try the [home page](/index.qmd), [publications](/publications.qmd) or the search box above.

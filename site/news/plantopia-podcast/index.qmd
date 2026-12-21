@@ -10,6 +10,8 @@ description: Healthy plants are the foundation for life on our planet. They prod
   world of plant health in company with plant pathologists—people on a mission to
   protect plants and our food supply.
 image: featured.jpg
+aliases:
+  - /post/plantopia-podcast/index.html
 ---
 **About this Episode**
 

@@ -1,0 +1,33 @@
+# Rebuilds the website whenever anything in site/ changes on main
+# (including merged "New publications found" pull requests), and commits
+# the rendered pages to docs/, which GitHub Pages serves.
+name: Build website
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/build-site.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render site into docs/
+        working-directory: site
+        run: quarto render
+      - name: Commit rendered site
+        run: |
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Rebuild website" && git push; fi

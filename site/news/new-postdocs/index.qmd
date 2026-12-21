@@ -3,5 +3,7 @@ title: Welcoming Martha, Fernanda, Ricardo and Zach!
 date: '2021-08-15'
 description: Drs. Martha Sudermann, Fernanda Iruegas Bocardo, Ricardo I. Alcalá-Briseño,
   and Zach Foster join the Chang, LeBoldus and Grunwald labs.
+aliases:
+  - /post/new-postdocs/index.html
 ---
 We warmly welcome a cluster hire of four postdocs to collaborate on developing novel approaches for tracing pathogens and microbiomes using whole genome sequences, transcriptomics and population/comparative genomics. This is a joint effort with Jared LeBoldus and Jeff Chang at Oregon State University.

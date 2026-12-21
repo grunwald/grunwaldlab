@@ -1,0 +1,513 @@
+[
+  {
+    "objectID": "tools.html",
+    "href": "tools.html",
+    "title": "Software, databases & resources",
+    "section": "",
+    "text": "Our JavaScript widgets run in any web browser and power the R and Python packages below. The demos are live: zoom, pan, recolor by metadata and export images from each widget’s menu. Together, the three widgets make up the interactive reports of the PathogenSurveillance pipeline.\n\n\n\nA PathogenSurveillance report for 29 Xanthomonas hortorum samples: minimum spanning network, sample map and core-gene phylogeny.\n\n\n\n\n\n\n\nJavaScript\n\nInteractive phylogenetic and taxonomic trees with metadata mapped to color, size and labels; circular or rectangular layouts.\n\nDocumentation GitHub R package Python package Paper\n\n\n\nLoading interactive tree…\nExample data: MLSA tree of 86 Agrobacterium and Rhizobium strains colored by host type, from Weisberg et al. 2020, Science 368:eaba5256.\n\n\n\n\n\n\nJavaScript\n\nInteractive minimum spanning networks from aligned FASTA, VCF or distance data, with metadata coloring, grouping, clustering and SVG/PNG/PDF export.\n\nGitHub R package Python package\n\n\n\nLoading interactive network…\nExample data: GBS genotypes of 94 Phytophthora rubi isolates (615 variants) colored by state, from Tabima et al. 2018, MPMI 31:614–622. Edge weights count differing genotype calls.\n\n\n\n\n\n\nJavaScript\n\nInteractive maps of sample locations, with markers colored and sized by any metadata column; nearby samples cluster into pie charts as you zoom out. Built on Leaflet and OpenStreetMap.\n\nGitHub\n\n\n\nLoading interactive map…\nExample data: the 10-sample bacterial test set shipped with PathogenSurveillance, colored by species; locations are illustrative."
+  },
+  {
+    "objectID": "tools.html#interactive-visualization",
+    "href": "tools.html#interactive-visualization",
+    "title": "Software, databases & resources",
+    "section": "",
+    "text": "Our JavaScript widgets run in any web browser and power the R and Python packages below. The demos are live: zoom, pan, recolor by metadata and export images from each widget’s menu. Together, the three widgets make up the interactive reports of the PathogenSurveillance pipeline.\n\n\n\nA PathogenSurveillance report for 29 Xanthomonas hortorum samples: minimum spanning network, sample map and core-gene phylogeny.\n\n\n\n\n\n\n\nJavaScript\n\nInteractive phylogenetic and taxonomic trees with metadata mapped to color, size and labels; circular or rectangular layouts.\n\nDocumentation GitHub R package Python package Paper\n\n\n\nLoading interactive tree…\nExample data: MLSA tree of 86 Agrobacterium and Rhizobium strains colored by host type, from Weisberg et al. 2020, Science 368:eaba5256.\n\n\n\n\n\n\nJavaScript\n\nInteractive minimum spanning networks from aligned FASTA, VCF or distance data, with metadata coloring, grouping, clustering and SVG/PNG/PDF export.\n\nGitHub R package Python package\n\n\n\nLoading interactive network…\nExample data: GBS genotypes of 94 Phytophthora rubi isolates (615 variants) colored by state, from Tabima et al. 2018, MPMI 31:614–622. Edge weights count differing genotype calls.\n\n\n\n\n\n\nJavaScript\n\nInteractive maps of sample locations, with markers colored and sized by any metadata column; nearby samples cluster into pie charts as you zoom out. Built on Leaflet and OpenStreetMap.\n\nGitHub\n\n\n\nLoading interactive map…\nExample data: the 10-sample bacterial test set shipped with PathogenSurveillance, colored by species; locations are illustrative."
+  },
+  {
+    "objectID": "tools.html#packages-pipelines",
+    "href": "tools.html#packages-pipelines",
+    "title": "Software, databases & resources",
+    "section": "Packages & pipelines",
+    "text": "Packages & pipelines\n\n\n\n\n\n\nnf-core/pathogensurveillance\n\nNextflow\n\nA population genomic pipeline for pathogen identification, variant detection and biosurveillance. Takes raw short or long reads from prokaryotes and/or eukaryotes and produces interactive reports with phylogenies and minimum spanning networks.\n\nPipeline docs GitHub Preprint\n\n\n \n\n\n\n\n\n\nheat-tree\n\nJavaScript\n\nThe browser library behind heattree and heattree_py: interactive, embeddable phylogenetic trees. Try it above.\n\nDocs GitHub Paper\n\n\n\n\n\nmsnwidget\n\nJavaScript\n\nInteractive minimum spanning networks for genomic data, with R and Python wrappers. Try it above.\n\nGitHub R Python\n\n\n\n\n\nmeta-map-widget\n\nJavaScript\n\nInteractive sample maps colored and sized by metadata, with pie-chart clustering. Try it above.\n\nGitHub\n\n\n\n\n\npoppr\n\nR\n\nPopulation genetic analysis of clonal, partially clonal and sexual populations.\n\nPaper Primer GitHub News\n\n\n \n\n\n\n\n\nvcfR\n\nR\n\nQuality control, manipulation and visualization of variant call format (VCF) data.\n\nPaper Docs GitHub\n\n\n \n\n\n\n\n\nmetacoder\n\nR\n\nHeat-trees and tools for visualizing and manipulating microbiome community data.\n\nPaper Docs GitHub\n\n\n \n\n\n\n\n\nheattree\n\nR\n\nVisualize, edit and export phylogenetic trees with an interactive viewer/editor.\n\nPaper GitHub\n\n\n \n\n\n\n\n\nheattree_py\n\nPython\n\nThe same interactive phylogenetic tree viewer/editor, for Python and Jupyter.\n\nPaper GitHub\n\n\n \n\n\n\n\n\nkrisp\n\nPython\n\nDesign CRISPR-Cas and PCR-based diagnostic assays from whole genome or VCF data.\n\nPaper GitHub\n\n\n \n\n\n\n\n\ndemulticoder\n\nR\n\nSimultaneous analysis of multiplexed metabarcodes.\n\nGitHub\n\n\n \n\n\n\n\n\ntaxa\n\nR\n\nClasses and methods for hierarchical and taxonomic data (rOpenSci).\n\nPaper GitHub\n\n\n \n\n\n\n\n\neffectR\n\nR\n\nPredict candidate RxLR and CRN effectors in pathogen genomes.\n\nPaper GitHub\n\n\n \n\n\n\n\n\npopprxl\n\nR\n\nImport GenAlEx Excel data into poppr.\n\nGitHub"
+  },
+  {
+    "objectID": "tools.html#databases-web-tools",
+    "href": "tools.html#databases-web-tools",
+    "title": "Software, databases & resources",
+    "section": "Databases & web tools",
+    "text": "Databases & web tools\n\n\n\n\nPhytophthora-ID\n\nWeb\n\nIdentify Phytophthora species and genotypes using BLAST and R.\n\nOpen site\n\n\n\n\n\nOomyceteDB\n\nDatabase\n\nCurated, aligned and annotated oomycete rps10 barcode sequences for metabarcoding, downloadable or searchable by BLAST.\n\nOpen site\n\n\n\n\n\nMicrobe-ID\n\nWeb\n\nA customizable toolbox for sequence-based species identification and marker-based strain identification.\n\nOpen site"
+  },
+  {
+    "objectID": "tools.html#tutorials-primers",
+    "href": "tools.html#tutorials-primers",
+    "title": "Software, databases & resources",
+    "section": "Tutorials & primers",
+    "text": "Tutorials & primers\n\n\nPopulation genetics & genomics in R\nHands-on primer built around poppr and vcfR.\n\nRead the primer\n\n\n\nMicrobiome community data in R\nWorkshop materials for analyzing amplicon and community data with metacoder and taxa.\n\nRead the tutorial\n\n\n\nReproducible science in R\nPractices for reproducible, version-controlled data analysis.\n\nRead the guide"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "215 publications, 1994–2026"
+  },
+  {
+    "objectID": "publications.html#in-press",
+    "href": "publications.html#in-press",
+    "title": "Publications",
+    "section": "In press",
+    "text": "In press\n\nIruegas Bocardo, F., Weisberg, A. J., Riutta, E. R., Kilday, K. B., Bonkowski, J. C., Creswell, T. C., Daughtrey, M., Rane, K. K., Grünwald, N. J., Chang, J. H., et al. In press. Whole genome sequencing-based tracing of a 2022 introduction and outbreak of Xanthomonas hortorum pv. pelargonii. Phytopathology. DOI"
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\n\nBriseño, R. I. A., Feau, N., Gomez-Gallego, M., Muller, E., Marcais, B., Aguayo, J., Grünwald, N. J., and LeBoldus, J. M. 2026. Cryptostroma corticale, a plant pathogen associated with a human immune respiratory syndrome displaying mixed viral infections of mycoviruses. Virology 110815. DOI\n\n\nFoster, Z. S., Chang, J. H., and Grünwald, N. J. 2026. Heat-tree: Cross-platform software for interactive and embeddable phylogenetic tree visualization and editing. PhytoFrontiers. DOI\n\n\nHoyt, B. K., Shands, A. C., Crane, J. H., Navia-Urrutia, M., Gazis, R., Cano, L. M., Adhikari, A., Tian, M., Jifon, J., Goenaga, R., et al. 2026. Phylogenomic analysis of Phytophthora cinnamomi collected from avocado in the United States reveals links to the two A2 panglobal clonal lineages. Frontiers in Plant Science 17:1870818. DOI\n\n\nKurth, M. E. G., Sudermann, M. A., Daniels, H. A., Grunwald, N. J., Chang, J. H., LeBoldus, J. M., et al. 2026. Impacts of Sudden Oak Death Treatment and Wildfire on the Soil Microbial Communities of Douglas-fir/Tanoak Forests. PhytoFrontiers. DOI\n\n\nZaccaron, A. Z., Lassagne, A., Søndreli, K. L., Sudermann, M. A., Alcala Briseno, R. I., Grünwald, N. J., Weisberg, A. J., and LeBoldus, J. M. 2026. The poplar pathogen Sphaerulina musiva has a dynamic genome architecture marked by chromosomal inversions and changes in transposable element abundance. Microbial genomics 12:001603. DOI"
+  },
+  {
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2025",
+    "text": "2025\n\nAnderson, R. G., Chang, J. H., Dangl, J. L., Dinkeloo, K., Donofrio, N., Eulgem, T., Grünwald, N. J., Herlihy, J., Long, T., Mukhtar, M. S., et al. 2025. John Matthew McDowell: A Visionary Leader in Molecular Oomycete-Plant Interactions and a Wonderful Mentor and Friend to Many. Molecular Plant-Microbe Interactions 38:491–496. DOI\n\n\nBrasier, C. M., Grünwald, N. J., Bourret, T. B., Govers, F., Scanu, B., Cooke, D. E., Bose, T., Hawksworth, D. L., Abad, Z. G., Albarracin, M. V., et al. 2025. Preserving the Biologically Coherent Generic Concept of Phytophthora,” Plant Destroyer”. Phytopathology 115:573–586. DOI\n\n\nCauldron, N. C., Press, C. M., Weisberg, A. J., Horta Jung, M., Corcobado, T., Webber, J. F., Kageyama, K., Hieno, A., Masuya, H., Uematsu, S., et al. 2025. Intraspecific Variation and Recent Loss of Ancient, Conserved Effector Genes in the Sudden Oak Death Pathogen Phytophthora ramorum. Molecular Plant-Microbe Interactions. DOI\n\n\nCauldron, N. C., Sudermann, M. A., Parada-Rojas, C. H., and Grünwald, N. J. 2025. Annotation of RxLR Effectors in Oomycete Genomes. Methods Mol. Biol. 151–168. DOI\n\n\nDeuitch, E. M. T., Rooney-Latham, S., Blomquist, C. L., Belisle, W. H., Soriano, M. C., and Grunwald, N. 2025. First Report of Phytophthora ramorum Causing Leaf Spot on Arbutus reyorum ’Marina’in the United States. Plant Disease. DOI\n\n\nFoster, Z. S., Sudermann, M. A., Parada Rojas, C. H., Blair, L. K., Iruegas Bocardo, F., Dhakal, U., Weisberg, A. J., Phan, H., Chang, J. H., and Grunwald, N. J. 2025. PathogenSurveillance: an automated pipeline for population genomic analyses and pathogen identification. bioRxiv 2025–10. DOI\n\n\nFrankel, S. J., Garbelotto, M., Jones, C., Grünwald, N. J., and Venette, R. C. 2025. The perils of naïve use of open-source data: A comment on “Spatiotemporal distribution of sudden oak death in the US and Europe”. Agricultural and Forest Meteorology 368:110553. DOI\n\n\nIruegas-Bocardo, F., Sutton, W., Buchanan, R. A., Grünwald, N. J., Chang, J. H., and Putnam, M. L. 2025. Canker and dieback of Alnus rubra is caused by Lonsdalea quercina. Phytopathology 112–116. DOI\n\n\nO’Dwyer, J. P., Lutz, J. A., Schappe, T., Alegre, D., Black, A. N., Grünwald, N. J., and Jones, F. A. 2025. Genomic demography predicts community dynamics in a temperate montane forest. Science 389:eadu6396. DOI\n\n\nShands, A. C., Mondragon-Flores, A., Valencia, V., Hua, V., Cauldron, N. C., Grunwald, N. J., Fernandez-Pavia, S. P., and Manosalva, P. M. 2025. Phytophthora cinnamomi Populations Affecting Avocado in California Show Low Differentiation, Phenotypic Variability, and Introductions from Mexico. Molecular Plant-Microbe Interactions 708–721. DOI\n\n\nSudermann, M. A., Foster, Z. S., Dawson, S. C., Phan, H., Fieland, V. J., Martin, F. N., Chang, J. H., and Grünwald, N. J. 2025. Demulticoder: An R Package for the Simultaneous Analysis of Multiplexed Metabarcodes. Phytopathology. DOI"
+  },
+  {
+    "objectID": "publications.html#section-2",
+    "href": "publications.html#section-2",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\n\nBelisle, W. H., Rooney-Latham, S., Soriano, M. C., Grünwald, N., and Blomquist, C. L. 2024. First Report of Phytophthora ramorum Causing Leaf Spots on Cornus capitata (Evergreen Dogwood) in United States. Plant Disease. DOI\n\n\nFoster, Z. S., Tupper, A. S., Press, C. M., and Grünwald, N. J. 2024. Krisp: A Python package to aid in the design of CRISPR and amplification-based diagnostic assays from whole genome sequencing data. PLOS Computational Biology 20:e1012139. DOI\n\n\nGrünwald, N. J., Bock, C. H., Chang, J. H., De Souza, A. A., Ponte, E. M. D., Toit, L. J., Dorrance, A. E., Dung, J., Gent, D., Goss, E. M., et al. 2024. Open access and reproducibility in plant pathology research: Guidelines and best practices. Phytopathology PHYTO-12. DOI\n\n\nKozanitas, M., Knaus, B. J., Tabima, J. F., Grünwald, N. J., and Garbelotto, M. 2024. Climatic variability, spatial heterogeneity and the presence of multiple hosts drive the population structure of the pathogen Phytophthora ramorum and the epidemiology of Sudden Oak Death. Ecography e07012. DOI\n\n\nSudermann, M. A., Foster, Z. S., Chang, J. H., and Grünwald, N. J. 2024. Metabarcoding for plant pathologists. Canadian Journal of Plant Pathology 46:142–160. DOI"
+  },
+  {
+    "objectID": "publications.html#section-3",
+    "href": "publications.html#section-3",
+    "title": "Publications",
+    "section": "2023",
+    "text": "2023\n\nKronmiller, B. A., Feau, N., Shen, D., Tabima, J. F., Ali, S. S., Armitage, A. D., Arredondo, F., Bailey, B. A., Bollmann, S. R., Dale, A., et al. 2023. Comparative genomic analysis of 31 phytophthora genomes reveals genome plasticity and horizontal gene transfer. Molecular Plant-Microbe Interactions 36:26–46. DOI\n\n\nMullett, M. S., Van Poucke, K., Haegeman, A., Focquet, F., Cauldron, N. C., Knaus, B. J., Horta Jung, M., Kageyama, K., Hieno, A., Masuja, H., et al. 2023. Phylogeography and population structure of the global, wide host-range hybrid pathogen Phytophthora x cambivora. IMA fungus 14:4. DOI\n\n\nRott, P. C., Grinstead, S., Dallot, S., Foster, Z. S., Daugrois, J.-H., Fernandez, E., Kaye, C. J., Hendrickson, L., Hu, X., Adhikari, B., et al. 2023. Genetic Diversity, Evolution, and Diagnosis of Sugarcane Yellow Leaf Virus from 19 Sugarcane-Producing Locations Worldwide. Plant Disease. DOI\n\n\nTsykun, T., Mishra, B., Ploch, S., Alcala Briseno, R. I., Prospero, S., Grünwald, N., and Thines, M. 2023. High quality genome of the tree pathogen Phytophthora plurivora-a novel resource for epidemiological research. PhytoFrontiers. DOI"
+  },
+  {
+    "objectID": "publications.html#section-4",
+    "href": "publications.html#section-4",
+    "title": "Publications",
+    "section": "2022",
+    "text": "2022\n\nCarleson, N. C., Press, C. M., and Grünwald, N. J. 2022. High-quality, phased genomes of Phytophthora ramorum Clonal Lineages NA1 and EU1. Molecular Plant-Microbe Interactions 35:360–363. DOI\n\n\nCox, M. P., Guo, Y., Winter, D. J., Sen, D., Cauldron, N. C., Shiller, J., Bradley, E. L., Ganley, A. R., Gerth, M. L., Lacey, R. F., et al. 2022. Chromosome-level assembly of the Phytophthora agathidicida genome reveals adaptation in effector gene families. Frontiers in Microbiology 4304. DOI\n\n\nFoster, Z. S., Albornoz, F. E., Fieland, V. J., Larsen, M. M., Jones, F. A., Tyler, B. M., Nguyen, H. D., Burgess, T. I., Riddell, C., Voglmayr, H., et al. 2022. A new oomycete metabarcoding method using the rps10 gene. Phytobiomes Journal 6:214–226. DOI\n\n\nGrünwald, N., Brown, C., Ip, H. S., and Chang, J. H. 2022. Genetic Processes Facilitating Pathogen Emergence. Tactical sciences for biosecurity in animal and plant systems 32–53.\n\n\nHamelin, R. C., Bilodeau, G. J., Heinzelmann, R., Hrywkiw, K., Capron, A., Dort, E., Dale, A. L., Giroux, E., Kus, S., Carleson, N. C., et al. 2022. Genomic biosurveillance detects a sexual hybrid in the sudden oak death pathogen. Communications Biology 5:1–8. DOI\n\n\nKronmiller, B. A., Feau, N., Shen, D., Tabima, J. F., Ali, S. S., Armitage, A. D., Arredondo, F. D., Bailey, B. A., Bollmann, S. R., Dale, A., et al. 2022. Comparative genomic analysis of 31 Phytophthora genomes reveal genome plasticity and horizontal gene transfer. Molecular Plant-Microbe Interactions. DOI\n\n\nLeBoldus, J. M., Navarro, S. M., Kline, N., Ritokova, G., and Grünwald, N. J. 2022. Repeated emergence of sudden oak death in Oregon: Chronology, impact, and management. Plant Disease 106:3013–3021. DOI\n\n\nMestas, A., Weiland, J. E., Scagel, C. F., Grünwald, N. J., Davis, E. A., Mitchell, J. N., and Beck, B. R. 2022. Is disease induced by flooding representative of nursery conditions in rhododendrons infected with Phytophthora cinnamomi or P. plurivora?. Plant Disease 106:1157–1166. DOI\n\n\nPeterson, E. K., Grünwald, N. J., and Parke, J. L. 2022. Risk of epidemic development in nurseries from soil inoculum of Phytophthora ramorum. Phytopathology 112:1046–1054. DOI\n\n\nPeterson, E. K., Sondreli, K. L., Reeser, P., Navarro, S. M., Nichols, C., Wiese, R., Fieland, V., Grünwald, N. J., and LeBoldus, J. M. 2022. First report of the NA2 clonal lineage of the sudden oak death pathogen, Phytophthora ramorum, infecting tanoak in Oregon forests. Plant Disease 106:2537. DOI\n\n\nWeiland, J. E., Scagel, C. F., Grünwald, N. J., Davis, E. A., Beck, B. R., and Mitchell, J. N. 2022. Irrigation Frequency and Volume has Little Influence on Phytophthora Root Rot in Container-grown Rhododendron. Journal of Environmental Horticulture 40:67–78. DOI\n\n\nWeisberg, A., Davis II, E., Tabima, J., Putnam, M., Miller, M., Belcher, M., Grünwald, N., Ream, W., Lai, E.-M., Kuo, C.-H., et al. 2022. Evolution and epidemiology of global populations of nursery-associated Agrobacterium. Ecological genetics 20:26–27. DOI\n\n\nWeisberg, A. J., Miller, M., Ream, W., Grünwald, N. J., and Chang, J. H. 2022. Diversification of plasmids in a genus of pathogenic and nitrogen-fixing bacteria. Philosophical Transactions of the Royal Society B 377:20200466. DOI"
+  },
+  {
+    "objectID": "publications.html#section-5",
+    "href": "publications.html#section-5",
+    "title": "Publications",
+    "section": "2021",
+    "text": "2021\n\nBlock, M., Knaus, B. J., Wiseman, M. S., Grünwald, N. J., and Gent, D. H. 2021. Development of a diagnostic assay for race differentiation of Podosphaera macularis. Plant Disease 105:965–971. DOI\n\n\nCarleson, N. C., Daniels, H. A., Reeser, P. W., Kanaskie, A., Navarro, S. M., LeBoldus, J. M., and Grünwald, N. J. 2021. Novel introductions and epidemic dynamics of the sudden oak death pathogen Phytophthora ramorum in Oregon forests. Phytopathology 731–740. DOI\n\n\nGarbelotto, M., Dovana, F., Schmidt, D., Chee, C., Lee, C., Fieland, V., Grünwald, N. J., and Valachovic, Y. 2021. First reports of Phytophthora ramorum clonal lineages NA1 and EU1 causing Sudden Oak Death on tanoaks in Del Norte County, California. Plant Disease. DOI\n\n\nGrünwald, N. J., and Klosterman, S. J. 2021. Welcoming PhytoFrontiers into Our APS Family of Journals. PhytoFrontiers 111:68–77. DOI\n\n\nGrünwald, N. J. 2021. Entering the international year of fruits and vegetables: tradeoffs between food production and the environment. CABI Agriculture and Bioscience 2:2. DOI\n\n\nRasmussen, D. A., and Grünwald, N. J. 2021. Phylogeographic approaches to characterize the emergence of plant pathogens. Phytopathology 111:1–3. DOI\n\n\nShakya, S. K., Grünwald, N. J., Fieland, V. J., Knaus, B. J., Weiland, J. E., Maia, C., Drenth, A., Guest, D. I., Liew, E. C., Crane, C., et al. 2021. Phylogeography of the wide-host range panglobal plant pathogen Phytophthora cinnamomi. Molecular Ecology 30:5164–5178. DOI\n\n\nTabima, J. F., Gonen, L., Gómez-Gallego, M., Panda, P., Grünwald, N. J., Hansen, E. M., McDougal, R., LeBoldus, J. M., and Williams, N. M. 2021. Molecular phylogenomics and population structure of Phytophthora pluvialis. Phytopathology 111:108–115. DOI\n\n\nTaylor, C. R., and Grünwald, N. J. 2021. Growth, infection and aggressiveness of Phytophthora pathogens on Rhododendron leaves. CABI Agriculture and Bioscience 2:1–15. DOI\n\n\nWeiland, J. E., Scagel, C. F., Grünwald, N. J., Davis, E. A., and Beck, B. R. 2021. Phytophthora Species Differ in Response to Phosphorous Acid and Mefenoxam for the Management of Phytophthora Root Rot in Rhododendron. Plant Disease PDIS-09. DOI\n\n\nWeisberg, A. J., Grünwald, N. J., Savory, E. A., Putnam, M. L., and Chang, J. H. 2021. Genomic Approaches to Plant-Pathogen Epidemiology and Diagnostics. Annual Review of Phytopathology 59:311–332. DOI\n\n\nWeldon, W. A., Knaus, B. J., Grünwald, N. J., Havill, J. S., Block, M. H., Gent, D. H., Cadle-Davidson, L. E., and Gadoury, D. M. 2021. Transcriptome-Derived Amplicon Sequencing Markers Elucidate the US Podosphaera macularis Population Structure Across Feral and Commercial Plantings of Humulus lupulus. Phytopathology 111:194–203. DOI"
+  },
+  {
+    "objectID": "publications.html#section-6",
+    "href": "publications.html#section-6",
+    "title": "Publications",
+    "section": "2020",
+    "text": "2020\n\nAdams, T. M., Armitage, A. D., Sobczyk, M. K., Bates, H. J., Tabima, J. F., Kronmiller, B. A., Tyler, B. M., Grünwald, N. J., Dunwell, J. M., Nellist, C. F., et al. 2020. Genomic investigation of the strawberry pathogen Phytophthora fragariae indicates pathogenicity is associated with transcriptional variation in three key races. Frontiers in Microbiology 11:490. DOI\n\n\nDiao, Y., Larsen, M. M., Kamvar, Z. N., Zhang, C., Li, S., Wang, W., Lin, D., Peng, Q., Knaus, B. J., Foster, Z. S., et al. 2020. Genetic differentiation and clonal expansion of Chinese Botrytis cinerea populations from tomato and other crops in China. Phytopathology 110:428–439. DOI\n\n\nFoster, Z., Weiland, J. E., Scagel, C. F., and Grünwald, N. J. 2020. The composition of the fungal and oomycete microbiome of Rhododendron roots under varying growth conditions, nurseries, and cultivars. Phytobiomes Journal PBIOMES-09. DOI\n\n\nGent, D. H., Claassen, B. J., Gadoury, D., Grünwald, N. J., Knaus, B. J., Radisek, S., Weldon, W., Wiseman, M. S., and Wolfenbarger, S. N. 2020. Population Diversity and Structure of Podosphaera macularis in the Pacific Northwestern US and Other Populations. Phytopathology. DOI\n\n\nGrünwald, N. J., Marquet, P. A., and Robinson, A. 2020. Launching CABI Agriculture and Bioscience: ensuring that today’s research meets tomorrow’s global challenges in agriculture and the environment. CABI Agriculture and Bioscience 1:1–3. DOI\n\n\nKnaus, B. J., Tabima, J. F., Shakya, S. K., Judelson, H. S., and Grünwald, N. J. 2020. Genome-Wide Increased Copy Number is Associated with Emergence of Dominant Clones of the Irish Potato Famine Pathogen Phytophthora infestans. Mbio 11. DOI\n\n\nKozhar, O., Larsen, M. M., Grünwald, N. J., and Peever, T. L. 2020. Fungal evolution in anthropogenic environments: Botrytis cinerea populations infecting small fruit hosts in the Pacific Northwest rapidly adapt to human-induced selection pressures. Applied and Environmental Microbiology. DOI\n\n\nPress, C., Fieland, V., Creswell, T., Bonkowski, J., Miles, L., and Grünwald, N. J. 2020. First report of the NA2 clonal lineage of Phytophthora ramorum in Indiana. Plant Disease 104:1875. DOI\n\n\nRodrı́guez-Alvarado, G., Dı́az-Celaya, M., Grünwald, N. J., Fieland, V., Garay-Serrano, E., and Fernández-Pavı́a, S. P. 2020. Phytophthora palmivora causal agent of papaya fruit rot (Carica papaya) in Chiapas, Mexico. Biotecnologı́a y Sustentabilidad 5:37–47. DOI\n\n\nWeiland, J. E., Scagel, C. F., Grünwald, N., Davis, E. A., Beck, B. R., Foster, Z. S., and Fieland, V. 2020. Soilborne Phytophthora and Pythium diversity from rhododendron in propagation, container, and field production systems of the Pacific Northwest. Plant Disease. DOI\n\n\nWeisberg, A. J., Davis, E. W., Tabima, J., Belcher, M. S., Miller, M., Kuo, C.-H., Loper, J. E., Grünwald, N. J., Putnam, M. L., and Chang, J. H. 2020. Unexpected conservation and global transmission of agrobacterial virulence plasmids. Science 368. DOI"
+  },
+  {
+    "objectID": "publications.html#section-7",
+    "href": "publications.html#section-7",
+    "title": "Publications",
+    "section": "2019",
+    "text": "2019\n\nCarleson, N. C., Fieland, V. J., Scagel, C. F., Weiland, J. E., and Grünwald, N. J. 2019. Population structure of Phytophthora plurivora on Rhododendron in Oregon nurseries. Plant disease PDIS-12. DOI\n\n\nDale, A. L., Feau, N., Everhart, S. E., Dhillon, B., Wong, B., Sheppard, J., Bilodeau, G. J., Brar, A., Tabima, J. F., Shen, D., et al. 2019. Mitotic Recombination and Rapid Genome Evolution in the Invasive Forest Pathogen Phytophthora ramorum. mBio 10:e02452–18. DOI\n\n\nDung, J. K., Knaus, B. J., Fellows, H. S., Grünwald, N. J., and Vining, K. J. 2019. Genetic Diversity of Verticillium dahliae Isolates from Mint Detected with Genotyping by Sequencing. Phytopathology. DOI\n\n\nFranic, I., Prospero, S., Hartmann, M., Allan, E., Auger-Rozenberg, M.-A., Grünwald, N. J., Kenis, M., Roques, A., Schneider, S., Sniezko, R., et al. 2019. Are traded forest tree seeds a potential source of non-native pests?. Ecological Applications e01971. DOI\n\n\nGent, D. H., Adair, N., Knaus, B. J., and Grünwald, N. J. 2019. Genotyping-by-Sequencing Reveals Fine-Scale Population Differentiation in Populations of Pseudoperonospora humuli. Phytopathology. DOI\n\n\nGrünwald, N. J., LeBoldus, J. M., and Hamelin, R. C. 2019. Ecology and Evolution of the Sudden Oak Death Pathogen Phytophthora ramorum. Annual review of phytopathology 57. DOI\n\n\nGrünwald, N., Forbes, G., Perez-Barrera, W., Stewart, J., Fieland, V., and Larsen, M. 2019. Phytophthora urerae sp. nov., a new clade 1c relative of the Irish famine pathogen Phytophthora infestans from South America. Plant Pathology 68:557–565. DOI\n\n\nLeboldus, J., Keriö, S., Daniels, H., Gomez-Gollego, M., Tabima, J., Lenz, R., Sondreli, K., Grünwald, N., Williams, N., and Mcdougal, R. 2019. From genomes to forest management–tackling invasive Phytophthora species in the era of genomics. Canadian Journal of Plant Pathology. DOI\n\n\nMartin, F. N., Zhang, Y., Cooke, D. E., Coffey, M. D., Grünwald, N. J., and Fry, W. E. 2019. Insights into evolving global populations of Phytophthora infestans via new complementary mtDNA haplotype markers and nuclear SSRs. PloS one 14:e0208606. DOI\n\n\nTabima, J. F., and Grünwald, N. J. 2019. effectR: An expandable R package to predict candidate RxLR and CRN effectors in oomycetes using motif searches. Molecular Plant-Microbe Interactions 0:null. DOI\n\n\nTaylor, A. S., Knaus, B. J., Grünwald, N. J., and Burgess, T. 2019. Population genetic structure and cryptic species of Plasmopara viticola in Australia. Phytopathology 109:1975–1983. DOI"
+  },
+  {
+    "objectID": "publications.html#section-8",
+    "href": "publications.html#section-8",
+    "title": "Publications",
+    "section": "2018",
+    "text": "2018\n\nArsenault-Labrecque, G., Sonah, H., Lebreton, A., Labbé, C., Marchand, G., Xue, A., Belzile, F., Knaus, B. J., Grünwald, N. J., and Bélanger, R. R. 2018. Stable predictive markers for Phytophthora sojae avirulence genes that impair infection of soybean uncovered by whole genome sequencing of 31 isolates. BMC Biology 16:80. DOI\n\n\nBollmann, S. R., Press, C. M., Tyler, B. M., and Grünwald, N. J. 2018. Expansion and Divergence of Argonaute Genes in the Oomycete Genus Phytophthora. Frontiers in Microbiology 9:2841. DOI\n\n\nBrar, S., Tabima, J., McDougal, R., Dupont, P.-Y., Feau, N., Hamelin, R., Panda, P., LeBoldus, J., Grünwald, N., Hansen, E., et al. 2018. Genetic diversity of Phytophthora pluvialis, a pathogen of conifers, in New Zealand and the west coast of the United States of America. Plant Pathology 67:1131–1139. DOI\n\n\nChang, J. H., Putnam, M. L., Grünwald, N. J., Savory, E. A., Fuller, S. L., and Weisberg, A. J. 2018. Response to comments on: Evolutionary transitions between beneficial and phytopathogenic Rhodococcus challenge disease management. eLife 7. DOI\n\n\nDavis, E., Tabima, J., Weisberg, A., Lopes, L., Wiseman, M., Wiseman, M., Pupko, T., Belcher, M., Sechler, A., Tancos, M., Schroeder, B., Murray, T., Luster, D., Schneider, W., Rogers, E., Andreote, F., Grünwald, N., Putnam, M., and Chang, J. 2018. Evolution of the U.S. Biological Select Agent Rathayibacter toxicus. mBio 9:e01280–18. DOI\n\n\nFoster, Z. S. L., Chamberlain, S., and Grünwald, N. J. 2018. Taxa: An R package implementing data standards and methods for taxonomic data. F1000Research 7:272. DOI\n\n\nKnaus, B. J., and Grünwald, N. J. 2018. Inferring Variation in Copy Number Using High Throughput Sequencing Data in R. Frontiers in Genetics 9. DOI\n\n\nLeBoldus, J. M., Sondreli, K. L., Sutton, W., Reeser, P., Navarro, S., Kanaskie, A., and Grünwald, N. J. 2018. First Report of Phytophthora ramorum Lineage EU1 Infecting Douglas Fir and Grand Fir in Oregon. Plant Disease 102:455. DOI\n\n\nMideros, M., Turissini, D., Guayazán, N., Ibarra-Avila, H., Danies, G., Cárdenas, M., Myers, K., Tabima, J., Goss, E., Bernal, A., et al. 2018. Phytophthora betacei, a new species within Phytophthora clade 1c causing late blight on Solanum betaceum in Colombia. Persoonia 41:39–55. DOI\n\n\nSavory, E. A., Fuller, S. L., Weisberg, A. J., Thomas, W. J., Gordon, M. I., Stevens, D. M., Creason, A. L., Belcher, M. S., Serdani, M., Wiseman, M. S., Grünwald, N. J., Putnam, M. L., and Chang, J. H. 2018. Correction: Evolutionary transitions between beneficial and phytopathogenic Rhodococcus challenge disease management. eLife 7. DOI\n\n\nShakya, S. K., Larsen, M. M., Cuenca-Condoy, M. M., Lozoya-Saldana, H., and Grünwald, N. J. 2018. Variation in Genetic Diversity of Phytophthora infestans Populations in Mexico from the Center of Origin Outwards. Plant Disease 11:PDIS. DOI\n\n\nTabima, J. F., Coffey, M. D., Zazada, I. A., and Grünwald, N. J. 2018. Populations of Phytophthora rubi Show Little Differentiation and High Rates of Migration Among States in the Western United States. Molecular Plant-Microbe Interactions 31:614–622. DOI\n\n\nWeiland, J. E., Scagel, C. R., Grünwald, N. J., Davis, A., and Beck, B. R. 2018. Variation in disease severity caused by Phytophthora cinnamomi, P. plurivora, and Pythium cryptoirregulare on two rhododendron cultivars. Plant Disease. DOI"
+  },
+  {
+    "objectID": "publications.html#section-9",
+    "href": "publications.html#section-9",
+    "title": "Publications",
+    "section": "2017",
+    "text": "2017\n\nFoster, Z. S. L., Sharpton, T. J., and Grünwald, N. J. 2017. Metacoder: An R package for visualization and manipulation of community taxonomic diversity data. PLoS Computational Biology 13:e1005404. DOI\n\n\nGagnon, M.-C., Feau, N., Dale, A. L., Dhillon, B., Hamelin, R. C., Brasier, C. M., Grünwald, N. J., Briere, S. C., and Bilodeau, G. J. 2017. Development and Validation of Polymorphic Microsatellite Loci for the NA2 Lineage of Phytophthora ramorum from Whole Genome Sequence Data. Plant Disease 101:666–673. DOI\n\n\nGrünwald, N. J., Everhart, S. E., Knaus, B. J., and Kamvar, Z. N. 2017. Best Practices for Population Genetic Analyses. Phytopathology 107:1000–1010. DOI\n\n\nGrünwald, N. J., and Goss, E. M. 2017. Analysis of Population Genetic Data. Exercises in plant disease epidemiology 153–163. DOI\n\n\nSavory, E. A., Fuller, S. L., Weisberg, A. J., Thomas, W. J., Gordon, M. I., Stevens, D. M., Creason, A. L., Belcher, M. S., Serdani, M., Wiseman, M. S., Grünwald, N. J., Putnam, M. L., and Chang, J. H. 2017. Evolutionary transitions between beneficial and phytopathogenic Rhodococcus challenge disease management. eLife 6. DOI\n\n\nTabima, J. F., Kronmiller, B. A., Press, C. M., Tyler, B. M., Zasada, I. A., and Grünwald, N. J. 2017. Whole Genome Sequences of the Raspberry and Strawberry Pathogens Phytophthora rubi and P. fragariae. Molecular Plant-Microbe Interactions 30:767–769. DOI\n\n\nWang, J., Fernandez-Pavia, S. P., Larsen, M. M., Garay-Serrano, E., Gregorio-Cipriano, R., Rodriguez-Alvarado, G., Grünwald, N. J., and Goss, E. M. 2017. High levels of diversity and population structure in the potato late blight pathogen at the Mexico centre of origin. Molecular Ecology. DOI"
+  },
+  {
+    "objectID": "publications.html#section-10",
+    "href": "publications.html#section-10",
+    "title": "Publications",
+    "section": "2016",
+    "text": "2016\n\nBiasi, A., Martin, F. N., Cacciola, S. O., Magnano Di San Lio, G., Grünwald, N. J., and Schena, L. 2016. Genetic analysis of Phytophthora nicotianae populations from different hosts using microsatellite markers. Phytopathology 106:1006–1014.\n\n\nBollmann, S. R., Fang, Y., Press, C. M., Tyler, B. M., and Grünwald, N. J. 2016. Diverse evolutionary trajectories for small RNA biogenesis genes in the oomycete genus Phytophthora. Frontiers in Plant Science 7.\n\n\nDavis, E. W., Weisberg, A. J., Tabima, J. F., Grünwald, N. J., and Chang, J. H. 2016. Gall-ID: Tools for genotyping gall-causing phytopathogenic bacteria. PeerJ 2016.\n\n\nGrünwald, N. J., Larsen, M. M., Kamvar, Z. N., Reeser, P. W., Kanaskie, A., Laine, J., and Wiese, R. 2016. First Report of the EU1 Clonal Lineage ofPhytophthora ramorumon Tanoak in an Oregon Forest. Plant Disease 100:1024–1024. DOI\n\n\nGrünwald, N. J., McDonald, B. A., and Milgroom, M. G. 2016. Population Genomics of Fungal and Oomycete Pathogens. Annual Review of Phytopathology 54:323–346. DOI\n\n\nHansen, Z. R., Knaus, B. J., Tabima, J. F., Press, C. M., Judelson, H. S., Grünwald, N. J., and Smart, C. D. 2016. SNP-Based Differentiation of Phytophthora infestans Clonal Lineages Using Locked Nucleic Acid Probes and High-Resolution Melt Analysis. Plant Disease 100:1297–1306. DOI\n\n\nHansen, Z. R., Knaus, B. J., Tabima, J. F., Press, C. M., Judelson, H. S., Grünwald, N. J., and Smart, C. D. 2016. Loop-mediated isothermal amplification for detection of the tomato and potato late blight pathogen, Phytophthora infestans. Journal of Applied Microbiology 120:1010–1020.\n\n\nKamvar, Z. N., Lopez-Uribe, M. M., Coughlan, S., Grünwald, N. J., Lapp, H., and Manel, S. 2016. Developing educational resources for population genetics in r: An open and collaborative approach. Molecular Ecology Resources.\n\n\nKasuga, T., Bui, M., Bernhardt, E., Swiecki, T., Aram, K., Cano, L. M., Webber, J., Brasier, C., Press, C., Grünwald, N. J., Rizzo, D. M., and Garbelotto, M. 2016. Host-induced aneuploidy and phenotypic diversification in the Sudden Oak Death pathogen Phytophthora ramorum. BMC Genomics 17.\n\n\nKnaus, B. J., Tabima, J., Davis, C., Judelson, H., and Grünwald, N. J. 2016. Genomic analyses of dominant US clonal lineages of Phytophthora infestans reveals a shared common ancestry for clonal lineages US11 and US18 and a lack of recently shared ancestry among all other US lineages. Phytopathology. DOI\n\n\nKnaus, B. J., and Grünwald, N. J. 2016. vcfr: A package to manipulate and visualize variant call format data in r. Molecular Ecology Resources. DOI\n\n\nTabima, J. F., Everhart, S. E., Larsen, M. M., Weisberg, A. J., Kamvar, Z. N., Tancos, M. A., Smart, C. D., Chang, J. H., and Grünwald, N. J. 2016. Microbe-ID: An open source toolbox for microbial genotyping and species identification. PeerJ. DOI"
+  },
+  {
+    "objectID": "publications.html#section-11",
+    "href": "publications.html#section-11",
+    "title": "Publications",
+    "section": "2015",
+    "text": "2015\n\nCoyne, C. J., Pilet-Nayel, M.-L., McGee, R. J., Porter, L. D., Smykal, P., and Grünwald, N. J. 2015. Identification of QTL controlling high levels of partial resistance to Fusarium solani f. sp. pisi in pea. Plant Breed 134:446–453. DOI\n\n\nFry, W. E., Birch, P. R. J., Judelson, H. S., Grünwald, N. J., Danies, G., Everts, K. L., Gevens, A. J., Gugino, B. K., Johnson, D. A., Johnson, S. B., McGrath, M. T., Myers, K. L., Ristaino, J. B., Roberts, P. D., Secor, G., and Smart, C. D. 2015. Five reasons to consider phytophthora infestans a reemerging pathogen. Phytopathology 105:966–981.\n\n\nGrünwald, N. J., Kamvar, Z. N., Brooks, J. C., and Grünwald, N. J. 2015. Supplementary Material For Frontiers Plant Genetics And Genomics ‘Novel R Tools For Analysis Of Genome-Wide Population Genetic Data With Emphasis On Clonality’. Zenodo. DOI\n\n\nKamoun, S., Furzer, O., Jones, J. D. G., Judelson, H. S., Ali, G. S., Dalio, R. J. D., Roy, S. G., Schena, L., Zambounis, A., Panabieres, F., Cahill, D., Ruocco, M., Figueiredo, A., Chen, X. R., Hulvey, J., Stam, R., Lamour, K., Gijzen, M., Tyler, B. M., Grünwald, N. J., Mukhtar, M. S., Tome, D. F. A., Tor, M., Van Den Ackerveken, G., Mcdowell, J., Daayf, F., Fry, W. E., Lindqvist-Kreuze, H., Meijer, H. J. G., Petre, B., Ristaino, J., Yoshida, K., Birch, P. R. J., and Govers, F. 2015. The Top 10 oomycete pathogens in molecular plant pathology. Molecular Plant Pathology 16:413–434.\n\n\nKamvar, Z. N., Brooks, J. C., and Grünwald, N. J. 2015. Novel R tools for analysis of genome-wide population genetic data with emphasis on clonality. Frontiers in Genetics 6.\n\n\nKamvar, Z. N., Larsen, M. M., Kanaskie, A. M., Hansen, E. M., and Grünwald, N. J. 2015. Spatial and temporal analysis of populations of the sudden oak death pathogen in Oregon forests. Phytopathology 105:982–989.\n\n\nKnaus, B. J., Fieland, V. J., Graham, K. A., and Grünwald, N. J. 2015. Diversity of Foliar Phytophthora Species on Rhododendronin Oregon Nurseries. Plant Disease 99:1326–1332. DOI\n\n\nReeser, P. W., Sutton, W., Hansen, E. M., Goheen, E. M., Fieland, V. J., and Grünwald, N. J. 2015. First report of phytophthora occultans causing root and collar rot on ceanothus, Boxwood, Rhododendron, and Other Hosts in Horticultural Nurseries in Oregon, USA. Plant Disease 99.\n\n\nWeiland, J. E., Garrido, P., Kamvar, Z. N., Espindola, A. S., Marek, S. M., Grünwald, N. J., and Garzon, C. D. 2015. Population Structure of Pythium irregulare, P. ultimum, and P. sylvaticum in Forest Nursery Soils of Oregon and Washington. Phytopathology 105:684–694. DOI\n\n\nWolfenbarger, S. N., Twomey, M. C., Gadoury, D. M., Knaus, B. J., Grünwald, N. J., and Gent, D. H. 2015. Identification and distribution of mating-type idiomorphs in populations of Podosphaera macularis and development of chasmothecia of the fungus. Plant Pathology 64:1094–1102."
+  },
+  {
+    "objectID": "publications.html#section-12",
+    "href": "publications.html#section-12",
+    "title": "Publications",
+    "section": "2014",
+    "text": "2014\n\nDanies, G., Myers, K., Mideros, M. F., Restrepo, S., Martin, F. N., Cooke, D. E. L., Smart, C. D., Ristaino, J. B., Seaman, A. J., Gugino, B. K., Grünwald, N. J., and Fry, W. E. 2014. An Ephemeral Sexual Population of Phytophthora infestans in the Northeastern United States and Canada. PLoS ONE 9:e116354. DOI\n\n\nDunn, A. R., Bruening, S. R., Grünwald, N. J., and Smart, C. D. 2014. Evolution of an experimental population of Phytophthora capsici in the field. Phytopathology 140404144323003. DOI\n\n\nEverhart, S. E., Tabima, J. F., and Grünwald, N. J. 2014. Phytophthora ramorum. Genomics of Plant-Associated Fungi and Oomycetes: Dicot Pathogens 159–174.\n\n\nEyre, C. A., Hayden, K. J., Kozanitas, M., Grünwald, N. J., and Garbelotto, M. 2014. Lineage, temperature, And host species have interacting effects on lesion development in Phytophthora ramorum. Plant Disease 98:1717–1727.\n\n\nGagnon, M. C., Bergeron, M. J., Hamelin, R. C., Grünwald, N. J., and Bilodeau, G. J. 2014. Real-time PCR assay to distinguish Phytophthora ramorum lineages using the cellulose binding elicitor lectin (CBEL) locus. Canadian Journal of Plant Pathology 36:367–376.\n\n\nGoss, E. M., Tabima, J. F., Cooke, D. E. L., Restrepo, S., Fry, W. E., Forbes, G. A., Fieland, V. J., Cardenas, M., and Grünwald, N. J. 2014. The Irish potato famine pathogen Phytophthora infestans originated in central Mexico rather than the Andes. Proceedings of the National Academy of Sciences of the United States of America 111:8791–8796. DOI\n\n\nGrünwald, N. J., Kamvar, Z. N., Larsen, M. M., Kanaskie, A. M., Hansen, E. M., and Grünwald, N. J. 2014. Population Genetic Analysis Of Phytophthora Ramorum Data From Oregon Forests. Zenodo. DOI\n\n\nGrünwald, N. J., Kamvar, Z. N., Larsen, M. M., Kanaskie, A. M., Hansen, E. M., and Grünwald, N. J. 2014. Sudden Oak Death In Oregon Forests: Spatial And Temporal Population Dynamics Of The Sudden Oak Death Epidemic In Oregon Forests. Zenodo. DOI\n\n\nGrünwald, N. J., Knaus, B. J., Fieland, V. J., Graham, K. A., and Grünwald, N. 2014. Excel file with PCR-RFLP patterns for identification of nursery Phytophthora spp. Figshare. DOI\n\n\nKamvar, Z. N., Tabima, J. F., and Grünwald, N. J. 2014. Poppr: an R package for genetic analysis of populations with clonal, partially clonal, and/or sexual reproduction. PeerJ 2:e281. DOI\n\n\nParke, J., Knaus, B. J., Fieland, V. J., Lewis, C., and Grünwald, N. J. 2014. Phytophthora Community Structure Analyses in Oregon Nurseries Inform Systems Approaches to Disease Management. Phytopathology 140404144323003. DOI\n\n\nPorter, L. D., Kraft, J. M., and Grünwald, N. J. 2014. Release of Pea Germplasm with Resistance Combined with Desirable Yield and Anti-Lodging Traits. Journal of Plant Registrations 8:191. DOI\n\n\nRestrepo, S., Tabima, J. F., Mideros, M. F., Grünwald, N. J., and Matute, D. R. 2014. Speciation in fungal and oomycete plant pathogens. Annual Review of Phytopathology 52:289–316.\n\n\nSaville, A., Graham, K., Grünwald, N. J., Myers, K., Fry, W. E., and Ristaino, J. B. 2014. Fungicide sensitivity of US genotypes of Phytophthora infestans (Mont.) de Bary to six oomycete-targeted compounds. Plant Disease 141120100652001. DOI\n\n\nSchoebel, C. N., Stewart, J., Gruenwald, N. J., Rigling, D., and Prospero, S. 2014. Population History and Pathways of Spread of the Plant Pathogen Phytophthora plurivora. PLoS ONE 9:e85368. DOI\n\n\nSchoebel, C. N., Stewart, J., Grünwald, N. J., Rigling, D., and Prospero, S. 2014. Population history and pathways of spread of the plant pathogen Phytophthora plurivora (PLoS ONE (2014) 9, 1 (e85368) DOI: 10.1371/journal.pone. 0085368). PLoS ONE 9.\n\n\nStewart, J. E., Kroese, D., Tabima, J. F., Larsen, M. M., Fieland, V. J., Press, C. M., Zasada, I. A., and Grünwald, N. J. 2014. Pathogenicity, Fungicide Resistance, and Genetic Variability of Phytophthora rubi Isolates from Raspberry ( Rubus idaeus ) in the Western United States. Plant Disease 98:1702–1708. DOI\n\n\nWeiland, J., Santamaria, L., and Grünwald, N. J. 2014. Sensitivity of Pythium irregulare, P. sylvaticum, and P. ultimum from forest nurseries to mefenoxam and fosetyl-Al, and control of Pythium damping-off with fungicide and biological treatments. Plant Disease 140206115910006. DOI"
+  },
+  {
+    "objectID": "publications.html#section-13",
+    "href": "publications.html#section-13",
+    "title": "Publications",
+    "section": "2013",
+    "text": "2013\n\nBerbegal, M., Perez-Sierra, A., Armengol, J., and Grünwald, N. J. 2013. Evidence for multiple introductions and clonality in Spanish populations of Fusarium circinatum. Phytopathology 103:851–861.\n\n\nFahlgren, N., Bollmann, S. R., Kasschau, K. D., Cuperus, J. T., Press, C. M., Sullivan, C. M., Chapman, E. J., Hoyer, J. S., Gilbert, K. B., Grünwald, N. J., and Carrington, J. C. 2013. Phytophthora Have Distinct Endogenous Small RNA Populations That Include Short Interfering and microRNAs. PLoS ONE 8.\n\n\nFry, W. E., McGrath, M. T., Seaman, A., Zitter, T. A., McLeod, A., Danies, G., Small, I. M., Myers, K., Everts, K., Gevens, A. J., Gugino, B. K., Johnson, S. B., Judelson, H., Ristaino, J., Roberts, P., Secor, G., Seebold Jr., K., Snover-Clift, K., Wyenandt, A., Grünwald, N. J., and Smart, C. D. 2013. The 2009 late blight pandemic in the eastern United States - Causes and results. Plant Disease 97:296–306.\n\n\nGoss, E. M., Press, C. M., and Grünwald, N. J. 2013. Evolution of RXLR-class effectors in the oomycete plant pathogen Phytophthora ramorum. PLoS ONE 8. DOI\n\n\nHuai, W. X., Tian, G., Hansen, E. M., Zhao, W. X., Goheen, E. M., J., G. N., and Cheng, C. 2013. Identification of Phytophthora species baited and isolated from forest soil and streams in northwestern Yunnan province, China. Forest Pathology 43:87–103.\n\n\nPark, B., Martin, F., Geiser, D. M., Kim, H.-S., Mansfield, M. A., Nikolaeva, E., Park, S.-Y., Coffey, M. D., Russo, J., Kim, S. H., Balci, Y., Abad, G., Burgess, T., Grünwald, N. J., Cheong, K., Choi, J., Lee, Y.-H., and Kang, S. 2013. Phytophthora Database 2.0: Update and Future Direction. Phytopathology 103:1204–1208. DOI\n\n\nRooney-Latham, S., Honeycutt, E., Ochoa, J., Grünwald, N. J., and Blomquist, C. L. 2013. First report of camphor tree (Cinnamomum camphora) as a host of Phytophthora ramorum. Plant Disease 97."
+  },
+  {
+    "objectID": "publications.html#section-14",
+    "href": "publications.html#section-14",
+    "title": "Publications",
+    "section": "2012",
+    "text": "2012\n\nCardenas, M., Tabima, J., Fry, W. E., Grünwald, N. J., Bernal, A., and Restrepo, S. 2012. Defining species boundaries in the genus Phytophthora: The case of Phytophthora andina A response to ‘Phytophthora andina sp. nov., a newly identified heterothallic pathogen of solanaceous hosts in the Andean highlands’ (Oliva et al., 2010). Plant Pathology 61:215–220.\n\n\nCooke, D. E. L., Cano, L. M., Raffaele, S., Bain, R. A., Cooke, L. R., Etherington, G. J., Deahl, K. L., Farrer, R. A., Gilroy, E. M., Goss, E. M., Grünwald, N. J., Hein, I., MacLean, D., McNicol, J. W., Randall, E., Oliva, R. F., Pel, M. A., Shaw, D. S., Squires, J. N., Taylor, M. C., Vleeshouwers, V. G. A. A., Birch, P. R. J., Lees, A. K., and Kamoun, S. 2012. Genome Analyses of an Aggressive and Invasive Lineage of the Irish Potato Famine Pathogen. PLoS Pathogens 8.\n\n\nGrünwald, N. J. 2012. Novel insights into the emergence of pathogens: the case of chestnut blight. Molecular Ecology 21:3896–3897. DOI\n\n\nGrünwald, N. J., Garbelotto, M., Goss, E. M., Heungens, K., and Prospero, S. 2012. Emergence of the sudden oak death pathogen Phytophthora ramorum. Trends in Microbiology 20:131–138.\n\n\nGrünwald, N. J. 2012. Genome sequences of Phytophthora enable translational plant disease management and accelerate research. Canadian Journal of Plant Pathology 34:13–19.\n\n\nGrünwald, N. J., Werres, S., Goss, E. M., Taylor, C. R., and Fieland, V. J. 2012. Phytophthora obscura sp. nov., a new species of the novel Phytophthora subclade 8d. Plant Pathology 61:610–622.\n\n\nMontes, G. R., Saldana, H. L., Aguilera, G. M., Pavia, S. F., and Grünwald, N. J. 2012. Potato yield with regard to late blight (Phytophthora infestans Mont. de Bary) epiphytotics | Rendimiento de papa en funcion de epidemia por tizon tardio (Phytophthora infestans Mont. de Bary). Revista Fitotecnia Mexicana 35:69–78.\n\n\nParke, J. L., and Grünwald, N. J. 2012. A Systems Approach for Management of Pests and Pathogens of Nursery Crops. Plant Disease 96:1236–1244. DOI"
+  },
+  {
+    "objectID": "publications.html#section-15",
+    "href": "publications.html#section-15",
+    "title": "Publications",
+    "section": "2011",
+    "text": "2011\n\nCardenas, M., Grajales, A., Sierra, R., Rojas, A., Gonzalez-Almario, A., Vargas, A., Marin, M., Fermin, G., Lagos, L. E., Grünwald, N. J., Bernal, A., Salazar, C., and Restrepo, S. 2011. Genetic diversity of Phytophthora infestans in the Northern Andean region. BMC Genetics 12.\n\n\nElliott, M., Sumampong, G., Varga, A., Shamoun, S. F., James, D., Masri, S., and Grünwald, N. J. 2011. Phenotypic differences among three clonal lineages of Phytophthora ramorum. Forest Pathology 41:7–14.\n\n\nGoss, E. M., Larsen, M., Vercauteren, A., Werres, S., Heungens, K., and Grünwald, N. J. 2011. Phytophthora ramorum in Canada: Evidence for Migration Within North America and from Europe. Phytopathology 101:166–171. DOI\n\n\nGoss, E. M., Cardenas, M. E., Myers, K., Forbes, G. A., Fry, W. E., Restrepo, S., and Grünwald, N. J. 2011. The plant pathogen phytophthora andina emerged via hybridization of an unknown phytophthora species and the irish potato famine pathogen, P. infestans. PLoS ONE 6.\n\n\nGrünwald, N. J., Martin, F. N., Larsen, M. M., Sullivan, C. M., Press, C. M., Coffey, M. D., Hansen, E. M., and Parke, J. L. 2011. Phytophthora-ID.org: A Sequence-Based Phytophthora Identification Tool. Plant Disease 95:337–342. DOI\n\n\nGrünwald, N. J., and Goss, E. M. 2011. Evolution and population genetics of exotic and re-emerging pathogens: Novel tools and approaches. Annual Review of Phytopathology 49:249–267.\n\n\nMitchell, M. N., Ocamb, C. M., Grünwald, N. J., Mancino, L. E., and Gent, D. H. 2011. Genetic and Pathogenic Relatedness of Pseudoperonospora cubensis and P. humuli. Phytopathology 101:805–818. DOI\n\n\nVercauteren, A., Larsen, M., Goss, E., Grünwald, N. J., Maes, M., and Heungens, K. 2011. Identification of new polymorphic microsatellite markers in the NA1 and NA2 lineages of Phytophthora ramorum. Mycologia 103:1245–1249."
+  },
+  {
+    "objectID": "publications.html#section-16",
+    "href": "publications.html#section-16",
+    "title": "Publications",
+    "section": "2010",
+    "text": "2010\n\nAnderson, C. M., Aparicio, G. J., Atangana, A. R., Beaulieu, J., Bruford, M. W., Cain, F., Campos, T., Cariani, A., Carvalho, M. A., Chen, N., Chen, P. P., Clamens, A. L., Clark, A. M., Coeur Dacier, A., Connolly, P., Cordero-Rivera, A., Coughlan, J. P., Cross, T. S., David, B., Bruyn, C., Meyer, M., Ridder, C., Delatte, H., Dettori, M. T., Downer, S. J., Dubreuil, C., Evans, K. J., Fan, B., Ferrara, G., Gagne, A., Gaillard, M., Gigliarelli, L., Giovinazzi, J., Gomez, D. R., Grünwald, N. J., Hansson, B., Huotari, T., Jank, L., Jousselin, E., Jungmann, L., Kaczmarek, M. E., Khasa, D. P., Kneebone, J., Korpelainen, H., Kostamo, K., Lanfaloni, L., Lin, H., Liu, X., Lucentini, L., Maes, G. E., Mahaffee, W. F., Meng, Z., Micali, S., Milano, I., Mok, H. F., Morin, L., Neill, T. M., Newton, C. H., Gigi Ostrow, D., Palomba, A., Panara, F., Puletti, M. E., Quarta, R., Quilici, S., Ramos, A. K. B., Rigaud, T., Risterucci, A. M., Salomon, M. P., Sanchez-Guillen, R. A., Sarver, S. K., Sequeira, A. S., Sforza, D. A., Simiand, C., Smith, B., Sousa, A. C. B., Souza, A. P., Stepien, C. C., Stuckert, A. J., Sulikowski, J., Tayeh, A., Tinti, F., Tsang, P. C. W., Houdt, J. K. J., Vendramin, E., Verde, I., Virgilio, M., Wang, H. L., Wang, L. E., Wattier, R. A., Wellenreuther, M., Xie, C. X., Zane, L., Zhang, X. J., Zhang, Y., Zhuang, Z., and Zucchi, M. I. 2010. Permanent Genetic Resources added to Molecular Ecology Resources Database 1 December 2009-31 January 2010. Molecular Ecology Resources 10:576–579.\n\n\nKang, S., Mansfield, M. A., Park, B., Geiser, D. M., Ivors, K. L., Coffey, M. D., Grünwald, N. J., Martin, F. N., Levesque, C. A., and Blair, J. E. 2010. The Promise and Pitfalls of Sequence-Based Identification of Plant-Pathogenic Fungi and Oomycetes. Phytopathology 100:732–737. DOI\n\n\nRauscher, G., Simko, I., Mayton, H., Bonierbale, M., Smart, C. D., Grünwald, N. J., Greenland, A., and Fry, W. E. 2010. Quantitative resistance to late blight from Solanum berthaultii cosegregates with RPi-ber: Insights in stability through isolates and environment. Theoretical and Applied Genetics 121:1553–1567.\n\n\nVercauteren, A., De Dobbelaere, I., Grünwald, N. J., Bonants, P., Van Bockstaele, E., Maes, M., and Heungens, K. 2010. Clonal expansion of the Belgian Phytophthora ramorum populations based on new microsatellite markers. Molecular Ecology 19:92–107."
+  },
+  {
+    "objectID": "publications.html#section-17",
+    "href": "publications.html#section-17",
+    "title": "Publications",
+    "section": "2009",
+    "text": "2009\n\nElliott, M., Sumampong, G., Varga, A., Shamoun, S. F., James, D., Masri, S., Briere, S. C., and Grünwald, N. J. 2009. PCR-RFLP markers identify three lineages of the North American and European populations of Phytophthora ramorum. Forest Pathology 39:266–278.\n\n\nGoss, E. M., Carbone, I., and Grünwald, N. J. 2009. Ancient isolation and independent evolution of the three clonal lineages of the exotic sudden oak death pathogen Phytophthora ramorum. Molecular Ecology 18:1161–1174.\n\n\nGoss, E. M., Larsen, M., Chastagner, G. A., Givens, D. R., and Grünwald, N. J. 2009. Population genetic analysis infers migration pathways of Phytophthora ramorum in US nurseries. PLoS Pathogens 5. DOI\n\n\nGrünwald, N. J., Goss, E. M., Ivors, K., Garbelotto, M., Martin, F. N., Prospero, S., Hansen, E., Bonants, P. J. M., Hamelin, R. C., Chastagner, G., Werres, S., Rizzo, D. M., Abad, G., Beales, P., Bilodeau, G. J., Blomquist, C. L., Brasier, C., Briere, S. C., Chandelier, A., Davidson, J. M., Denman, S., Elliott, M., Frankel, S. J., Goheen, E. M., De Gruyter, H., Heungens, K., James, D., Kanaskie, A., McWilliams, M. G., Man in t Veld, W., Moralejo, E., Osterbauer, N. K., Palm, M. E., Parke, J. L., Sierra, A. M. P., Shamoun, S. F., Shishkoff, N., Tooley, P. W., Vettraino, A. M., Webber, J., and Widmer, T. L. 2009. Standardizing the nomenclature for clonal lineages of the sudden oak death pathogen, Phytophthora ramorum. Phytopathology 99:792–795.\n\n\nHaas, B. J., Kamoun, S., Zody, M. C., Jiang, R. H. Y., Handsaker, R. E., Cano, L. M., Grabherr, M., Kodira, C. D., Raffaele, S., Torto-Alalibo, T., Bozkurt, T. O., Ah-Fong, A. M. V., Alvarado, L., Anderson, V. L., Armstrong, M. R., Avrova, A., Baxter, L., Beynon, J., Boevink, P. C., Bollmann, S. R., Bos, J. I. B., Bulone, V., Cai, G., Cakir, C., Carrington, J. C., Chawner, M., Conti, L., Costanzo, S., Ewan, R., Fahlgren, N., Fischbach, M. A., Fugelstad, J., Gilroy, E. M., Gnerre, S., Green, P. J., Grenville-Briggs, L. J., Griffith, J., Grünwald, N. J., Horn, K., Horner, N. R., Hu, C. H., Huitema, E., Jeong, D. H., Jones, A. M. E., Jones, J. D. G., Jones, R. W., Karlsson, E. K., Kunjeti, S. G., Lamour, K., Liu, Z., Ma, L., MacLean, D., Chibucos, M. C., McDonald, H., McWalters, J., Meijer, H. J. G., Morgan, W., Morris, P. F., Munro, C. A., O’Neill, K., Ospina-Giraldo, M., Pinzon, A., Pritchard, L., Ramsahoye, B., Ren, Q., Restrepo, S., Roy, S., Sadanandom, A., Savidor, A., Schornack, S., Schwartz, D. C., Schumann, U. D., Schwessinger, B., Seyer, L., Sharpe, T., Silvar, C., Song, J., Studholme, D. J., Sykes, S., Thines, M., Van De Vondervoort, P. J. I., Phuntumart, V., Wawra, S., Weide, R., Win, J., Young, C., Zhou, S., Fry, W. E., Meyers, B. C., Van West, P., Ristaino, J., Govers, F., Birch, P. R. J., Whisson, S. C., Judelson, H. S., and Nusbaum, C. 2009. Genome sequence and analysis of the Irish potato famine pathogen Phytophthora infestans. Nature 461:393–398.\n\n\nMalvick, D. K., Grünwald, N. J., and Dyer, A. T. 2009. Population structure, races, and host range of Aphanomyces euteiches from alfalfa production fields in the central USA. European Journal of Plant Pathology 123:171–182.\n\n\nProspero, S., Grünwald, N. J., Winton, L. M., and Hansen, E. M. 2009. Migration patterns of the emerging plant pathogen Phytophthora ramorum on the West Coast of the United States of America. Phytopathology 99:739–749.\n\n\nRomero-Montes, G., Lozoya-Saldana, H., Mora-Aguilera, G., Fernandez-Pavia, S., Grünwald, N. J., Fry, W. E., and Goodwin, S. B. 2009. Oosporulation of phytophthora infestans favoured by slow, gradual and long epidemics of potato late blight | Formation d’oospores par le phytophthora infestans facilitee par de lentes, graduelles et longues epidemies de la brulure tardive de la pomme de terre. Phytoprotection 90."
+  },
+  {
+    "objectID": "publications.html#section-18",
+    "href": "publications.html#section-18",
+    "title": "Publications",
+    "section": "2008",
+    "text": "2008\n\nCoyne, C. J., Porter, L. D., Inglis, D. A., Grünwald, N. J., McPhee, K. E., and Muehlbauer, F. J. 2008. Registration of W6 26740, W6 26743, and W6 26745 Green Pea Germplasm Resistant to Fusarium Root Rot. Journal of Plant Registrations 2:137. DOI\n\n\nDorrance, A., and Grünwald, N. J. 2008. Phytophthora sojae: Diversity among and within Populations. Oomycete Genetics and Genomics: Diversity, Interactions, and Research Tools 197–212.\n\n\nGrünwald, N. J., Kitner, M., McDonald, V., and Goss, E. M. 2008. Susceptibility in Viburnum to Phytophthora ramorum. Plant Disease 92:210–214. DOI\n\n\nGrünwald, N. J., and Goss, E. M. 2008. Evolution and Genetics of the Invasive Sudden Oak Death Pathogen Phytophthora ramorum. Oomycete Genetics and Genomics: Diversity, Interactions, and Research Tools 179–196.\n\n\nGrünwald, N. J., Goss, E. M., and Press, C. M. 2008. Phytophthora ramorum: A pathogen with a remarkably wide host range causing sudden oak death on oaks and ramorum blight on woody ornamentals. Molecular Plant Pathology 9:729–740.\n\n\nKohn, L. M., Schaffer, M. R., Anderson, J. B., and Grünwald, N. J. 2008. Marker stability throughout 400 days of in vitro hyphal growth in the filamentous ascomycete, Sclerotinia sclerotiorum. Fungal Genetics and Biology 45:613–617.\n\n\nPark, J., Park, B., Veeraraghavan, N., Jung, K., Lee, Y.-H., Blair, J. E., Geiser, D. M., Isard, S., Mansfield, M. A., Nikolaeva, E., Park, S.-Y., Russo, J., Kim, S. H., Greene, M., Ivors, K. L., Balci, Y., Peiman, M., Erwin, D. C., Coffey, M. D., Rossman, A., Farr, D., Cline, E., Grünwald, N. J., Luster, D. G., Schrandt, J., Martin, F., Ribeiro, O. K., Makalowska, I., and Kang, S. 2008. Phytophthora Database: A Forensic Database Supporting the Identification and Monitoring of Phytophthora. Plant Disease 92:966–972. DOI"
+  },
+  {
+    "objectID": "publications.html#section-19",
+    "href": "publications.html#section-19",
+    "title": "Publications",
+    "section": "2007",
+    "text": "2007\n\nAkamatsu, H. O., Grünwald, N. J., Chilvers, M. I., Porter, L. D., and Peever, T. L. 2007. Development of codominant simple sequence repeat, single nucleotide polymorphism and sequence characterized amplified region markers for the pea root rot pathogen, Aphanomyces euteiches. Journal of Microbiological Methods 71:82–86.\n\n\nCadena-Hinojosa, M. A., Diaz-Valasis, M., Guzman-Plazola, R. A., Fernandez-Pavia, S., and Grünwald, N. J. 2007. Late blight resistance of five mexican potato cultivars in the eastern sierra of the state of Mexico. American Journal of Potato Research 84:385–392. DOI\n\n\nMalvarez, G., Carbone, I., Grünwald, N. J., Subbarao, K. V., Schafer, M., and Kohn, L. M. 2007. New Populations of Sclerotinia sclerotiorum from Lettuce in California and Peas and Lentils in Washington. Phytopathology 97:470–483. DOI\n\n\nProspero, S., Hansen, E. M., Grünwald, N. J., and Winton, L. M. 2007. Population dynamics of the sudden oak death pathogen Phytophthora ramorum in Oregon from 2001 to 2004. Molecular Ecology 16:2958–2973.\n\n\nRomero-Montes, G., Lozoya-Saldana, H., Mora-Aguilera, G., Fernandez-Pavia, S., and Grünwald, N. J. 2007. Environment and slow epidemics favor oosporulation of phytophthora infestans mont. de bary, on potato leaves in the Toluca Valley, Mexico. American Journal of Potato Research 85:101–109."
+  },
+  {
+    "objectID": "publications.html#section-20",
+    "href": "publications.html#section-20",
+    "title": "Publications",
+    "section": "2006",
+    "text": "2006\n\nGarnica, D. P., Pinzon, A. M., Quesada-Ocampo, L. M., Bernal, A. J., Barreto, E., Grünwald, N. J., and Restrepo, S. 2006. Survey and analysis of microsatellites from transcript sequences in Phytophthora species: Frequency, distribution, and potential as markers for the genus. BMC Genomics 7.\n\n\nGrünwald, N. J., and Hoheisel, G.-A. 2006. Hierarchical Analysis of Diversity, Selfing, and Genetic Differentiation in Populations of the Oomycete Aphanomyces euteiches. Phytopathology 96:1134–1141. DOI\n\n\nGrünwald, N. J., Sturbaum, A. K., Montes, G. R., Serrano, E. G., Lozoya-Saldana, H., and Fry, W. E. 2006. Selection for Fungicide Resistance Within a Growing Season in Field Populations of Phytophthora infestans at the Center of Origin. Phytopathology 96:1397–1403. DOI\n\n\nInfantino, A., Kharrat, M., Riccioni, L., Coyne, C. J., McPhee, K. E., and Grünwald, N. J. 2006. Screening techniques and sources of resistance to root diseases in cool season food legumes. Euphytica 147:201–221.\n\n\nKang, S., Blair, J. E., Geiser, D. M., Khang, C. H., Park, S. Y., Gahegan, M., ODonnell, K., Luster, D. G., Kim, S. H., Ivors, K. L., Lee, Y. H., Lee, Y. W., Grünwald, N. J., Martin, F. M., Coffey, M. D., Veeraraghavan, N., and Makalowska, I. 2006. Plant pathogen culture collections: It takes a village to preserve these resources vital to the advancement of agricultural security and plant pathology. Phytopathology 96:920–925.\n\n\nLozoya-Saldana, H., Perales-Rosas, D., Fernandez-Pavia, S. P., and Grünwald, N. J. 2006. Characterization of Phytophthora infestans (Mont.) De Bary. II. Subpopulations obtained from wild Solanum species | Caracterizacion de Phytophthora infestans (Mont.) De Bary. II. Subpoblaciones obtenidas de especies silvestres de Solanum. Agrociencia 40:325–333.\n\n\nLozoya-Saldana, H., Guzman-Galindo, L., Fernandez-Pavia, S., Grünwald, N. J., and McElhinny, E. 2006. Phytophthora infestans (Mont.) de Bary. I. Host-pathogen specificity and resistance components | Phytophthora infestans (Mont.) de Bary. I. Especificidad hospedero-patogeno y componentes de resistencia. Agrociencia 40:205–217.\n\n\nMiklas, P. N., Hu, J., Grünwald, N. J., and Larsen, K. M. 2006. Potential application of TRAP (targeted region amplified polymorphism) markers for mapping and tagging disease resistance traits in common bean. Crop Science 46:910–916.\n\n\nTyler, B. M., Tripathy, S., Zhang, X., Dehal, P., Jiang, R. H. Y., Aerts, A., Arredondo, F. D., Baxter, L., Bensasson, D., Beynon, J. L., Chapman, J., Damasceno, C. M. B., Dorrance, A. E., Dou, D., Dickerman, A. W., Dubchak, I. L., Garbelotto, M., Gijzen, M., Gordon, S. G., Govers, F., Grünwald, N. J., Huang, W., Ivors, K. L., Jones, R. W., Kamoun, S., Krampis, K., Lamour, K. H., Lee, M. K., McDonald, W. H., Medina, M., Meijer, H. J. G., Nordberg, E. K., Maclean, D. J., Ospina-Giraldo, M. D., Morris, P. F., Phuntumart, V., Putnam, N. H., Rash, S., Rose, J. K. C., Sakihama, Y., Salamov, A. A., Savidor, A., Scheuring, C. F., Smith, B. M., Sobral, B. W. S., Terry, A., Torto-Alalibo, T. A., Win, J., Xu, Z., Zhang, H., Grigoriev, I. V., Rokhsar, D. S., and Boore, J. L. 2006. Phytophthora genome sequences uncover evolutionary origins and mechanisms of pathogenesis. Science 313:1261–1266."
+  },
+  {
+    "objectID": "publications.html#section-21",
+    "href": "publications.html#section-21",
+    "title": "Publications",
+    "section": "2005",
+    "text": "2005\n\nAndrade-Piedra, J. L., Forbes, G. A., Shtienberg, D., Grünwald, N. J., Chacon, M. G., Taipe, M. V., Hijmans, R. J., and Fry, W. E. 2005. Qualification of a Plant Disease Simulation Model: Performance of the LATEBLIGHT Model Across a Broad Range of Environments. Phytopathology 95:1412–1422. DOI\n\n\nGrünwald, N. J., and Flier, W. G. 2005. The biology of Phytophthora infestans at its center of origin. Annual Review of Phytopathology 43:171–190.\n\n\nVandemark, G. J., and Grünwald, N. J. 2005. Use of real-time PCR to examine the relationship between disease severity in pea and Aphanomyces euteiches DNA content in roots. European Journal of Plant Pathology 111:309–316."
+  },
+  {
+    "objectID": "publications.html#section-22",
+    "href": "publications.html#section-22",
+    "title": "Publications",
+    "section": "2004",
+    "text": "2004\n\nFernandez-Pavia, S. P., Grünwald, N. J., Diaz-Valasis, M., Cadena-Hinojosa, M., and Fry, W. E. 2004. Soilborne oospores of Phytophthora infestans in central Mexico survive winter fallow and infect potato plants in the field. Plant Disease 88:29–33.\n\n\nSotirovski, K., Papazova-Anakieva, I., Grünwald, N. J., and Milgroom, M. G. 2004. Low diversity of vegetative compatibility types and mating type of Cryphonectria parasitica in the southern Balkans. Plant Pathology 53:325–333."
+  },
+  {
+    "objectID": "publications.html#section-23",
+    "href": "publications.html#section-23",
+    "title": "Publications",
+    "section": "2003",
+    "text": "2003\n\nFlier, W. G., Grünwald, N. J., Kroon, L. P. N. M., Sturbaum, A. K., Bosch, T. B. M., Garay-Serrano, E., Lozoya-Saldana, H., Fry, W. E., and Turkensteen, L. J. 2003. The Population Structure of Phytophthora infestans from the Toluca Valley of Central Mexico Suggests Genetic Differentiation Between Populations from Cultivated Potato and Wild Solanum spp. Phytopathology 93:382–390. DOI\n\n\nGrünwald, N. J., Goodwin, S. B., Milgroom, M. G., and Fry, W. E. 2003. Analysis of Genotypic Diversity Data for Populations of Microorganisms. Phytopathology 93:738–746. DOI\n\n\nGrünwald, N. J., Coffman, V. A., and Kraft, J. M. 2003. Sources of Partial Resistance to Fusarium Root Rot in the Pisum Core Collection. Plant Disease 87:1197–1200.\n\n\nLozoya-Saldana, H., Garay-Serrano, E., Sturbaum-Abud, A., Belmar, C., Grünwald, N. J., and Brown, C. 2003. Population substructuring of Phytophthora infestans on American potato clones in the Toluca valley, Mexico. Acta Horticulturae 619:183–188."
+  },
+  {
+    "objectID": "publications.html#section-24",
+    "href": "publications.html#section-24",
+    "title": "Publications",
+    "section": "2002",
+    "text": "2002\n\nFlier, W. G., Grünwald, N. J., Kroon, L. P. N. M., Bosch, T. B. M. V. D., Garay-Serrano, E., Lozoya-Saldana, H., Bonants, P. J. M., and Turkensteen, L. J. 2002. Phytophthora ipomoeae sp. nov., a new homothallic species causing leaf blight on Ipomoea longipedunculata in the Toluca Valley of central Mexico. Mycological Research 106:848–856. DOI\n\n\nGrünwald, N. J., Montes, G. R., Saldana, H. L., Covarrubias, O. A. R., and Fry, W. E. 2002. Potato Late Blight Management in the Toluca Valley: Field Validation of SimCast Modified for Cultivars with High Field Resistance. Plant Disease 86:1163–1168. DOI\n\n\nGrünwald, N. J., Hinojosa, M. A. C., Covarrubias, O. R., Pena, A. R., Niederhauser, J. S., and Fry, W. E. 2002. Potato Cultivars from the Mexican National Program: Sources and Durability of Resistance Against Late Blight. Phytopathology 92:688–693. DOI"
+  },
+  {
+    "objectID": "publications.html#section-25",
+    "href": "publications.html#section-25",
+    "title": "Publications",
+    "section": "2001",
+    "text": "2001\n\nFLIER, W. G., GRÃ?NWALD, N. J., FRY, W. E., and TURKENSTEEN, L. J. 2001. Formation, production and viability of oospores of Phytophthora infestans from potato and Solanum demissum in the Toluca Valley, central Mexico. Mycological Research 105:998–1006. DOI\n\n\nGrünwald, N. J., Flier, W. G., Sturbaum, A. K., Garay-Serrano, E., Bosch, T. B. M., Smart, C. D., Matuszak, J. M., Lozoya-Saldana, H., Turkensteen, L. J., and Fry, W. E. 2001. Population Structure of Phytophthora infestans in the Toluca Valley Region of Central Mexico. Phytopathology 91:882–890. DOI"
+  },
+  {
+    "objectID": "publications.html#section-26",
+    "href": "publications.html#section-26",
+    "title": "Publications",
+    "section": "2000",
+    "text": "2000\n\nGrünwald, N. J., Rubio-Covarrubias, O. A., and Fry, W. E. 2000. Potato Late-Blight Management in the Toluca Valley: Forecasts and Resistant Cultivars. Plant Disease 84:410–416. DOI\n\n\nGrünwald, N. J., Hu, S., and Van Bruggen, A. H. C. 2000. Short-term cover crop decomposition in organic and conventional soils: Characterization of soil C, N, microbial and plant pathogen dynamics. European Journal of Plant Pathology 106:37–50.\n\n\nGrünwald, N. J., Hu, S., and Van Bruggen, A. H. C. 2000. Short-term cover crop decomposition in organic and conventional soils: Soil microbial and nutrient cycling indicator variables associated with different levels of soil suppressiveness to Pythium aphanidermatum. European Journal of Plant Pathology 106:51–65.\n\n\nRaman, K. V., Grünwald, N. J., and Fry, W. E. 2000. Promoting international collabortion for potato late blight disease management. Pesticide Outlook 11:181–185."
+  },
+  {
+    "objectID": "publications.html#section-27",
+    "href": "publications.html#section-27",
+    "title": "Publications",
+    "section": "1999",
+    "text": "1999\n\nHu, S. J., Van Bruggen, A. H. C., and Grünwald, N. J. 1999. Dynamics of bacterial populations in relation to carbon availability in a residue-amended soil. Applied Soil Ecology 13:21–30."
+  },
+  {
+    "objectID": "publications.html#section-28",
+    "href": "publications.html#section-28",
+    "title": "Publications",
+    "section": "1997",
+    "text": "1997\n\nGrünwald, N. J., Workneh, F., Hu, S., and Van Bruggen, A. H. C. 1997. Comparison of an in vitro and a damping-off assay to test soils for suppressiveness to Pythium aphanidermatum. European Journal of Plant Pathology 103:55–63.\n\n\nGrünwald, N. 1997. The Significance and Regulation of Soil Biodiversity: Proceedings of the International Symposium on Soil Biodiversity. Journal of Environment Quality 26:565. DOI\n\n\nHu, S., Van Bruggen, A. H. C., Wakeman, R. J., and Grünwald, N. J. 1997. Microbial suppression of in vitro growth of Pythium ultimum and disease incidence in relation to soil C and N availability. Plant and Soil 195:43–52.\n\n\nHu, S., Grünwald, N. J., Van Bruggen, A. H. C., Gamble, G. R., Drinkwater, L. E., Shennan, C., and Demment, M. W. 1997. Short-term effects of cover crop incorporation on soil carbon pools and nitrogen availability. Soil Science Society of America Journal 61:901–911."
+  },
+  {
+    "objectID": "publications.html#section-29",
+    "href": "publications.html#section-29",
+    "title": "Publications",
+    "section": "1996",
+    "text": "1996\n\nBruggen, A. H. C. V., Grünwald, N. J., and Bolda, M. 1996. Cultural Methods and Soil Nutrient Status in Low and High Input Agricultural Systems, as They Affect Rhizoctonia Species. Rhizoctonia species: Taxonomy, molecular biology, ecology, pathology and disease control 407–421. DOI\n\n\nBruggen, A. H. C., and Grünwald, N. J. 1996. Tests for Risk Assessment of Root Infection by Plant Pathogens. Methods for assessing soil quality. DOI"
+  },
+  {
+    "objectID": "publications.html#section-30",
+    "href": "publications.html#section-30",
+    "title": "Publications",
+    "section": "1994",
+    "text": "1994\n\nBruggen, A. H. C., and Grünwald, N. J. 1994. The need for a dual hierarchical approach to study plant disease suppression. Applied Soil Ecology 1:91–95."
+  },
+  {
+    "objectID": "news/van-bruggen/index.html",
+    "href": "news/van-bruggen/index.html",
+    "title": "Ariena van Bruggen retires from the University of Florida",
+    "section": "",
+    "text": "Ariena H. C. van Bruggen, my PhD mentor, retires from the University of Florida. I was lucky to be able to participate in her memorable retirement symposium entitled Microbial Cycling in Food Webs. The symposium was a resounding success and we all wish Ariena the best in retirement.\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/tabima/index.html",
+    "href": "news/tabima/index.html",
+    "title": "Congratulations, Dr. Tabima!",
+    "section": "",
+    "text": "👏 Congratulations to Javier Tabima, who graduated with a stellar record with a Ph.D. in Plant Pathology from Oregon State University. Besides getting many travel awards, Javier has also been awarded several prestigious awards including:\n\nCAS Savery Outstanding Doctoral Student Award. 2017. College of Agricultural Sciences, Oregon State University\nLenore Bayley Fellow (2016-2017). Oregon State University. Link at OSU.\nInvited Oral Presentation “Searching for genomic signatures of host jumping onto raspberry and strawberry in two Phytophthora sister taxa”. American\nInvited special session talk: “Plant Pathologist of the Future”, American Phytopathological Society meeting. 2016. Representing APS Pacific Division.\n\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/sudermann/index.html",
+    "href": "news/sudermann/index.html",
+    "title": "Congratulations, Martha!",
+    "section": "",
+    "text": "Congratulations to Martha Sudermann for obtaining a competitive USDA NIFA postdoctoral fellowship. The overarching goal of this work is to understand pathogen emergence and processes that facilitate adaptation and host shift to western hemlock. She will focus on Phytophthora pluvialis, which is a pathogen on conifer species that are native to the PNW and threaten mixed-conifer wildland forests and plantations. Phytophthora pluvialis is a recalcitrant organism, and genomic approaches to characterize its populations will allow us to describe the genetic basis of adaptation of the pathogen to novel hosts.\n\nImage credit: M Sudermann"
+  },
+  {
+    "objectID": "news/ropensci/index.html",
+    "href": "news/ropensci/index.html",
+    "title": "Congratulations, Zach Foster!",
+    "section": "",
+    "text": "👏 Congratulations to Zach Foster for successfully comepting to obtain an ROpenSci scholarship.\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/pathogensurveillance/index.html",
+    "href": "news/pathogensurveillance/index.html",
+    "title": "Preprint and first release of PathogenSurveillance",
+    "section": "",
+    "text": "Release of PathogenSurveillance\nWe are pleased to announce the first release of nf-core/pathogensurveillance version 1.0 and the bioRxiv prepint.\nWhole genome sequencing (WGS) offers a comprehensive, organism-agnostic method that effectively meets the need for efficient, reliable, and standardized responses to emerging threats from pathogens and pests. Here, we present PathogenSurveillance, an open-source and automated Nextflow pipeline for population genomic analyses of WGS data. It is designed with features tailored for biosurveillance and is suitable for in-field or point-of-care diagnostics. PathogenSurveillance is flexible, accommodating short- and long-read datasets and mixed samples of prokaryotes and/or eukaryotes. It automates all steps, including reference identification and retrieval from the NCBI Assembly database, and produces customizable interactive reports with summaries, phylogenetic trees, and minimum spanning networks that enable species and subspecies level identification. It also outputs quality control metrics and organizes genomic data hierarchically to facilitate downstream analyses. The pipeline runs on any Linux-based system and minimizes the need for advanced computational expertise. Source code is available on GitHub under the open-source MIT license. The pipeline expands the toolkit for real-time biosurveillance, enabling rapid detection and monitoring of pathogens and pests for rapid response to novel variants.\n\n\n\nThe PathogenSurveillance pipeline."
+  },
+  {
+    "objectID": "news/new-postdocs/index.html",
+    "href": "news/new-postdocs/index.html",
+    "title": "Welcoming Martha, Fernanda, Ricardo and Zach!",
+    "section": "",
+    "text": "We warmly welcome a cluster hire of four postdocs to collaborate on developing novel approaches for tracing pathogens and microbiomes using whole genome sequences, transcriptomics and population/comparative genomics. This is a joint effort with Jared LeBoldus and Jeff Chang at Oregon State University."
+  },
+  {
+    "objectID": "news/logan/index.html",
+    "href": "news/logan/index.html",
+    "title": "Welcome, Logan!",
+    "section": "",
+    "text": "We warmly welcome USDA ARS postdoc Logan Blair to the Grunwald lab. He will join the team to further develop the nf-core\\pathogensurveillance computational pipeline to diagnose pathogens using whole genome sequences. He will also conduct population genomic research on Phytophthora pathogens.\n\n\n\nLogan Blair."
+  },
+  {
+    "objectID": "news/fry/index.html",
+    "href": "news/fry/index.html",
+    "title": "Bill Fry retires",
+    "section": "",
+    "text": "Bill Fry, my postdoctoral mentor, finally retired from Cornell’s SIPS. He hosted all his lab members for a memorable party. I learned a lot from Bill in terms of conducting research, project management, networking, service to our institutions and field, and how to conduct research. Thanks Bill, for your kind and deep mentorship.\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/cip-workshop/index.html",
+    "href": "news/cip-workshop/index.html",
+    "title": "CIP Workshop in Lima, Peru",
+    "section": "",
+    "text": "I was lucky to be invited to a workshop that also featured my dear colleague Jim Bradeen. We both gave a seminar on our work. I then gave a hands-on workshop on conducting population genomic data analysis in R. It was fun working with a very active group of colleagues from South America. I thank Willmer Perez and Jorge Andrade for inviting me.\nIt was fun seeing the wonderful and tasty phenotypic diversity of potatoes CIP catalogs:\n\nImage credit: OPP"
+  },
+  {
+    "objectID": "news/carleson/index.html",
+    "href": "news/carleson/index.html",
+    "title": "Congratulations, Nick Carleson!",
+    "section": "",
+    "text": "Congratulations to Nick Carelson for obtaining a competitive USDA NIFA predoctoral fellowship. The grant aims to cultivate future academic, industry, or government leaders who can solve emerging agricultural challenges of the 21st century. Nick’s award will support his research on evolutionary genomics of the sudden oak death pathogen, Phytophthora ramorum.\n\nImage credit: N Carleson"
+  },
+  {
+    "objectID": "news/bpp-seminar/index.html",
+    "href": "news/bpp-seminar/index.html",
+    "title": "OSU BPP Spring Seminar 2021 videos",
+    "section": "",
+    "text": "Here are the Video links for the 2021 OSU Spring Seminar video series."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Niklaus J. Grünwald Horticultural Crops Research Unit USDA Agricultural Research Service 3420 NW Orchard Ave. Corvallis, OR 97330, USA\nnik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu Phone: +1 (541) 738-4049"
+  },
+  {
+    "objectID": "contact.html#get-in-touch",
+    "href": "contact.html#get-in-touch",
+    "title": "Contact",
+    "section": "",
+    "text": "Niklaus J. Grünwald Horticultural Crops Research Unit USDA Agricultural Research Service 3420 NW Orchard Ave. Corvallis, OR 97330, USA\nnik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu Phone: +1 (541) 738-4049"
+  },
+  {
+    "objectID": "news/camilo/index.html",
+    "href": "news/camilo/index.html",
+    "title": "Welcome, Camilo!",
+    "section": "",
+    "text": "We warmly welcome postdoc Camilo Parada-Rojas to the Grunwald and Chang labs. He will use a range of comparative and population genomic tools to understand Phytophthora emergence. Currently, he is busy sequencing genomes using Oxford nanopore.\nCamilo graduated with a PhD from @QuesadaLabNCSU.\n\n\n\nCamilo Parada-Rojas."
+  },
+  {
+    "objectID": "news/carlesonphd/index.html",
+    "href": "news/carlesonphd/index.html",
+    "title": "Congratulations, Dr. Cauldron",
+    "section": "",
+    "text": "Congratulations to Dr. Nick Cauldron for graduating with a PhD in Plant Pathology. Nick conducted comparative genomic research on the sudden oak death pathogen. We will miss your expertise and wit in the lab very much. We wish you the best of luck in your next adventure in the lab of Christina Cuomo at Brown University.\n\nImage credit: N Grunwald"
+  },
+  {
+    "objectID": "news/foster/index.html",
+    "href": "news/foster/index.html",
+    "title": "Congratulations, Dr. Foster!",
+    "section": "",
+    "text": "👏 Congratulations to Zach Foster, who graduated with a Ph.D. in Molecular and Cellular Biology 🚀 from Oregon State University. Zach has been very productive producing two R packages, metacoder and taxa as well as publishing several papers before his defense. We could not be prouder of you!\nAt the Plant Health meeting in Tampa, FL (2016), he presented his innovative visualization for microbiome data we call heat trees, implemented in the metacoder R package.\nZach has given numerous presentations nationally and internationally on analyzing microbiome data in R.\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News",
+    "section": "",
+    "text": "Preprint and first release of PathogenSurveillance\n\n\nnf-core/pathogensurveillance is a population genomics pipeline for pathogen identification, variant detection, and biosurveillance. The pipeline accepts paths…\n\n\n\nOctober 30, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPlantopia podcast interview with Matt Kasson\n\n\nHealthy plants are the foundation for life on our planet. They produce the oxygen we breathe and over 80% of the food we eat. The Plantopia podcast series…\n\n\n\nMay 31, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Logan!\n\n\nLogan Blair joins the Grunwald lab.\n\n\n\nApril 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Cauldron\n\n\nCongratulations to Nick on graduating with a Ph.D. in Plant Pathology.\n\n\n\nJune 14, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Camilo!\n\n\nCamilo Parada-Rojas joins the Chang and Grunwald labs.\n\n\n\nMay 22, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Martha!\n\n\nCongratulations to Martha on the award of a competitive USDA NIFA postdoctoral fellowship.\n\n\n\nMay 18, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Nick Carleson!\n\n\nCongratulations to Nick on the award of a competitive USDA NIFA predoctoral fellowship.\n\n\n\nAugust 18, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nWelcoming Martha, Fernanda, Ricardo and Zach!\n\n\nDrs. Martha Sudermann, Fernanda Iruegas Bocardo, Ricardo I. Alcalá-Briseño, and Zach Foster join the Chang, LeBoldus and Grunwald labs.\n\n\n\nAugust 15, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nOSU BPP Spring Seminar 2021 videos\n\n\nCheck out the 2021 spring seminar series videos for the Department of Botany and Plant Pathology at Oregon State University.\n\n\n\nMay 21, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nWelcoming Andrew Tupper to the lab!\n\n\nDr. Andrew Tupper joins our group as a postdoc to conduct comparative genomic approaches on P. ramorum.\n\n\n\nAugust 15, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Foster!\n\n\nCongratulations to Zach Foster on graduating with a Ph.D. in Molecualr and Cellular Biology from Oregon State University.\n\n\n\nJune 18, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Shakya!\n\n\nCongratulations to Shankar Shakya on graduating with a Ph.D. in Plant Pathology from Oregon State University.\n\n\n\nNovember 11, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNational Phytophthora Preparedness Workshop, Melbourne, Australia\n\n\nThanks for inviting me to give a keynote talk at the National Phytophthora preparedness workshop in Melbourne, Australia.\n\n\n\nJune 6, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOpen Plant Pathology (OPP) interview\n\n\nOPP provides a series of interviews with scientists in Plant Pathology or related areas who have embraced open science and contributed knowledge and…\n\n\n\nMay 30, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCIP Workshop in Lima, Peru\n\n\nThanks for inviting me to give a seminar and workshop on our R population genetic and genomic tools during the CIP workshop ’New tools for understanding late…\n\n\n\nNovember 14, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMetacoder heat-tree wins PLoS t-shirt competition\n\n\nCongratulations to Zach Foster on recognition of his metacoder package and the new heat-tree concept.\n\n\n\nOctober 23, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBill Fry retires\n\n\nCongratulations to Bill Fry on his retirement.\n\n\n\nAugust 11, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Tabima!\n\n\nCongratulations to Javier Tabima on graduating with a Ph.D. in Plant Pathology from Oregon State University.\n\n\n\nAugust 11, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Zach Foster!\n\n\nCongratulations to Zach Foster on obtaining a competitive ROpenSci scholarship.\n\n\n\nFebruary 14, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAriena van Bruggen retires from the University of Florida\n\n\n\n\n\n\nJanuary 15, 2018\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "news/melbourne/index.html",
+    "href": "news/melbourne/index.html",
+    "title": "National Phytophthora Preparedness Workshop, Melbourne, Australia",
+    "section": "",
+    "text": "I was honored to be invited to present our research on translational applications of genomics to manage Phytophthora pathogens at the workshop convened in Melbourne, Australia by Biosecurity Queensland of the Department of Agriculture and Fisheries. The workshop provided me with a deep appreciation for all the excellent work being done in Australia.\n\nImage credit: Biosecurity Queensland, Department of Agriculture and Fisheries"
+  },
+  {
+    "objectID": "news/opp-interview/index.html",
+    "href": "news/opp-interview/index.html",
+    "title": "Open Plant Pathology (OPP) interview",
+    "section": "",
+    "text": "Open Plant Pathology OPP provides a series of interviews with scientists in Plant Pathology or related areas who have embraced open science and contributed knowledge and tools to advance the field. OPP is a community of plant pathologists, mostly computationally-oriented, that supports several forms of Open Science practices. We support efforts from individuals or groups to develop and deliver next-generation databases and tools for plant pathology-related subjects and applications using open source software, data and repositories. Check out the interview:\n\nImage credit: OPP"
+  },
+  {
+    "objectID": "news/plantopia-podcast/index.html",
+    "href": "news/plantopia-podcast/index.html",
+    "title": "Plantopia podcast interview with Matt Kasson",
+    "section": "",
+    "text": "About this Episode\nI joined host Matt Kasson for an engaging conversation about emerging Phytophthora diseases, the importance of interdisciplinary research and collaboration in addressing global agricultural challenges, and exciting developments in plant health research, including gene editing, high-throughput data analysis, and robotic phenotyping.\n\n\n\nMatt Kasson, host of the Plantopia podcast."
+  },
+  {
+    "objectID": "news/shakya/index.html",
+    "href": "news/shakya/index.html",
+    "title": "Congratulations, Dr. Shakya!",
+    "section": "",
+    "text": "👏 Congratulations to Shankar Shakya, who graduated with a Ph.D. in Plant Pathology 🚀 from Oregon State University. Shankar, who got his undergraduate degree from Nepal, had to overcome many obstacles to make it to this point. Congrats to Shankar for doing a phenomenal job with a great seminar and a rigorous thesis defense. We could not be prouder of you!\nHere he is at the recent Plant Health 2019 meeting in Cleveland, OH with his colleagues from the University of Florida where he got his MSc in Plant Pathology:\n\n\n\nShankar with his peers from UF at Plant Health 2019"
+  },
+  {
+    "objectID": "news/t-shirt/index.html",
+    "href": "news/t-shirt/index.html",
+    "title": "Metacoder heat-tree wins PLoS t-shirt competition",
+    "section": "",
+    "text": "Zach Foster won the t-shirt design competition conducted over twitter by PLoS Computational Biology with his differential heat-tree design. Heat-trees show differential abundance of OTUs across two pairwise comparisons in a hierarchical, tree-based format. The heat-tree concept was first introduced in our paper on the R package metacoder paper and the winning design for the t-shirt is inspired by figure 5.\nThis t-shirt was given away at the ISMB 2018 conference in Chicago.\nWe are now all proudly wearing his design:\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/tupper/index.html",
+    "href": "news/tupper/index.html",
+    "title": "Welcoming Andrew Tupper to the lab!",
+    "section": "",
+    "text": "We welcome Dr. Andrew Tupper to our group. Andrew graduated with a PhD degree in Biochemistry and Astrobiology from McMaster University in Hamilton, ON, Canada. He previously received his BS in Interdisciplinary Studies from Rensselaer Polytechnic Institute in Troy, NY. Andrew has published research with intriguing titles such as ‘Can the RNA World Still Function without Cytidine?’\nAndrew joins our group to conduct comparative genomic analyses of Phytophthora ramorum and close relatives."
+  },
+  {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "The Chang and Grünwald labs."
+  },
+  {
+    "objectID": "people.html#niklaus-j.-grünwald",
+    "href": "people.html#niklaus-j.-grünwald",
+    "title": "People",
+    "section": "Niklaus J. Grünwald",
+    "text": "Niklaus J. Grünwald\nDistinguished Senior Research Scientist, USDA ARS · Professor (Courtesy), Dept. of Botany & Plant Pathology, Oregon State University\nNik leads the lab’s work on the ecology, evolution and genomics of emerging plant pathogens. His interests include pathogen emergence and evolution, population genomics, computational tools, and open and reproducible science. He has served as President of the American Phytopathological Society (APS). PhD in Ecology (1997) and BSc in Plant Science (1992), UC Davis.\nGoogle Scholar ORCID GitHub Bluesky LinkedIn"
+  },
+  {
+    "objectID": "people.html#postdoctoral-scientists",
+    "href": "people.html#postdoctoral-scientists",
+    "title": "People",
+    "section": "Postdoctoral scientists",
+    "text": "Postdoctoral scientists\n\n  TBTeddy BorlandCo-supervised with Jeff Chang & Walt Mahaffee\n  UDUpasana DhakalCo-supervised with Jeff Chang\n  ZFZach FosterComputational tools & pipelines\n  HJHayden JohnsonCo-supervised with Jessie Uehling\n  MSMartha SudermannUSDA NIFA postdoctoral fellow · co-supervised with Jeff Chang"
+  },
+  {
+    "objectID": "people.html#lab-manager-technicians",
+    "href": "people.html#lab-manager-technicians",
+    "title": "People",
+    "section": "Lab manager & technicians",
+    "text": "Lab manager & technicians\n\n  CPCaroline PressLab manager · Biological Sciences Technician\n  VFVal FielandBiological Sciences Technician\n  KFKaran FairchildBiological Sciences Technician\n  CWClaire WorthyTechnician · joint with Jeff Chang"
+  },
+  {
+    "objectID": "people.html#alumni",
+    "href": "people.html#alumni",
+    "title": "People",
+    "section": "Alumni",
+    "text": "Alumni\n\nPostdoctoral scientistsGraduate studentsVisiting scientistsUndergraduate & high school\n\n\n\n\n\nName\nCurrent position\n\n\n\n\nCamilo H. Parada-Rojas\nAssistant Professor, Cornell University\n\n\nLogan Blair\nPostdoc, Oregon State University\n\n\nFernanda Iruegas Bocardo\nAssistant Research Professor, Penn State University\n\n\nRicardo I. Alcalá-Briseño\nAssistant Professor, Penn State University\n\n\nNick Cauldron (née Carleson)\nPostdoc, Brown University\n\n\nAndrew Tupper\nResearch Computing & Data Professional, UNC Wilmington\n\n\nAlexandra Weisberg\nAssistant Professor, Oregon State University\n\n\nBrian Knaus\nResearch Associate, Oregon State University\n\n\nFelipe Albornoz\nCo-supervised with Andy Jones\n\n\nEbba Peterson\nResearch Associate, Oregon State University\n\n\nSydney Everhart\nProfessor & Chair, Plant, Soil and Microbial Sciences, Michigan State University\n\n\nJane Stewart\nAssociate Professor, Plant Pathology, University of Georgia\n\n\nStephanie Bollmann\nCenter for Genome Research and Biocomputing, Oregon State University\n\n\nErica M. Goss\nProfessor, Emerging Pathogens Institute, University of Florida\n\n\nVirginia McDonald\nChaffey College\n\n\nIsadora Jimenez-Díaz\n\n\n\nSylvia Fernandez-Pavía\nUniversidad Michoacana de San Nicolás de Hidalgo, Mexico\n\n\n\n\n\n\n\n\nName\nDegree\nCurrent position\n\n\n\n\nNick Cauldron (née Carleson)\nPhD, Plant Pathology, 2023\nPostdoc, Brown University\n\n\nZach Foster\nPhD, Molecular & Cellular Biology, 2020\nPostdoc, USDA ARS HCRU\n\n\nShankar Shakya\nPhD, Plant Pathology, 2019\nData Scientist, Ball Horticultural\n\n\nJavier Tabima\nPhD, Plant Pathology, 2017\nAssistant Professor, Clark University\n\n\nZhian Kamvar\nPhD, Plant Pathology, 2016\nSoftware Engineer, Imperial College\n\n\nHank Raizen\nMSc, Plant Pathology, 2013\nWetland Scientist, Statec\n\n\nClare Taylor\nMSc, Plant Pathology, 2011\nApplied Sciences, Watsonville, CA\n\n\nMegan Kitner\nMSc, Plant Pathology, 2008\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nName\nYear\nHome institution\n\n\n\n\nDr. Tetyana Tsykun\n2023\nGoethe University, Frankfurt, Germany\n\n\nDr. Martin Mullet\n2020\nMendel University, Brno, Czech Republic\n\n\nMohamed Zouaoui\n2019\nUniversity of Tunis, Tunisia\n\n\nDr. Preeti Panda\n2018\nSCION, Rotorua, New Zealand\n\n\nAmir Bahramisharif\n2018\nHeinrich-Heine-Universität Düsseldorf, Germany\n\n\nFernanda Proaño Cuenca\n2018\nOklahoma State University\n\n\nQiuyu Sun\n2017–18\nChina Agricultural University, Beijing, China\n\n\nIva Franic\n2016\nCABI, Delémont, Switzerland\n\n\nGeneviève Arsenault-Labrecque\n2016\nUniversité Laval, Quebec City, Canada\n\n\nLien Bertier\n2016\nUC Davis, Davis, CA\n\n\nSimren Brar\n2016\nMassey University, New Zealand\n\n\nMafe Mideros\n2016\nUniversidad de los Andes, Bogotá, Colombia\n\n\nDr. Nari Williams\n2015\nSCION, Rotorua, New Zealand\n\n\nYongzhao Diao\n2014\nChina Agricultural University, Beijing, China\n\n\nProf. Marcos Gomes da Cunha\n2014\nUniversidade Federal de Goiás, Brazil\n\n\nJenna Gilkes\n2013\nUniversity of the West Indies, Barbados\n\n\nDr. Richard O’Hanlon\n2013\nTeagasc / Dept. of Agriculture, Food and the Marine, Ireland\n\n\nAntonio Biasi\n2013\nUniversità Mediterranea di Reggio Calabria, Italy\n\n\nJavier F. Tabima Restrepo\n2012\nUniversidad de los Andes, Bogotá, Colombia\n\n\nYulia Semina\n2012\nAll-Russian Research Institute of Phytopathology, Russia\n\n\nDr. Mónica Berbegal Martínez\n2011\nUniversidad Politécnica de Valencia, Spain\n\n\nMartha Cardenas Toquica\n2010\nUniversidad de los Andes, Bogotá, Colombia\n\n\nEfrén Remesal\n2007\nInstituto de Agricultura Sostenible, CSIC, Córdoba, Spain\n\n\nJulien Bonneau\n2006\nENITAC, Clermont-Ferrand, France\n\n\n\n\n\n\n\n\nName\nProgram\nYears\n\n\n\n\nAtticus Inman\nNIFA REEU\n2024\n\n\nRachel Burns\nNIFA REEU\n2024\n\n\nClaire Worthy\nREEU, OSU\n2025\n\n\nRiley Buchanan\nOSU\n2023–24\n\n\nMireia Roig-Paül\nOSU\n2021–23\n\n\nStepheny Schelsky\nNIFA REEU, OSU\n2019\n\n\nKathryn Mulkey\nOSU\n2018\n\n\nJonah Brooks\nUSDA AFRI REEU\n2014\n\n\nCiera Gray\nUSDA AFRI REEU\n2014\n\n\nEric Fritz\nUSDA AFRI REEU\n2013\n\n\nOlivia Lorenz\nUSDA AFRI REEU\n2013\n\n\nKimberly Bellingham\nUSDA AFRI REEU\n2012\n\n\nTaylor Nowlin\nUSDA AFRI REEU\n2012\n\n\nJohanna Steinbrenner\n\n2012–13\n\n\nIan Brasted\nUSDA AFRI REEU\n2011–12\n\n\nDeepthika Ennamuri\nUSDA AFRI REEU\n2011\n\n\nStephanie Brewer\n\n\n\n\nKim Henslee\n\n\n\n\nMolly Elliott\n\n\n\n\nRobert Hohf\n\n\n\n\nAndrew Skaar\nPhilomath High School\n2008\n\n\nSarah Fiedler\nProsser High School\n2003"
+  },
+  {
+    "objectID": "people.html#lab-life",
+    "href": "people.html#lab-life",
+    "title": "People",
+    "section": "Lab life",
+    "text": "Lab life\n\n\n\n\nThe Grünwald and Chang labs in 2023.\n\n\n\n\n\nNick Cauldron’s PhD graduation at Oregon State University, 2023.\n\n\n\n\n\nAt the APS meeting in Denver: Nik Grünwald, Shankar Shakya and Jeff Chang.\n\n\n\n\n\nAs APS President, Nik hosts keynote speaker Charity Dean at Plant Health 2024.\n\n\n\n\n\nNik moderates an APS session on plant health technology and innovation at Plant Health 2024."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "The lab is part of the USDA ARS Horticultural Crops Research Unit in Corvallis, Oregon, and affiliated with the Department of Botany and Plant Pathology at Oregon State University. We focus on how plant pathogens emerge and spread, and on building approaches to detect and characterize them."
+  },
+  {
+    "objectID": "research.html#emergence-migration-of-exotic-pathogens",
+    "href": "research.html#emergence-migration-of-exotic-pathogens",
+    "title": "Research",
+    "section": "Emergence & migration of exotic pathogens",
+    "text": "Emergence & migration of exotic pathogens\nThe sudden oak death pathogen Phytophthora ramorum is our model for understanding pathogen emergence. Using evolutionary and population genetic analyses, we documented how it emerged (Goss et al. 2009b; Grünwald et al. 2012). Infections occur in Europe and North America, where distinct clonal lineages (EU1, NA1, NA2 and others) are found (Grünwald et al. 2008). Ancient divergence of these lineages indicates that P. ramorum originated from reproductively isolated populations and underwent several global migration events (Goss et al. 2009a). Genomic biosurveillance has since detected a sexual hybrid in the field (Hamelin et al. 2022)."
+  },
+  {
+    "objectID": "research.html#origins-evolution-of-phytophthora",
+    "href": "research.html#origins-evolution-of-phytophthora",
+    "title": "Research",
+    "section": "Origins & evolution of Phytophthora",
+    "text": "Origins & evolution of Phytophthora\nComparative and population genomics let us trace where pathogens came from and how they adapt to new hosts. For example, phylogeographic analyses point to central Mexico as the center of origin of P. infestans, the cause of potato late blight and the Irish famine (Goss et al. 2014). We also study other emerging pathogens, including bacteria (Davis et al. 2018)."
+  },
+  {
+    "objectID": "research.html#genomic-surveillance-diagnostics",
+    "href": "research.html#genomic-surveillance-diagnostics",
+    "title": "Research",
+    "section": "Genomic surveillance & diagnostics",
+    "text": "Genomic surveillance & diagnostics\nWhole genome sequencing offers an organism-agnostic way to respond to new pathogen threats. We develop open, automated workflows that take raw reads to species- and strain-level identification, such as the nf-core pipeline PathogenSurveillance (Foster et al. 2025), and tools for designing CRISPR and PCR-based diagnostic assays from genome data, such as krisp (Foster et al. 2024)."
+  },
+  {
+    "objectID": "research.html#computational-tools-for-population-genomics-microbiomes",
+    "href": "research.html#computational-tools-for-population-genomics-microbiomes",
+    "title": "Research",
+    "section": "Computational tools for population genomics & microbiomes",
+    "text": "Computational tools for population genomics & microbiomes\nWe have developed widely used R and Python packages, including poppr, vcfR, metacoder, taxa, effectR and heattree (Foster et al. 2017, 2018; Kamvar et al. 2014; Kamvar et al. 2015; Knaus and Grünwald 2016; Knaus and Grünwald 2018; Tabima and Grunwald 2018). These tools characterize pathogen emergence using population genetics, genomics and community ecology of microbiomes, and come with extensive educational resources."
+  },
+  {
+    "objectID": "research.html#phytophthora-diseases-of-nursery-crops",
+    "href": "research.html#phytophthora-diseases-of-nursery-crops",
+    "title": "Research",
+    "section": "Phytophthora diseases of nursery crops",
+    "text": "Phytophthora diseases of nursery crops\nMany Phytophthora species cause root rot and foliar blight of ornamental nursery crops, and nurseries can move pathogens long distances. We survey the Phytophthora species present in Oregon nurseries, with a focus on rhododendron, and study their diversity, aggressiveness and seasonal epidemiology in field experiments to support disease management in the nursery industry."
+  }
+]

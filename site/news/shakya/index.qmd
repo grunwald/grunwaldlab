@@ -4,6 +4,8 @@ date: '2019-11-11'
 description: Congratulations to Shankar Shakya on graduating with a Ph.D. in Plant
   Pathology from Oregon State University.
 image: featured.jpg
+aliases:
+  - /post/shakya/index.html
 ---
 :clap: Congratulations to [**Shankar Shakya**](https://bpp.oregonstate.edu/users/shankar-shakya), who graduated with a Ph.D. in Plant Pathology :rocket: from Oregon State University. Shankar, who got his undergraduate degree from Nepal, had to overcome many obstacles to make it to this point. Congrats to Shankar for doing a phenomenal job with a great seminar and a rigorous thesis defense. We could not be prouder of you!
 

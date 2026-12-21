@@ -1,154 +1,111 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/authors/admin/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/tools.html</loc>
+    <lastmod>2026-12-20T21:13:20.935Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/tags/academic/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
-    <priority>0</priority>
+    <loc>https://grunwald.github.io/grunwaldlab/publications.html</loc>
+    <lastmod>2026-12-20T19:39:04.566Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/authors/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
-    <priority>0</priority>
+    <loc>https://grunwald.github.io/grunwaldlab/news/van-bruggen/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.463Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
-    <priority>0</priority>
+    <loc>https://grunwald.github.io/grunwaldlab/news/tabima/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.463Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/sudermann/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.462Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/pathogensurveillance/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/ropensci/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.398Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/tags/</loc>
-    <lastmod>2025-10-30T00:00:00+00:00</lastmod>
-    <priority>0</priority>
+    <loc>https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.463Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/plantopia-podcast/</loc>
-    <lastmod>2024-05-31T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/new-postdocs/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.399Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/logan/</loc>
-    <lastmod>2024-04-01T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/logan/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.400Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/carlesonphd/</loc>
-    <lastmod>2023-06-14T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/fry/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.464Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/camilo/</loc>
-    <lastmod>2023-05-22T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/cip-workshop/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.398Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/sudermann/</loc>
-    <lastmod>2023-05-18T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/carleson/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.398Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/carleson/</loc>
-    <lastmod>2021-08-18T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/bpp-seminar/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.463Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/new-postdocs/</loc>
-    <lastmod>2021-08-15T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/contact.html</loc>
+    <lastmod>2026-12-20T19:52:04.776Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/bpp_seminar/</loc>
-    <lastmod>2021-05-21T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/index.html</loc>
+    <lastmod>2026-12-20T21:15:34.290Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/tupper/</loc>
-    <lastmod>2020-08-15T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/camilo/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.464Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/foster/</loc>
-    <lastmod>2020-06-18T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/carlesonphd/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.398Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/shakya/</loc>
-    <lastmod>2019-11-11T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/foster/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.399Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/melbourne/</loc>
-    <lastmod>2019-06-06T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/index.html</loc>
+    <lastmod>2026-12-21T18:06:34.883Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/opp_interview/</loc>
-    <lastmod>2019-05-30T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/melbourne/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.397Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/cip-workshop/</loc>
-    <lastmod>2018-11-14T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/opp-interview/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.397Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/t-shirt/</loc>
-    <lastmod>2018-10-23T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.400Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/fry/</loc>
-    <lastmod>2018-08-11T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/shakya/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.462Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/tabima/</loc>
-    <lastmod>2018-08-11T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/t-shirt/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.399Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/ropensci/</loc>
-    <lastmod>2018-02-14T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/news/tupper/index.html</loc>
+    <lastmod>2026-12-21T18:06:22.399Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/post/van-bruggen/</loc>
-    <lastmod>2019-04-17T00:00:00+00:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/people.html</loc>
+    <lastmod>2026-12-20T21:13:04.366Z</lastmod>
   </url>
-  
   <url>
-    <loc>https://grunwald.github.io/grunwaldlab/about/</loc>
-    <lastmod>2016-05-05T21:48:51-07:00</lastmod>
+    <loc>https://grunwald.github.io/grunwaldlab/research.html</loc>
+    <lastmod>2026-12-20T21:13:20.918Z</lastmod>
   </url>
-  
-  <url>
-    <loc>https://grunwald.github.io/grunwaldlab/categories/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://grunwald.github.io/grunwaldlab/publication_types/</loc>
-    <priority>0</priority>
-  </url>
-  
 </urlset>

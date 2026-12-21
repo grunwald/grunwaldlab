@@ -4,6 +4,8 @@ date: '2018-02-14'
 subtitle: 'Zach Foster is awarded an ROpenSci scholarshiop :rocket:'
 description: Congratulations to Zach Foster on obtaining a competitive ROpenSci scholarship.
 image: featured.jpg
+aliases:
+  - /post/ropensci/index.html
 ---
 :clap: Congratulations to Zach Foster for successfully comepting to obtain an ROpenSci scholarship.
 

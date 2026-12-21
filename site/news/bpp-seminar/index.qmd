@@ -3,5 +3,7 @@ title: OSU BPP Spring Seminar 2021 videos
 date: '2021-05-21'
 description: Check out the 2021 spring seminar series videos for the Department of
   Botany and Plant Pathology at Oregon State University.
+aliases:
+  - /post/bpp_seminar/index.html
 ---
 Here are the [Video links](https://media.oregonstate.edu/channel/Department%2Bof%2BBotany%2Band%2BPlant%2BPathology%2BSeminars/209417243) for the [2021 OSU Spring Seminar video series](https://bpp.oregonstate.edu/bpp/about/seminars).

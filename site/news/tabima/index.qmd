@@ -4,6 +4,8 @@ date: '2018-08-11'
 description: Congratulations to Javier Tabima on graduating with a Ph.D. in Plant
   Pathology from Oregon State University.
 image: featured.jpg
+aliases:
+  - /post/tabima/index.html
 ---
 :clap: Congratulations to [**Javier Tabima**](http://people.oregonstate.edu/~tabimaj/), who graduated with a stellar record with a Ph.D. in Plant Pathology from Oregon State University. Besides getting many travel awards, Javier has also been awarded several prestigious awards including:
 

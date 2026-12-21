@@ -12,6 +12,8 @@ description: nf-core/pathogensurveillance is a population genomics pipeline for 
   from NCBI RefSeq, and rapid initial identification based on k-mer sketches followed
   by a more robust multi gene phylogeny and SNP-based phylogeny.
 image: featured.jpg
+aliases:
+  - /post/pathogensurveillance/index.html
 ---
 **Release of PathogenSurveillance**
 

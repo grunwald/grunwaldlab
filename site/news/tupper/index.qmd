@@ -3,6 +3,8 @@ title: Welcoming Andrew Tupper to the lab!
 date: '2020-08-15'
 description: Dr. Andrew Tupper joins our group as a postdoc to conduct comparative
   genomic approaches on _P. ramorum_.
+aliases:
+  - /post/tupper/index.html
 ---
 We welcome Dr. Andrew Tupper to our group. Andrew graduated with a PhD degree in Biochemistry and Astrobiology from McMaster University in Hamilton, ON, Canada. He previously received his BS in Interdisciplinary Studies from Rensselaer Polytechnic Institute in Troy, NY. Andrew has published research with intriguing titles such as 'Can the RNA World Still Function without
 Cytidine?' 

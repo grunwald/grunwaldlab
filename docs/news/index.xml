@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Grünwald Lab</title>
+<link>https://grunwald.github.io/grunwaldlab/news/</link>
+<atom:link href="https://grunwald.github.io/grunwaldlab/news/index.xml" rel="self" type="application/rss+xml"/>
+<description>Ecology, evolution and genomics of emerging plant pathogens — USDA ARS and Oregon State University.</description>
+<generator>quarto-1.6.42</generator>
+<lastBuildDate>Thu, 30 Oct 2025 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>Preprint and first release of PathogenSurveillance</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><strong>Release of PathogenSurveillance</strong></p>
+<p>We are pleased to announce the first release of <a href="https://nf-co.re/pathogensurveillance/1.0.0/">nf-core/pathogensurveillance</a> version 1.0 and the <a href="https://doi.org/10.1101/2025.10.31.685798">bioRxiv prepint</a>.</p>
+<p>Whole genome sequencing (WGS) offers a comprehensive, organism-agnostic method that effectively meets the need for efficient, reliable, and standardized responses to emerging threats from pathogens and pests. Here, we present <strong>PathogenSurveillance</strong>, an open-source and automated Nextflow pipeline for population genomic analyses of WGS data. It is designed with features tailored for biosurveillance and is suitable for in-field or point-of-care diagnostics. <strong>PathogenSurveillance</strong> is flexible, accommodating short- and long-read datasets and mixed samples of prokaryotes and/or eukaryotes. It automates all steps, including reference identification and retrieval from the NCBI Assembly database, and produces customizable interactive reports with summaries, phylogenetic trees, and minimum spanning networks that enable species and subspecies level identification. It also outputs quality control metrics and organizes genomic data hierarchically to facilitate downstream analyses. The pipeline runs on any Linux-based system and minimizes the need for advanced computational expertise. Source code is available on GitHub under the open-source MIT license. The pipeline expands the toolkit for real-time biosurveillance, enabling rapid detection and monitoring of pathogens and pests for rapid response to novel variants.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/featured.jpg" class="img-fluid figure-img"></p>
+<figcaption>The PathogenSurveillance pipeline.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/</guid>
+  <pubDate>Thu, 30 Oct 2025 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Plantopia podcast interview with Matt Kasson</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><strong>About this Episode</strong></p>
+<p>I joined host Matt Kasson for an engaging conversation about emerging Phytophthora diseases, the importance of interdisciplinary research and collaboration in addressing global agricultural challenges, and exciting developments in plant health research, including gene editing, high-throughput data analysis, and robotic phenotyping.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/featured.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Matt Kasson, host of the Plantopia podcast.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/</guid>
+  <pubDate>Fri, 31 May 2024 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Welcome, Logan!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/logan/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>We warmly welcome USDA ARS postdoc Logan Blair to the Grunwald lab. He will join the team to further develop the <code>nf-core\pathogensurveillance</code> computational pipeline to diagnose pathogens using whole genome sequences. He will also conduct population genomic research on <strong>Phytophthora</strong> pathogens.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/logan/featured.jpg" class="img-fluid figure-img" width="260"></p>
+<figcaption>Logan Blair.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/logan/</guid>
+  <pubDate>Mon, 01 Apr 2024 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/logan/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Congratulations, Dr. Cauldron</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/carlesonphd/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Congratulations to Dr.&nbsp;Nick Cauldron for graduating with a PhD in Plant Pathology. Nick conducted comparative genomic research on the sudden oak death pathogen. We will miss your expertise and wit in the lab very much. We wish you the best of luck in your next adventure in the lab of Christina Cuomo at Brown University.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/carlesonphd/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: N Grunwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/carlesonphd/</guid>
+  <pubDate>Wed, 14 Jun 2023 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/carlesonphd/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Welcome, Camilo!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/camilo/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>We warmly welcome postdoc Camilo Parada-Rojas to the Grunwald and Chang labs. He will use a range of comparative and population genomic tools to understand Phytophthora emergence. Currently, he is busy sequencing genomes using Oxford nanopore.</p>
+<p>Camilo graduated with a PhD from <span class="citation" data-cites="QuesadaLabNCSU">@QuesadaLabNCSU</span>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/camilo/featured.jpg" class="img-fluid figure-img" width="260"></p>
+<figcaption>Camilo Parada-Rojas.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/camilo/</guid>
+  <pubDate>Mon, 22 May 2023 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/camilo/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Congratulations, Martha!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/sudermann/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Congratulations to Martha Sudermann for obtaining a competitive USDA NIFA postdoctoral fellowship. The overarching goal of this work is to understand pathogen emergence and processes that facilitate adaptation and host shift to western hemlock. She will focus on Phytophthora pluvialis, which is a pathogen on conifer species that are native to the PNW and threaten mixed-conifer wildland forests and plantations. Phytophthora pluvialis is a recalcitrant organism, and genomic approaches to characterize its populations will allow us to describe the genetic basis of adaptation of the pathogen to novel hosts.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/sudermann/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: M Sudermann</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/sudermann/</guid>
+  <pubDate>Thu, 18 May 2023 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/sudermann/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Congratulations, Nick Carleson!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/carleson/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Congratulations to Nick Carelson for obtaining a competitive USDA NIFA predoctoral fellowship. The grant aims to cultivate future academic, industry, or government leaders who can solve emerging agricultural challenges of the 21st century. Nick’s award will support his research on evolutionary genomics of the sudden oak death pathogen, Phytophthora ramorum.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/carleson/featured.png" class="img-fluid"></p>
+<p><em>Image credit: N Carleson</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/carleson/</guid>
+  <pubDate>Wed, 18 Aug 2021 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/carleson/featured.png" medium="image" type="image/png" height="148" width="144"/>
+</item>
+<item>
+  <title>Welcoming Martha, Fernanda, Ricardo and Zach!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/new-postdocs/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>We warmly welcome a cluster hire of four postdocs to collaborate on developing novel approaches for tracing pathogens and microbiomes using whole genome sequences, transcriptomics and population/comparative genomics. This is a joint effort with Jared LeBoldus and Jeff Chang at Oregon State University.</p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/new-postdocs/</guid>
+  <pubDate>Sun, 15 Aug 2021 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>OSU BPP Spring Seminar 2021 videos</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/bpp-seminar/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Here are the <a href="https://media.oregonstate.edu/channel/Department%2Bof%2BBotany%2Band%2BPlant%2BPathology%2BSeminars/209417243">Video links</a> for the <a href="https://bpp.oregonstate.edu/bpp/about/seminars">2021 OSU Spring Seminar video series</a>.</p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/bpp-seminar/</guid>
+  <pubDate>Fri, 21 May 2021 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Welcoming Andrew Tupper to the lab!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/tupper/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>We welcome Dr.&nbsp;Andrew Tupper to our group. Andrew graduated with a PhD degree in Biochemistry and Astrobiology from McMaster University in Hamilton, ON, Canada. He previously received his BS in Interdisciplinary Studies from Rensselaer Polytechnic Institute in Troy, NY. Andrew has published research with intriguing titles such as ‘Can the RNA World Still Function without Cytidine?’</p>
+<p>Andrew joins our group to conduct comparative genomic analyses of <em>Phytophthora ramorum</em> and close relatives.</p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/tupper/</guid>
+  <pubDate>Sat, 15 Aug 2020 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Congratulations, Dr. Foster!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/foster/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><span class="emoji" data-emoji="clap">👏</span> Congratulations to <a href="https://scholar.google.com/citations?user=A_KrMroAAAAJ&amp;hl=en"><strong>Zach Foster</strong></a>, who graduated with a Ph.D.&nbsp;in Molecular and Cellular Biology <span class="emoji" data-emoji="rocket">🚀</span> from Oregon State University. Zach has been very productive producing two R packages, <a href="https://doi.org/10.1371/journal.pcbi.1005404">metacoder</a> and <a href="https://doi.org/10.12688/f1000research.14013.2">taxa</a> as well as publishing several papers before his defense. We could not be prouder of you!</p>
+<p>At the <strong>Plant Health</strong> meeting in Tampa, FL (2016), he presented his innovative visualization for microbiome data we call heat trees, implemented in the <code>metacoder</code> R package.</p>
+<p>Zach has given numerous presentations nationally and internationally on analyzing microbiome data in R.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/foster/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: NJ Grünwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/foster/</guid>
+  <pubDate>Thu, 18 Jun 2020 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/foster/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Congratulations, Dr. Shakya!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/shakya/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><span class="emoji" data-emoji="clap">👏</span> Congratulations to <a href="https://bpp.oregonstate.edu/users/shankar-shakya"><strong>Shankar Shakya</strong></a>, who graduated with a Ph.D.&nbsp;in Plant Pathology <span class="emoji" data-emoji="rocket">🚀</span> from Oregon State University. Shankar, who got his undergraduate degree from Nepal, had to overcome many obstacles to make it to this point. Congrats to Shankar for doing a phenomenal job with a great seminar and a rigorous thesis defense. We could not be prouder of you!</p>
+<p>Here he is at the recent <strong>Plant Health 2019</strong> meeting in Cleveland, OH with his colleagues from the University of Florida where he got his MSc in Plant Pathology:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/shakya/uf-plant-health-2019.jpg" class="img-fluid figure-img"></p>
+<figcaption>Shankar with his peers from UF at Plant Health 2019</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/shakya/</guid>
+  <pubDate>Mon, 11 Nov 2019 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/shakya/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>National Phytophthora Preparedness Workshop, Melbourne, Australia</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/melbourne/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>I was honored to be invited to present our research on translational applications of genomics to manage <em>Phytophthora</em> pathogens at the workshop convened in Melbourne, Australia by Biosecurity Queensland of the Department of Agriculture and Fisheries. The workshop provided me with a deep appreciation for all the excellent work being done in Australia.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/melbourne/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: Biosecurity Queensland, Department of Agriculture and Fisheries</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/melbourne/</guid>
+  <pubDate>Thu, 06 Jun 2019 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/melbourne/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Open Plant Pathology (OPP) interview</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/opp-interview/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Open Plant Pathology <a href="https://openplantpathology.org/">OPP</a> provides a series of interviews with scientists in <strong>Plant Pathology</strong> or related areas who have embraced open science and contributed knowledge and tools to advance the field. OPP is a community of plant pathologists, mostly computationally-oriented, that supports several forms of Open Science practices. We support efforts from individuals or groups to develop and deliver next-generation databases and tools for plant pathology-related subjects and applications using open source software, data and repositories. Check out the interview:</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/opp-interview/featured.png" class="img-fluid"></p>
+<p><em>Image credit: OPP</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/opp-interview/</guid>
+  <pubDate>Thu, 30 May 2019 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/opp-interview/featured.png" medium="image" type="image/png" height="160" width="144"/>
+</item>
+<item>
+  <title>CIP Workshop in Lima, Peru</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/cip-workshop/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>I was lucky to be invited to a workshop that also featured my dear colleague Jim Bradeen. We both gave a seminar on our work. I then gave a hands-on workshop on conducting population genomic data analysis in R. It was fun working with a very active group of colleagues from South America. I thank Willmer Perez and Jorge Andrade for inviting me.</p>
+<p>It was fun seeing the wonderful and tasty phenotypic diversity of potatoes CIP catalogs:</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/cip-workshop/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: OPP</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/cip-workshop/</guid>
+  <pubDate>Wed, 14 Nov 2018 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/cip-workshop/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Metacoder heat-tree wins PLoS t-shirt competition</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/t-shirt/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Zach Foster won the t-shirt design <a href="https://blogs.plos.org/biologue/2018/06/29/plos-computational-biology-t-shirt-design-winner-announced-2/">competition</a> conducted over twitter by PLoS Computational Biology with his differential heat-tree design. Heat-trees show differential abundance of OTUs across two pairwise comparisons in a hierarchical, tree-based format. The heat-tree concept was first introduced in our paper on the R package <em>metacoder</em> <a href="http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005404">paper</a> and the winning design for the t-shirt is inspired by figure 5.</p>
+<p>This t-shirt was given away at the <a href="https://www.iscb.org/ismb2018">ISMB 2018</a> conference in Chicago.</p>
+<p>We are now all proudly wearing his design:</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/t-shirt/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: NJ Grünwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/t-shirt/</guid>
+  <pubDate>Tue, 23 Oct 2018 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/t-shirt/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Bill Fry retires</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/fry/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><a href="https://pppmb.cals.cornell.edu/people/william-fry"><strong>Bill Fry</strong></a>, my postdoctoral mentor, finally retired from Cornell’s SIPS. He hosted all his lab members for a memorable party. I learned a lot from Bill in terms of conducting research, project management, networking, service to our institutions and field, and how to conduct research. Thanks Bill, for your kind and deep mentorship.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/fry/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: NJ Grünwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/fry/</guid>
+  <pubDate>Sat, 11 Aug 2018 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/fry/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Congratulations, Dr. Tabima!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/tabima/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><span class="emoji" data-emoji="clap">👏</span> Congratulations to <a href="http://people.oregonstate.edu/~tabimaj/"><strong>Javier Tabima</strong></a>, who graduated with a stellar record with a Ph.D.&nbsp;in Plant Pathology from Oregon State University. Besides getting many travel awards, Javier has also been awarded several prestigious awards including:</p>
+<ul>
+<li>CAS Savery Outstanding Doctoral Student Award. 2017. College of Agricultural Sciences, Oregon State University</li>
+<li>Lenore Bayley Fellow (2016-2017). Oregon State University. <a href="http://gradschool.oregonstate.edu/awards/recipients/javier-tabima">Link at OSU</a>.</li>
+<li>Invited Oral Presentation “Searching for genomic signatures of host jumping onto raspberry and strawberry in two Phytophthora sister taxa”. American</li>
+<li>Invited special session talk: “Plant Pathologist of the Future”, American Phytopathological Society meeting. 2016. Representing APS Pacific Division.</li>
+</ul>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/tabima/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: NJ Grünwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/tabima/</guid>
+  <pubDate>Sat, 11 Aug 2018 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/tabima/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Congratulations, Zach Foster!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/ropensci/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><span class="emoji" data-emoji="clap">👏</span> Congratulations to Zach Foster for successfully comepting to obtain an ROpenSci scholarship.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/ropensci/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: NJ Grünwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/ropensci/</guid>
+  <pubDate>Wed, 14 Feb 2018 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/ropensci/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Ariena van Bruggen retires from the University of Florida</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/van-bruggen/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><a href="http://www.epi.ufl.edu/people/faculty-profiles/ariena-h-c-van-bruggen/"><strong>Ariena H. C. van Bruggen</strong></a>, my PhD mentor, retires from the University of Florida. I was lucky to be able to participate in her memorable retirement symposium entitled <a href="http://www.epi.ufl.edu/people/faculty-profiles/ariena-h-c-van-bruggen/"><strong>Microbial Cycling in Food Webs</strong></a>. The symposium was a resounding success and we all wish Ariena the best in retirement.</p>
+<p><img src="https://grunwald.github.io/grunwaldlab/news/van-bruggen/featured.jpg" class="img-fluid"></p>
+<p><em>Image credit: NJ Grünwald</em></p>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/van-bruggen/</guid>
+  <pubDate>Mon, 15 Jan 2018 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/van-bruggen/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
