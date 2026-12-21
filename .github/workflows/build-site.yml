@@ -26,7 +26,9 @@ jobs:
         run: python3 scripts/build_publications.py
       - name: Render site into docs/
         working-directory: site
-        run: quarto render
+        run: |
+          rm -rf ../docs   # start clean; everything in docs/ is rebuilt from site/
+          quarto render
       - name: Commit rendered site
         run: |
           touch docs/.nojekyll
