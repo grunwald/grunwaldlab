@@ -89,7 +89,7 @@ Foster, Z. S., Tupper, A. S., Press, C. M., and **Grünwald, N. J.** 2024. Krisp
 :::
 
 ::: pub
-**Grünwald, N. J.**, Bock, C. H., Chang, J. H., De Souza, A. A., Ponte, E. M. D., Toit, L. J., Dorrance, A. E., Dung, J., Gent, D., Goss, E. M., et al. 2024. Open access and reproducibility in plant pathology research: Guidelines and best practices. *Phytopathology* PHYTO-12. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-12-23-0483-IA">DOI</a>
+**Grünwald, N. J.**, Bock, C. H., Chang, J. H., De Souza, A. A., Ponte, E. M. D., Toit, L. J., Dorrance, A. E., Dung, J., Gent, D., Goss, E. M., et al. 2024. Open access and reproducibility in plant pathology research: Guidelines and best practices. *Phytopathology®* PHYTO-12. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-12-23-0483-IA">DOI</a>
 :::
 
 ::: pub
@@ -155,7 +155,7 @@ Mestas, A., Weiland, J. E., Scagel, C. F., **Grünwald, N. J.**, Davis, E. A., M
 :::
 
 ::: pub
-Peterson, E. K., **Grünwald, N. J.**, and Parke, J. L. 2022. Risk of epidemic development in nurseries from soil inoculum of Phytophthora ramorum. *Phytopathology* 112:1046–1054. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-06-21-0245-R">DOI</a>
+Peterson, E. K., **Grünwald, N. J.**, and Parke, J. L. 2022. Risk of epidemic development in nurseries from soil inoculum of Phytophthora ramorum. *Phytopathology®* 112:1046–1054. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-06-21-0245-R">DOI</a>
 :::
 
 ::: pub
@@ -182,7 +182,7 @@ Block, M., Knaus, B. J., Wiseman, M. S., **Grünwald, N. J.**, and Gent, D. H. 2
 :::
 
 ::: pub
-Carleson, N. C., Daniels, H. A., Reeser, P. W., Kanaskie, A., Navarro, S. M., LeBoldus, J. M., and **Grünwald, N. J.** 2021. Novel introductions and epidemic dynamics of the sudden oak death pathogen Phytophthora ramorum in Oregon forests. *Phytopathology* 731–740. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-05-20-0164-R">DOI</a>
+Carleson, N. C., Daniels, H. A., Reeser, P. W., Kanaskie, A., Navarro, S. M., LeBoldus, J. M., and **Grünwald, N. J.** 2021. Novel introductions and epidemic dynamics of the sudden oak death pathogen Phytophthora ramorum in Oregon forests. *Phytopathology®* 731–740. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-05-20-0164-R">DOI</a>
 :::
 
 ::: pub
@@ -198,7 +198,7 @@ Garbelotto, M., Dovana, F., Schmidt, D., Chee, C., Lee, C., Fieland, V., **Grün
 :::
 
 ::: pub
-Rasmussen, D. A., and **Grünwald, N. J.** 2021. Phylogeographic approaches to characterize the emergence of plant pathogens. *Phytopathology* 111:1–3. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-07-20-0319-FI">DOI</a>
+Rasmussen, D. A., and **Grünwald, N. J.** 2021. Phylogeographic approaches to characterize the emergence of plant pathogens. *Phytopathology®* 111:1–3. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-07-20-0319-FI">DOI</a>
 :::
 
 ::: pub
@@ -206,7 +206,7 @@ Shakya, S. K., **Grünwald, N. J.**, Fieland, V. J., Knaus, B. J., Weiland, J. E
 :::
 
 ::: pub
-Tabima, J. F., Gonen, L., Gómez-Gallego, M., Panda, P., **Grünwald, N. J.**, Hansen, E. M., McDougal, R., LeBoldus, J. M., and Williams, N. M. 2021. Molecular phylogenomics and population structure of Phytophthora pluvialis. *Phytopathology* 111:108–115. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-06-20-0232-FI">DOI</a>
+Tabima, J. F., Gonen, L., Gómez-Gallego, M., Panda, P., **Grünwald, N. J.**, Hansen, E. M., McDougal, R., LeBoldus, J. M., and Williams, N. M. 2021. Molecular phylogenomics and population structure of Phytophthora pluvialis. *Phytopathology®* 111:108–115. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-06-20-0232-FI">DOI</a>
 :::
 
 ::: pub
@@ -222,7 +222,7 @@ Weisberg, A. J., **Grünwald, N. J.**, Savory, E. A., Putnam, M. L., and Chang, 
 :::
 
 ::: pub
-Weldon, W. A., Knaus, B. J., **Grünwald, N. J.**, Havill, J. S., Block, M. H., Gent, D. H., Cadle-Davidson, L. E., and Gadoury, D. M. 2021. Transcriptome-Derived Amplicon Sequencing Markers Elucidate the US Podosphaera macularis Population Structure Across Feral and Commercial Plantings of Humulus lupulus. *Phytopathology* 111:194–203. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-07-20-0299-FI">DOI</a>
+Weldon, W. A., Knaus, B. J., **Grünwald, N. J.**, Havill, J. S., Block, M. H., Gent, D. H., Cadle-Davidson, L. E., and Gadoury, D. M. 2021. Transcriptome-Derived Amplicon Sequencing Markers Elucidate the US Podosphaera macularis Population Structure Across Feral and Commercial Plantings of Humulus lupulus. *Phytopathology®* 111:194–203. <a class="pub-link" href="https://doi.org/10.1094/PHYTO-07-20-0299-FI">DOI</a>
 :::
 
 
