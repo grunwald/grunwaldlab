@@ -273,46 +273,123 @@
     "text": "Ariena H. C. van Bruggen, my PhD mentor, retires from the University of Florida. I was lucky to be able to participate in her memorable retirement symposium entitled Microbial Cycling in Food Webs. The symposium was a resounding success and we all wish Ariena the best in retirement.\n\nImage credit: NJ Grünwald"
   },
   {
-    "objectID": "news/tabima/index.html",
-    "href": "news/tabima/index.html",
-    "title": "Congratulations, Dr. Tabima!",
+    "objectID": "news/tupper/index.html",
+    "href": "news/tupper/index.html",
+    "title": "Welcoming Andrew Tupper to the lab!",
     "section": "",
-    "text": "👏 Congratulations to Javier Tabima, who graduated with a stellar record with a Ph.D. in Plant Pathology from Oregon State University. Besides getting many travel awards, Javier has also been awarded several prestigious awards including:\n\nCAS Savery Outstanding Doctoral Student Award. 2017. College of Agricultural Sciences, Oregon State University\nLenore Bayley Fellow (2016-2017). Oregon State University. Link at OSU.\nInvited Oral Presentation “Searching for genomic signatures of host jumping onto raspberry and strawberry in two Phytophthora sister taxa”. American\nInvited special session talk: “Plant Pathologist of the Future”, American Phytopathological Society meeting. 2016. Representing APS Pacific Division.\n\n\nImage credit: NJ Grünwald"
+    "text": "We welcome Dr. Andrew Tupper to our group. Andrew graduated with a PhD degree in Biochemistry and Astrobiology from McMaster University in Hamilton, ON, Canada. He previously received his BS in Interdisciplinary Studies from Rensselaer Polytechnic Institute in Troy, NY. Andrew has published research with intriguing titles such as ‘Can the RNA World Still Function without Cytidine?’\nAndrew joins our group to conduct comparative genomic analyses of Phytophthora ramorum and close relatives."
   },
   {
-    "objectID": "news/sudermann/index.html",
-    "href": "news/sudermann/index.html",
-    "title": "Congratulations, Martha!",
+    "objectID": "news/t-shirt/index.html",
+    "href": "news/t-shirt/index.html",
+    "title": "Metacoder heat-tree wins PLoS t-shirt competition",
     "section": "",
-    "text": "Congratulations to Martha Sudermann for obtaining a competitive USDA NIFA postdoctoral fellowship. The overarching goal of this work is to understand pathogen emergence and processes that facilitate adaptation and host shift to western hemlock. She will focus on Phytophthora pluvialis, which is a pathogen on conifer species that are native to the PNW and threaten mixed-conifer wildland forests and plantations. Phytophthora pluvialis is a recalcitrant organism, and genomic approaches to characterize its populations will allow us to describe the genetic basis of adaptation of the pathogen to novel hosts.\n\nImage credit: M Sudermann"
+    "text": "Zach Foster won the t-shirt design competition conducted over twitter by PLoS Computational Biology with his differential heat-tree design. Heat-trees show differential abundance of OTUs across two pairwise comparisons in a hierarchical, tree-based format. The heat-tree concept was first introduced in our paper on the R package metacoder paper and the winning design for the t-shirt is inspired by figure 5.\nThis t-shirt was given away at the ISMB 2018 conference in Chicago.\nWe are now all proudly wearing his design:\n\nImage credit: NJ Grünwald"
   },
   {
-    "objectID": "news/ropensci/index.html",
-    "href": "news/ropensci/index.html",
-    "title": "Congratulations, Zach Foster!",
+    "objectID": "news/shakya/index.html",
+    "href": "news/shakya/index.html",
+    "title": "Congratulations, Dr. Shakya!",
     "section": "",
-    "text": "👏 Congratulations to Zach Foster for successfully comepting to obtain an ROpenSci scholarship.\n\nImage credit: NJ Grünwald"
+    "text": "👏 Congratulations to Shankar Shakya, who graduated with a Ph.D. in Plant Pathology 🚀 from Oregon State University. Shankar, who got his undergraduate degree from Nepal, had to overcome many obstacles to make it to this point. Congrats to Shankar for doing a phenomenal job with a great seminar and a rigorous thesis defense. We could not be prouder of you!\nHere he is at the recent Plant Health 2019 meeting in Cleveland, OH with his colleagues from the University of Florida where he got his MSc in Plant Pathology:\n\n\n\nShankar with his peers from UF at Plant Health 2019"
   },
   {
-    "objectID": "news/pathogensurveillance/index.html",
-    "href": "news/pathogensurveillance/index.html",
-    "title": "Preprint and first release of PathogenSurveillance",
+    "objectID": "news/plantopia-podcast/index.html",
+    "href": "news/plantopia-podcast/index.html",
+    "title": "Plantopia podcast interview with Matt Kasson",
     "section": "",
-    "text": "Release of PathogenSurveillance\nWe are pleased to announce the first release of nf-core/pathogensurveillance version 1.0 and the bioRxiv prepint.\nWhole genome sequencing (WGS) offers a comprehensive, organism-agnostic method that effectively meets the need for efficient, reliable, and standardized responses to emerging threats from pathogens and pests. Here, we present PathogenSurveillance, an open-source and automated Nextflow pipeline for population genomic analyses of WGS data. It is designed with features tailored for biosurveillance and is suitable for in-field or point-of-care diagnostics. PathogenSurveillance is flexible, accommodating short- and long-read datasets and mixed samples of prokaryotes and/or eukaryotes. It automates all steps, including reference identification and retrieval from the NCBI Assembly database, and produces customizable interactive reports with summaries, phylogenetic trees, and minimum spanning networks that enable species and subspecies level identification. It also outputs quality control metrics and organizes genomic data hierarchically to facilitate downstream analyses. The pipeline runs on any Linux-based system and minimizes the need for advanced computational expertise. Source code is available on GitHub under the open-source MIT license. The pipeline expands the toolkit for real-time biosurveillance, enabling rapid detection and monitoring of pathogens and pests for rapid response to novel variants.\n\n\n\nThe PathogenSurveillance pipeline."
+    "text": "About this Episode\nI joined host Matt Kasson for an engaging conversation about emerging Phytophthora diseases, the importance of interdisciplinary research and collaboration in addressing global agricultural challenges, and exciting developments in plant health research, including gene editing, high-throughput data analysis, and robotic phenotyping.\n\n\n\nMatt Kasson, host of the Plantopia podcast."
   },
   {
-    "objectID": "news/new-postdocs/index.html",
-    "href": "news/new-postdocs/index.html",
-    "title": "Welcoming Martha, Fernanda, Ricardo and Zach!",
+    "objectID": "news/opp-interview/index.html",
+    "href": "news/opp-interview/index.html",
+    "title": "Open Plant Pathology (OPP) interview",
     "section": "",
-    "text": "We warmly welcome a cluster hire of four postdocs to collaborate on developing novel approaches for tracing pathogens and microbiomes using whole genome sequences, transcriptomics and population/comparative genomics. This is a joint effort with Jared LeBoldus and Jeff Chang at Oregon State University."
+    "text": "Open Plant Pathology OPP provides a series of interviews with scientists in Plant Pathology or related areas who have embraced open science and contributed knowledge and tools to advance the field. OPP is a community of plant pathologists, mostly computationally-oriented, that supports several forms of Open Science practices. We support efforts from individuals or groups to develop and deliver next-generation databases and tools for plant pathology-related subjects and applications using open source software, data and repositories. Check out the interview:\n\nImage credit: OPP"
   },
   {
-    "objectID": "news/logan/index.html",
-    "href": "news/logan/index.html",
-    "title": "Welcome, Logan!",
+    "objectID": "news/melbourne/index.html",
+    "href": "news/melbourne/index.html",
+    "title": "National Phytophthora Preparedness Workshop, Melbourne, Australia",
     "section": "",
-    "text": "We warmly welcome USDA ARS postdoc Logan Blair to the Grunwald lab. He will join the team to further develop the nf-core\\pathogensurveillance computational pipeline to diagnose pathogens using whole genome sequences. He will also conduct population genomic research on Phytophthora pathogens.\n\n\n\nLogan Blair."
+    "text": "I was honored to be invited to present our research on translational applications of genomics to manage Phytophthora pathogens at the workshop convened in Melbourne, Australia by Biosecurity Queensland of the Department of Agriculture and Fisheries. The workshop provided me with a deep appreciation for all the excellent work being done in Australia.\n\nImage credit: Biosecurity Queensland, Department of Agriculture and Fisheries"
+  },
+  {
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News",
+    "section": "",
+    "text": "Welcome, Claire!\n\n\nClaire Worthy joins the lab as a computational biology research technician.\n\n\n\nDecember 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew paper: heat-tree brings interactive, embeddable phylogenetic trees to R, Python and the web\n\n\nOur paper describing heat-tree, software for interactive phylogenetic tree visualization and editing in JavaScript, R and Python, has been accepted in…\n\n\n\nMay 12, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPreprint and first release of PathogenSurveillance\n\n\nnf-core/pathogensurveillance is a population genomics pipeline for pathogen identification, variant detection, and biosurveillance. The pipeline accepts paths…\n\n\n\nOctober 30, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPlantopia podcast interview with Matt Kasson\n\n\nHealthy plants are the foundation for life on our planet. They produce the oxygen we breathe and over 80% of the food we eat. The Plantopia podcast series…\n\n\n\nMay 31, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Logan!\n\n\nLogan Blair joins the Grunwald lab.\n\n\n\nApril 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Upasana!\n\n\nDr. Upasana Dhakal joins the lab as a postdoctoral scientist to study Phytophthora cinnamomi and the comparative genomics of Phytophthora.\n\n\n\nJanuary 3, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Cauldron\n\n\nCongratulations to Nick on graduating with a Ph.D. in Plant Pathology.\n\n\n\nJune 14, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Camilo!\n\n\nCamilo Parada-Rojas joins the Chang and Grunwald labs.\n\n\n\nMay 22, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Martha!\n\n\nCongratulations to Martha on the award of a competitive USDA NIFA postdoctoral fellowship.\n\n\n\nMay 18, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Nick Carleson!\n\n\nCongratulations to Nick on the award of a competitive USDA NIFA predoctoral fellowship.\n\n\n\nAugust 18, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nWelcoming Martha, Fernanda, Ricardo and Zach!\n\n\nDrs. Martha Sudermann, Fernanda Iruegas Bocardo, Ricardo I. Alcalá-Briseño, and Zach Foster join the Chang, LeBoldus and Grunwald labs.\n\n\n\nAugust 15, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nOSU BPP Spring Seminar 2021 videos\n\n\nCheck out the 2021 spring seminar series videos for the Department of Botany and Plant Pathology at Oregon State University.\n\n\n\nMay 21, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nWelcoming Andrew Tupper to the lab!\n\n\nDr. Andrew Tupper joins our group as a postdoc to conduct comparative genomic approaches on P. ramorum.\n\n\n\nAugust 15, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Foster!\n\n\nCongratulations to Zach Foster on graduating with a Ph.D. in Molecualr and Cellular Biology from Oregon State University.\n\n\n\nJune 18, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Shakya!\n\n\nCongratulations to Shankar Shakya on graduating with a Ph.D. in Plant Pathology from Oregon State University.\n\n\n\nNovember 11, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNational Phytophthora Preparedness Workshop, Melbourne, Australia\n\n\nThanks for inviting me to give a keynote talk at the National Phytophthora preparedness workshop in Melbourne, Australia.\n\n\n\nJune 6, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOpen Plant Pathology (OPP) interview\n\n\nOPP provides a series of interviews with scientists in Plant Pathology or related areas who have embraced open science and contributed knowledge and…\n\n\n\nMay 30, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCIP Workshop in Lima, Peru\n\n\nThanks for inviting me to give a seminar and workshop on our R population genetic and genomic tools during the CIP workshop ’New tools for understanding late…\n\n\n\nNovember 14, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMetacoder heat-tree wins PLoS t-shirt competition\n\n\nCongratulations to Zach Foster on recognition of his metacoder package and the new heat-tree concept.\n\n\n\nOctober 23, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBill Fry retires\n\n\nCongratulations to Bill Fry on his retirement.\n\n\n\nAugust 11, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Tabima!\n\n\nCongratulations to Javier Tabima on graduating with a Ph.D. in Plant Pathology from Oregon State University.\n\n\n\nAugust 11, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Zach Foster!\n\n\nCongratulations to Zach Foster on obtaining a competitive ROpenSci scholarship.\n\n\n\nFebruary 14, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAriena van Bruggen retires from the University of Florida\n\n\n\n\n\n\nJanuary 15, 2018\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "news/fry/index.html",
+    "href": "news/fry/index.html",
+    "title": "Bill Fry retires",
+    "section": "",
+    "text": "Bill Fry, my postdoctoral mentor, finally retired from Cornell’s SIPS. He hosted all his lab members for a memorable party. I learned a lot from Bill in terms of conducting research, project management, networking, service to our institutions and field, and how to conduct research. Thanks Bill, for your kind and deep mentorship.\n\nImage credit: NJ Grünwald"
+  },
+  {
+    "objectID": "news/claire-worthy/index.html",
+    "href": "news/claire-worthy/index.html",
+    "title": "Welcome, Claire!",
+    "section": "",
+    "text": "We are delighted to welcome back Claire Worthy, who has joined the lab as a computational biology research technician, working jointly with the Chang lab.\nClaire first came to the lab as an undergraduate in our REEU research program. She now works on new tools for visualizing population genomic data: interactive networks, maps of geographic distribution, and customizable dashboards. She programs in R, Python and JavaScript, and her work builds on our interactive software.\nWelcome, Claire!\n\n\n\nClaire Worthy."
+  },
+  {
+    "objectID": "news/carlesonphd/index.html",
+    "href": "news/carlesonphd/index.html",
+    "title": "Congratulations, Dr. Cauldron",
+    "section": "",
+    "text": "Congratulations to Dr. Nick Cauldron for graduating with a PhD in Plant Pathology. Nick conducted comparative genomic research on the sudden oak death pathogen. We will miss your expertise and wit in the lab very much. We wish you the best of luck in your next adventure in the lab of Christina Cuomo at Brown University.\n\nImage credit: N Grunwald"
+  },
+  {
+    "objectID": "news/camilo/index.html",
+    "href": "news/camilo/index.html",
+    "title": "Welcome, Camilo!",
+    "section": "",
+    "text": "We warmly welcome postdoc Camilo Parada-Rojas to the Grunwald and Chang labs. He will use a range of comparative and population genomic tools to understand Phytophthora emergence. Currently, he is busy sequencing genomes using Oxford nanopore.\nCamilo graduated with a PhD from @QuesadaLabNCSU.\n\n\n\nCamilo Parada-Rojas."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Niklaus J. Grünwald Horticultural Crops Research Unit USDA Agricultural Research Service 3420 NW Orchard Ave. Corvallis, OR 97330, USA\nnik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu Phone: +1 (541) 738-4049"
+  },
+  {
+    "objectID": "contact.html#get-in-touch",
+    "href": "contact.html#get-in-touch",
+    "title": "Contact",
+    "section": "",
+    "text": "Niklaus J. Grünwald Horticultural Crops Research Unit USDA Agricultural Research Service 3420 NW Orchard Ave. Corvallis, OR 97330, USA\nnik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu Phone: +1 (541) 738-4049"
+  },
+  {
+    "objectID": "news/bpp-seminar/index.html",
+    "href": "news/bpp-seminar/index.html",
+    "title": "OSU BPP Spring Seminar 2021 videos",
+    "section": "",
+    "text": "Here are the Video links for the 2021 OSU Spring Seminar video series."
+  },
+  {
+    "objectID": "news/carleson/index.html",
+    "href": "news/carleson/index.html",
+    "title": "Congratulations, Nick Carleson!",
+    "section": "",
+    "text": "Congratulations to Nick Carelson for obtaining a competitive USDA NIFA predoctoral fellowship. The grant aims to cultivate future academic, industry, or government leaders who can solve emerging agricultural challenges of the 21st century. Nick’s award will support his research on evolutionary genomics of the sudden oak death pathogen, Phytophthora ramorum.\n\nImage credit: N Carleson"
+  },
+  {
+    "objectID": "news/cip-workshop/index.html",
+    "href": "news/cip-workshop/index.html",
+    "title": "CIP Workshop in Lima, Peru",
+    "section": "",
+    "text": "I was lucky to be invited to a workshop that also featured my dear colleague Jim Bradeen. We both gave a seminar on our work. I then gave a hands-on workshop on conducting population genomic data analysis in R. It was fun working with a very active group of colleagues from South America. I thank Willmer Perez and Jorge Andrade for inviting me.\nIt was fun seeing the wonderful and tasty phenotypic diversity of potatoes CIP catalogs:\n\nImage credit: OPP"
+  },
+  {
+    "objectID": "news/foster/index.html",
+    "href": "news/foster/index.html",
+    "title": "Congratulations, Dr. Foster!",
+    "section": "",
+    "text": "👏 Congratulations to Zach Foster, who graduated with a Ph.D. in Molecular and Cellular Biology 🚀 from Oregon State University. Zach has been very productive producing two R packages, metacoder and taxa as well as publishing several papers before his defense. We could not be prouder of you!\nAt the Plant Health meeting in Tampa, FL (2016), he presented his innovative visualization for microbiome data we call heat trees, implemented in the metacoder R package.\nZach has given numerous presentations nationally and internationally on analyzing microbiome data in R.\n\nImage credit: NJ Grünwald"
   },
   {
     "objectID": "news/heat-tree-paper/index.html",
@@ -343,123 +420,60 @@
     "text": "Get heat-tree\n\nR: install.packages(\"heattree\") from CRAN · documentation\nPython: pip install heattree_py · GitHub\nJavaScript: github.com/grunwaldlab/heat-tree · documentation\n\nHeat-tree also powers the interactive trees in our PathogenSurveillance reports. Explore more of our interactive tools on the Software page."
   },
   {
-    "objectID": "news/foster/index.html",
-    "href": "news/foster/index.html",
-    "title": "Congratulations, Dr. Foster!",
+    "objectID": "news/logan/index.html",
+    "href": "news/logan/index.html",
+    "title": "Welcome, Logan!",
     "section": "",
-    "text": "👏 Congratulations to Zach Foster, who graduated with a Ph.D. in Molecular and Cellular Biology 🚀 from Oregon State University. Zach has been very productive producing two R packages, metacoder and taxa as well as publishing several papers before his defense. We could not be prouder of you!\nAt the Plant Health meeting in Tampa, FL (2016), he presented his innovative visualization for microbiome data we call heat trees, implemented in the metacoder R package.\nZach has given numerous presentations nationally and internationally on analyzing microbiome data in R.\n\nImage credit: NJ Grünwald"
+    "text": "We warmly welcome USDA ARS postdoc Logan Blair to the Grunwald lab. He will join the team to further develop the nf-core\\pathogensurveillance computational pipeline to diagnose pathogens using whole genome sequences. He will also conduct population genomic research on Phytophthora pathogens.\n\n\n\nLogan Blair."
   },
   {
-    "objectID": "news/cip-workshop/index.html",
-    "href": "news/cip-workshop/index.html",
-    "title": "CIP Workshop in Lima, Peru",
+    "objectID": "news/new-postdocs/index.html",
+    "href": "news/new-postdocs/index.html",
+    "title": "Welcoming Martha, Fernanda, Ricardo and Zach!",
     "section": "",
-    "text": "I was lucky to be invited to a workshop that also featured my dear colleague Jim Bradeen. We both gave a seminar on our work. I then gave a hands-on workshop on conducting population genomic data analysis in R. It was fun working with a very active group of colleagues from South America. I thank Willmer Perez and Jorge Andrade for inviting me.\nIt was fun seeing the wonderful and tasty phenotypic diversity of potatoes CIP catalogs:\n\nImage credit: OPP"
+    "text": "We warmly welcome a cluster hire of four postdocs to collaborate on developing novel approaches for tracing pathogens and microbiomes using whole genome sequences, transcriptomics and population/comparative genomics. This is a joint effort with Jared LeBoldus and Jeff Chang at Oregon State University."
   },
   {
-    "objectID": "news/carleson/index.html",
-    "href": "news/carleson/index.html",
-    "title": "Congratulations, Nick Carleson!",
+    "objectID": "news/pathogensurveillance/index.html",
+    "href": "news/pathogensurveillance/index.html",
+    "title": "Preprint and first release of PathogenSurveillance",
     "section": "",
-    "text": "Congratulations to Nick Carelson for obtaining a competitive USDA NIFA predoctoral fellowship. The grant aims to cultivate future academic, industry, or government leaders who can solve emerging agricultural challenges of the 21st century. Nick’s award will support his research on evolutionary genomics of the sudden oak death pathogen, Phytophthora ramorum.\n\nImage credit: N Carleson"
+    "text": "Release of PathogenSurveillance\nWe are pleased to announce the first release of nf-core/pathogensurveillance version 1.0 and the bioRxiv prepint.\nWhole genome sequencing (WGS) offers a comprehensive, organism-agnostic method that effectively meets the need for efficient, reliable, and standardized responses to emerging threats from pathogens and pests. Here, we present PathogenSurveillance, an open-source and automated Nextflow pipeline for population genomic analyses of WGS data. It is designed with features tailored for biosurveillance and is suitable for in-field or point-of-care diagnostics. PathogenSurveillance is flexible, accommodating short- and long-read datasets and mixed samples of prokaryotes and/or eukaryotes. It automates all steps, including reference identification and retrieval from the NCBI Assembly database, and produces customizable interactive reports with summaries, phylogenetic trees, and minimum spanning networks that enable species and subspecies level identification. It also outputs quality control metrics and organizes genomic data hierarchically to facilitate downstream analyses. The pipeline runs on any Linux-based system and minimizes the need for advanced computational expertise. Source code is available on GitHub under the open-source MIT license. The pipeline expands the toolkit for real-time biosurveillance, enabling rapid detection and monitoring of pathogens and pests for rapid response to novel variants.\n\n\n\nThe PathogenSurveillance pipeline."
   },
   {
-    "objectID": "news/bpp-seminar/index.html",
-    "href": "news/bpp-seminar/index.html",
-    "title": "OSU BPP Spring Seminar 2021 videos",
+    "objectID": "news/ropensci/index.html",
+    "href": "news/ropensci/index.html",
+    "title": "Congratulations, Zach Foster!",
     "section": "",
-    "text": "Here are the Video links for the 2021 OSU Spring Seminar video series."
+    "text": "👏 Congratulations to Zach Foster for successfully comepting to obtain an ROpenSci scholarship.\n\nImage credit: NJ Grünwald"
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "news/sudermann/index.html",
+    "href": "news/sudermann/index.html",
+    "title": "Congratulations, Martha!",
     "section": "",
-    "text": "Niklaus J. Grünwald Horticultural Crops Research Unit USDA Agricultural Research Service 3420 NW Orchard Ave. Corvallis, OR 97330, USA\nnik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu Phone: +1 (541) 738-4049"
+    "text": "Congratulations to Martha Sudermann for obtaining a competitive USDA NIFA postdoctoral fellowship. The overarching goal of this work is to understand pathogen emergence and processes that facilitate adaptation and host shift to western hemlock. She will focus on Phytophthora pluvialis, which is a pathogen on conifer species that are native to the PNW and threaten mixed-conifer wildland forests and plantations. Phytophthora pluvialis is a recalcitrant organism, and genomic approaches to characterize its populations will allow us to describe the genetic basis of adaptation of the pathogen to novel hosts.\n\nImage credit: M Sudermann"
   },
   {
-    "objectID": "contact.html#get-in-touch",
-    "href": "contact.html#get-in-touch",
-    "title": "Contact",
+    "objectID": "news/tabima/index.html",
+    "href": "news/tabima/index.html",
+    "title": "Congratulations, Dr. Tabima!",
     "section": "",
-    "text": "Niklaus J. Grünwald Horticultural Crops Research Unit USDA Agricultural Research Service 3420 NW Orchard Ave. Corvallis, OR 97330, USA\nnik.grunwald [at] usda.gov · grunwaln [at] oregonstate.edu Phone: +1 (541) 738-4049"
+    "text": "👏 Congratulations to Javier Tabima, who graduated with a stellar record with a Ph.D. in Plant Pathology from Oregon State University. Besides getting many travel awards, Javier has also been awarded several prestigious awards including:\n\nCAS Savery Outstanding Doctoral Student Award. 2017. College of Agricultural Sciences, Oregon State University\nLenore Bayley Fellow (2016-2017). Oregon State University. Link at OSU.\nInvited Oral Presentation “Searching for genomic signatures of host jumping onto raspberry and strawberry in two Phytophthora sister taxa”. American\nInvited special session talk: “Plant Pathologist of the Future”, American Phytopathological Society meeting. 2016. Representing APS Pacific Division.\n\n\nImage credit: NJ Grünwald"
   },
   {
-    "objectID": "news/camilo/index.html",
-    "href": "news/camilo/index.html",
-    "title": "Welcome, Camilo!",
+    "objectID": "news/upasana-dhakal/index.html",
+    "href": "news/upasana-dhakal/index.html",
+    "title": "Welcome, Upasana!",
     "section": "",
-    "text": "We warmly welcome postdoc Camilo Parada-Rojas to the Grunwald and Chang labs. He will use a range of comparative and population genomic tools to understand Phytophthora emergence. Currently, he is busy sequencing genomes using Oxford nanopore.\nCamilo graduated with a PhD from @QuesadaLabNCSU.\n\n\n\nCamilo Parada-Rojas."
+    "text": "Please join us in welcoming Dr. Upasana Dhakal, who has joined the lab as a postdoctoral scientist, co-supervised with Jeff Chang.\nUpasana will study Phytophthora cinnamomi, a destructive root pathogen with an exceptionally wide host range, and the comparative genomics of the genus Phytophthora."
   },
   {
-    "objectID": "news/carlesonphd/index.html",
-    "href": "news/carlesonphd/index.html",
-    "title": "Congratulations, Dr. Cauldron",
-    "section": "",
-    "text": "Congratulations to Dr. Nick Cauldron for graduating with a PhD in Plant Pathology. Nick conducted comparative genomic research on the sudden oak death pathogen. We will miss your expertise and wit in the lab very much. We wish you the best of luck in your next adventure in the lab of Christina Cuomo at Brown University.\n\nImage credit: N Grunwald"
-  },
-  {
-    "objectID": "news/claire-worthy/index.html",
-    "href": "news/claire-worthy/index.html",
-    "title": "Welcome, Claire!",
-    "section": "",
-    "text": "We are delighted to welcome back Claire Worthy, who has joined the lab as a computational biology research technician, working jointly with the Chang lab.\nClaire first came to the lab as an undergraduate in our REEU research program. She now works on new tools for visualizing population genomic data: interactive networks, maps of geographic distribution, and customizable dashboards. She programs in R, Python and JavaScript, and her work builds on our interactive software.\nWelcome, Claire!\n\n\n\nClaire Worthy."
-  },
-  {
-    "objectID": "news/fry/index.html",
-    "href": "news/fry/index.html",
-    "title": "Bill Fry retires",
-    "section": "",
-    "text": "Bill Fry, my postdoctoral mentor, finally retired from Cornell’s SIPS. He hosted all his lab members for a memorable party. I learned a lot from Bill in terms of conducting research, project management, networking, service to our institutions and field, and how to conduct research. Thanks Bill, for your kind and deep mentorship.\n\nImage credit: NJ Grünwald"
-  },
-  {
-    "objectID": "news/index.html",
-    "href": "news/index.html",
-    "title": "News",
-    "section": "",
-    "text": "Welcome, Claire!\n\n\nClaire Worthy joins the lab as a computational biology research technician.\n\n\n\nDecember 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew paper: heat-tree brings interactive, embeddable phylogenetic trees to R, Python and the web\n\n\nOur paper describing heat-tree, software for interactive phylogenetic tree visualization and editing in JavaScript, R and Python, has been accepted in…\n\n\n\nMay 12, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPreprint and first release of PathogenSurveillance\n\n\nnf-core/pathogensurveillance is a population genomics pipeline for pathogen identification, variant detection, and biosurveillance. The pipeline accepts paths…\n\n\n\nOctober 30, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPlantopia podcast interview with Matt Kasson\n\n\nHealthy plants are the foundation for life on our planet. They produce the oxygen we breathe and over 80% of the food we eat. The Plantopia podcast series…\n\n\n\nMay 31, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Logan!\n\n\nLogan Blair joins the Grunwald lab.\n\n\n\nApril 1, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Cauldron\n\n\nCongratulations to Nick on graduating with a Ph.D. in Plant Pathology.\n\n\n\nJune 14, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome, Camilo!\n\n\nCamilo Parada-Rojas joins the Chang and Grunwald labs.\n\n\n\nMay 22, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Martha!\n\n\nCongratulations to Martha on the award of a competitive USDA NIFA postdoctoral fellowship.\n\n\n\nMay 18, 2023\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Nick Carleson!\n\n\nCongratulations to Nick on the award of a competitive USDA NIFA predoctoral fellowship.\n\n\n\nAugust 18, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nWelcoming Martha, Fernanda, Ricardo and Zach!\n\n\nDrs. Martha Sudermann, Fernanda Iruegas Bocardo, Ricardo I. Alcalá-Briseño, and Zach Foster join the Chang, LeBoldus and Grunwald labs.\n\n\n\nAugust 15, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nOSU BPP Spring Seminar 2021 videos\n\n\nCheck out the 2021 spring seminar series videos for the Department of Botany and Plant Pathology at Oregon State University.\n\n\n\nMay 21, 2021\n\n\n\n\n\n\n\n\n\n\n\n\nWelcoming Andrew Tupper to the lab!\n\n\nDr. Andrew Tupper joins our group as a postdoc to conduct comparative genomic approaches on P. ramorum.\n\n\n\nAugust 15, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Foster!\n\n\nCongratulations to Zach Foster on graduating with a Ph.D. in Molecualr and Cellular Biology from Oregon State University.\n\n\n\nJune 18, 2020\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Shakya!\n\n\nCongratulations to Shankar Shakya on graduating with a Ph.D. in Plant Pathology from Oregon State University.\n\n\n\nNovember 11, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNational Phytophthora Preparedness Workshop, Melbourne, Australia\n\n\nThanks for inviting me to give a keynote talk at the National Phytophthora preparedness workshop in Melbourne, Australia.\n\n\n\nJune 6, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOpen Plant Pathology (OPP) interview\n\n\nOPP provides a series of interviews with scientists in Plant Pathology or related areas who have embraced open science and contributed knowledge and…\n\n\n\nMay 30, 2019\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCIP Workshop in Lima, Peru\n\n\nThanks for inviting me to give a seminar and workshop on our R population genetic and genomic tools during the CIP workshop ’New tools for understanding late…\n\n\n\nNovember 14, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMetacoder heat-tree wins PLoS t-shirt competition\n\n\nCongratulations to Zach Foster on recognition of his metacoder package and the new heat-tree concept.\n\n\n\nOctober 23, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBill Fry retires\n\n\nCongratulations to Bill Fry on his retirement.\n\n\n\nAugust 11, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Dr. Tabima!\n\n\nCongratulations to Javier Tabima on graduating with a Ph.D. in Plant Pathology from Oregon State University.\n\n\n\nAugust 11, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations, Zach Foster!\n\n\nCongratulations to Zach Foster on obtaining a competitive ROpenSci scholarship.\n\n\n\nFebruary 14, 2018\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAriena van Bruggen retires from the University of Florida\n\n\n\n\n\n\nJanuary 15, 2018\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "news/melbourne/index.html",
-    "href": "news/melbourne/index.html",
-    "title": "National Phytophthora Preparedness Workshop, Melbourne, Australia",
-    "section": "",
-    "text": "I was honored to be invited to present our research on translational applications of genomics to manage Phytophthora pathogens at the workshop convened in Melbourne, Australia by Biosecurity Queensland of the Department of Agriculture and Fisheries. The workshop provided me with a deep appreciation for all the excellent work being done in Australia.\n\nImage credit: Biosecurity Queensland, Department of Agriculture and Fisheries"
-  },
-  {
-    "objectID": "news/opp-interview/index.html",
-    "href": "news/opp-interview/index.html",
-    "title": "Open Plant Pathology (OPP) interview",
-    "section": "",
-    "text": "Open Plant Pathology OPP provides a series of interviews with scientists in Plant Pathology or related areas who have embraced open science and contributed knowledge and tools to advance the field. OPP is a community of plant pathologists, mostly computationally-oriented, that supports several forms of Open Science practices. We support efforts from individuals or groups to develop and deliver next-generation databases and tools for plant pathology-related subjects and applications using open source software, data and repositories. Check out the interview:\n\nImage credit: OPP"
-  },
-  {
-    "objectID": "news/plantopia-podcast/index.html",
-    "href": "news/plantopia-podcast/index.html",
-    "title": "Plantopia podcast interview with Matt Kasson",
-    "section": "",
-    "text": "About this Episode\nI joined host Matt Kasson for an engaging conversation about emerging Phytophthora diseases, the importance of interdisciplinary research and collaboration in addressing global agricultural challenges, and exciting developments in plant health research, including gene editing, high-throughput data analysis, and robotic phenotyping.\n\n\n\nMatt Kasson, host of the Plantopia podcast."
-  },
-  {
-    "objectID": "news/shakya/index.html",
-    "href": "news/shakya/index.html",
-    "title": "Congratulations, Dr. Shakya!",
-    "section": "",
-    "text": "👏 Congratulations to Shankar Shakya, who graduated with a Ph.D. in Plant Pathology 🚀 from Oregon State University. Shankar, who got his undergraduate degree from Nepal, had to overcome many obstacles to make it to this point. Congrats to Shankar for doing a phenomenal job with a great seminar and a rigorous thesis defense. We could not be prouder of you!\nHere he is at the recent Plant Health 2019 meeting in Cleveland, OH with his colleagues from the University of Florida where he got his MSc in Plant Pathology:\n\n\n\nShankar with his peers from UF at Plant Health 2019"
-  },
-  {
-    "objectID": "news/t-shirt/index.html",
-    "href": "news/t-shirt/index.html",
-    "title": "Metacoder heat-tree wins PLoS t-shirt competition",
-    "section": "",
-    "text": "Zach Foster won the t-shirt design competition conducted over twitter by PLoS Computational Biology with his differential heat-tree design. Heat-trees show differential abundance of OTUs across two pairwise comparisons in a hierarchical, tree-based format. The heat-tree concept was first introduced in our paper on the R package metacoder paper and the winning design for the t-shirt is inspired by figure 5.\nThis t-shirt was given away at the ISMB 2018 conference in Chicago.\nWe are now all proudly wearing his design:\n\nImage credit: NJ Grünwald"
-  },
-  {
-    "objectID": "news/tupper/index.html",
-    "href": "news/tupper/index.html",
-    "title": "Welcoming Andrew Tupper to the lab!",
-    "section": "",
-    "text": "We welcome Dr. Andrew Tupper to our group. Andrew graduated with a PhD degree in Biochemistry and Astrobiology from McMaster University in Hamilton, ON, Canada. He previously received his BS in Interdisciplinary Studies from Rensselaer Polytechnic Institute in Troy, NY. Andrew has published research with intriguing titles such as ‘Can the RNA World Still Function without Cytidine?’\nAndrew joins our group to conduct comparative genomic analyses of Phytophthora ramorum and close relatives."
+    "objectID": "news/upasana-dhakal/index.html#background",
+    "href": "news/upasana-dhakal/index.html#background",
+    "title": "Welcome, Upasana!",
+    "section": "Background",
+    "text": "Background\nUpasana holds a PhD in Plant Pathology and is equally at home at the bench and at the computer. She uses short- and long-read sequencing together with population, comparative and computational genomics to understand how pathogens adapt, evolve and spread.\nHer earlier work on fungal pathogens included:\n\ndeveloping high-throughput methods to measure traits such as mycotoxin production, fungicide resistance and virulence;\nlinking these traits to genomic markers to find the regions of the genome that underlie pathogen fitness;\nusing population genomics to study diversity, population structure and evolutionary history;\ndesigning field-deployable molecular tests for detecting pathogens.\n\nUpasana is also a dedicated mentor and educator. She has guided undergraduates in genomics and plant pathology research, given guest lectures, led sessions at summer camps for high school students from underserved communities, and reviewed for scientific journals.\nOutside the lab, she is an avid gardener who loves hiking, camping and kayaking, and she enjoys cooking, pottery and knitting.\nYou can find Upasana on LinkedIn.\nWelcome to the lab, Upasana!\n\n\n\nUpasana Dhakal."
   },
   {
     "objectID": "people.html",

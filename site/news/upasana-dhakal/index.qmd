@@ -1,0 +1,31 @@
+---
+title: "Welcome, Upasana!"
+date: 2024-01-03
+description: "Dr. Upasana Dhakal joins the lab as a postdoctoral scientist to study *Phytophthora cinnamomi* and the comparative genomics of *Phytophthora*."
+image: featured.jpg
+---
+
+Please join us in welcoming [Dr. Upasana Dhakal](https://bpp.oregonstate.edu/directory/people/upasana-dhakal), who has joined the lab as a **postdoctoral scientist**, co-supervised with Jeff Chang.
+
+Upasana will study *Phytophthora cinnamomi*, a destructive root pathogen with an exceptionally wide host range, and the comparative genomics of the genus *Phytophthora*.
+
+## Background
+
+Upasana holds a PhD in Plant Pathology and is equally at home at the bench and at the computer. She uses short- and long-read sequencing together with population, comparative and computational genomics to understand how pathogens adapt, evolve and spread.
+
+Her earlier work on fungal pathogens included:
+
+- developing high-throughput methods to measure traits such as mycotoxin production, fungicide resistance and virulence;
+- linking these traits to genomic markers to find the regions of the genome that underlie pathogen fitness;
+- using population genomics to study diversity, population structure and evolutionary history;
+- designing field-deployable molecular tests for detecting pathogens.
+
+Upasana is also a dedicated mentor and educator. She has guided undergraduates in genomics and plant pathology research, given guest lectures, led sessions at summer camps for high school students from underserved communities, and reviewed for scientific journals.
+
+Outside the lab, she is an avid gardener who loves hiking, camping and kayaking, and she enjoys cooking, pottery and knitting.
+
+You can find Upasana on [LinkedIn](https://www.linkedin.com/in/upasana-dhakal-b8a96925a/).
+
+Welcome to the lab, Upasana!
+
+![Upasana Dhakal.](featured.jpg){width=300}
