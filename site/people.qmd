@@ -40,7 +40,7 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
   <div class="person-card"><div class="avatar">CP</div><div><div class="name">Caroline Press</div><div class="meta">Lab manager · Biological Sciences Technician</div></div></div>
   <div class="person-card"><div class="avatar" style="background:#b5532a">VF</div><div><div class="name">Val Fieland</div><div class="meta">Biological Sciences Technician</div></div></div>
   <div class="person-card"><div class="avatar" style="background:#4d7c8a">KF</div><div><div class="name">Karan Fairchild</div><div class="meta">Biological Sciences Technician</div></div></div>
-  <div class="person-card"><div class="avatar" style="background:#7a5c99">CW</div><div><div class="name">Claire Worthy</div><div class="meta">Technician · joint with Jeff Chang</div></div></div>
+  <div class="person-card"><div class="avatar" style="background:#7a5c99">CW</div><div><div class="name"><a href="https://www.linkedin.com/in/claire-worthy-b702992a3/">Claire Worthy</a></div><div class="meta">Computational Biology Research Technician · joint with Jeff Chang</div></div></div>
 </div>
 ```
 

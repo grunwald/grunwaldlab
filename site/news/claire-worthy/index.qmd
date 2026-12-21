@@ -1,0 +1,14 @@
+---
+title: "Welcome, Claire!"
+date: 2026-12-01
+description: "Claire Worthy joins the lab as a computational biology research technician."
+image: featured.jpg
+---
+
+We are delighted to welcome back [Claire Worthy](https://www.linkedin.com/in/claire-worthy-b702992a3/), who has joined the lab as a **computational biology research technician**, working jointly with the Chang lab.
+
+Claire first came to the lab as an undergraduate in our REEU research program. She now works on new tools for visualizing population genomic data: interactive networks, maps of geographic distribution, and customizable dashboards. She programs in R, Python and JavaScript, and her work builds on our interactive [software](../../tools.qmd).
+
+Welcome, Claire!
+
+![Claire Worthy.](featured.jpg){width=300}

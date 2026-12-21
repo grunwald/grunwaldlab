@@ -9,8 +9,33 @@
 <link>https://grunwald.github.io/grunwaldlab/news/</link>
 <atom:link href="https://grunwald.github.io/grunwaldlab/news/index.xml" rel="self" type="application/rss+xml"/>
 <description>Ecology, evolution and genomics of emerging plant pathogens — USDA ARS and Oregon State University.</description>
-<generator>quarto-1.11.10</generator>
-<lastBuildDate>Tue, 12 May 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.6.42</generator>
+<lastBuildDate>Tue, 01 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome, Claire!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/claire-worthy/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>We are delighted to welcome back <a href="https://www.linkedin.com/in/claire-worthy-b702992a3/">Claire Worthy</a>, who has joined the lab as a <strong>computational biology research technician</strong>, working jointly with the Chang lab.</p>
+<p>Claire first came to the lab as an undergraduate in our REEU research program. She now works on new tools for visualizing population genomic data: interactive networks, maps of geographic distribution, and customizable dashboards. She programs in R, Python and JavaScript, and her work builds on our interactive <a href="../../tools.html">software</a>.</p>
+<p>Welcome, Claire!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/claire-worthy/featured.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Claire Worthy.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/claire-worthy/</guid>
+  <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/claire-worthy/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>New paper: heat-tree brings interactive, embeddable phylogenetic trees to R, Python and the web</title>
   <link>https://grunwald.github.io/grunwaldlab/news/heat-tree-paper/</link>
@@ -88,7 +113,7 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/heat-tree-paper/</guid>
-  <pubDate>Tue, 12 May 2026 00:00:00 GMT</pubDate>
+  <pubDate>Tue, 12 May 2026 07:00:00 GMT</pubDate>
   <media:content url="https://grunwald.github.io/grunwaldlab/news/heat-tree-paper/featured.png" medium="image" type="image/png" height="99" width="144"/>
 </item>
 <item>
@@ -113,8 +138,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/</guid>
-  <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/featured.jpg" medium="image" type="image/jpeg" height="184" width="144"/>
+  <pubDate>Thu, 30 Oct 2025 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Plantopia podcast interview with Matt Kasson</title>
@@ -137,8 +162,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/</guid>
-  <pubDate>Fri, 31 May 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/featured.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
+  <pubDate>Fri, 31 May 2024 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Welcome, Logan!</title>
@@ -160,8 +185,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/logan/</guid>
-  <pubDate>Mon, 01 Apr 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/logan/featured.jpg" medium="image" type="image/jpeg" height="202" width="144"/>
+  <pubDate>Mon, 01 Apr 2024 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/logan/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Congratulations, Dr. Cauldron</title>
@@ -179,8 +204,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/carlesonphd/</guid>
-  <pubDate>Wed, 14 Jun 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/carlesonphd/featured.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+  <pubDate>Wed, 14 Jun 2023 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/carlesonphd/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Welcome, Camilo!</title>
@@ -203,8 +228,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/camilo/</guid>
-  <pubDate>Mon, 22 May 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/camilo/featured.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
+  <pubDate>Mon, 22 May 2023 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/camilo/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Congratulations, Martha!</title>
@@ -222,8 +247,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/sudermann/</guid>
-  <pubDate>Thu, 18 May 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/sudermann/featured.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
+  <pubDate>Thu, 18 May 2023 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/sudermann/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Congratulations, Nick Carleson!</title>
@@ -241,7 +266,7 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/carleson/</guid>
-  <pubDate>Wed, 18 Aug 2021 00:00:00 GMT</pubDate>
+  <pubDate>Wed, 18 Aug 2021 07:00:00 GMT</pubDate>
   <media:content url="https://grunwald.github.io/grunwaldlab/news/carleson/featured.png" medium="image" type="image/png" height="148" width="144"/>
 </item>
 <item>
@@ -258,7 +283,7 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/new-postdocs/</guid>
-  <pubDate>Sun, 15 Aug 2021 00:00:00 GMT</pubDate>
+  <pubDate>Sun, 15 Aug 2021 07:00:00 GMT</pubDate>
 </item>
 <item>
   <title>OSU BPP Spring Seminar 2021 videos</title>
@@ -274,7 +299,7 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/bpp-seminar/</guid>
-  <pubDate>Fri, 21 May 2021 00:00:00 GMT</pubDate>
+  <pubDate>Fri, 21 May 2021 07:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Welcoming Andrew Tupper to the lab!</title>
@@ -291,7 +316,7 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/tupper/</guid>
-  <pubDate>Sat, 15 Aug 2020 00:00:00 GMT</pubDate>
+  <pubDate>Sat, 15 Aug 2020 07:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Congratulations, Dr. Foster!</title>
@@ -311,8 +336,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/foster/</guid>
-  <pubDate>Thu, 18 Jun 2020 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/foster/featured.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
+  <pubDate>Thu, 18 Jun 2020 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/foster/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Congratulations, Dr. Shakya!</title>
@@ -335,8 +360,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/shakya/</guid>
-  <pubDate>Mon, 11 Nov 2019 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/shakya/featured.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
+  <pubDate>Mon, 11 Nov 2019 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/shakya/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>National Phytophthora Preparedness Workshop, Melbourne, Australia</title>
@@ -354,8 +379,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/melbourne/</guid>
-  <pubDate>Thu, 06 Jun 2019 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/melbourne/featured.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+  <pubDate>Thu, 06 Jun 2019 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/melbourne/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Open Plant Pathology (OPP) interview</title>
@@ -373,7 +398,7 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/opp-interview/</guid>
-  <pubDate>Thu, 30 May 2019 00:00:00 GMT</pubDate>
+  <pubDate>Thu, 30 May 2019 07:00:00 GMT</pubDate>
   <media:content url="https://grunwald.github.io/grunwaldlab/news/opp-interview/featured.png" medium="image" type="image/png" height="160" width="144"/>
 </item>
 <item>
@@ -393,8 +418,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/cip-workshop/</guid>
-  <pubDate>Wed, 14 Nov 2018 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/cip-workshop/featured.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
+  <pubDate>Wed, 14 Nov 2018 08:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/cip-workshop/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Metacoder heat-tree wins PLoS t-shirt competition</title>
@@ -414,8 +439,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/t-shirt/</guid>
-  <pubDate>Tue, 23 Oct 2018 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/t-shirt/featured.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+  <pubDate>Tue, 23 Oct 2018 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/t-shirt/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Bill Fry retires</title>
@@ -433,8 +458,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/fry/</guid>
-  <pubDate>Sat, 11 Aug 2018 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/fry/featured.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+  <pubDate>Sat, 11 Aug 2018 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/fry/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Congratulations, Dr. Tabima!</title>
@@ -458,27 +483,8 @@
 
  ]]></description>
   <guid>https://grunwald.github.io/grunwaldlab/news/tabima/</guid>
-  <pubDate>Sat, 11 Aug 2018 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/tabima/featured.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
-</item>
-<item>
-  <title>Congratulations, Zach Foster!</title>
-  <link>https://grunwald.github.io/grunwaldlab/news/ropensci/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p><span class="emoji" data-emoji="clap">👏</span> Congratulations to Zach Foster for successfully comepting to obtain an ROpenSci scholarship.</p>
-<p><img src="https://grunwald.github.io/grunwaldlab/news/ropensci/featured.jpg" class="img-fluid"></p>
-<p><em>Image credit: NJ Grünwald</em></p>
-
-
-
- ]]></description>
-  <guid>https://grunwald.github.io/grunwaldlab/news/ropensci/</guid>
-  <pubDate>Wed, 14 Feb 2018 00:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/ropensci/featured.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
+  <pubDate>Sat, 11 Aug 2018 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/tabima/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
