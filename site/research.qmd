@@ -64,6 +64,12 @@ Whole genome sequencing offers an organism-agnostic way to respond to new pathog
 ![The PathogenSurveillance pipeline runs any mix of prokaryote and eukaryote samples from raw reads to identification, phylogenies and variant calls. [See the pipeline →](tools.qmd)](images/pathogensurveillance-pipeline.jpg)
 :::
 
+::: {.photo-strip .pair}
+![Nik Grünwald with an Oxford Nanopore MinION sequencer and flow cell. Portable long-read sequencing is a cornerstone of our pathogen surveillance work.](images/grunwald-minion.jpg)
+
+![A PathogenSurveillance report: minimum spanning network, sample map and core-gene phylogeny for *Xanthomonas hortorum*.](images/pathogensurveillance-dashboard.jpg)
+:::
+
 ::: {.theme-block .flip}
 <div>
 
@@ -92,8 +98,10 @@ Many *Phytophthora* species cause root rot and foliar blight of ornamental nurse
 ![Rhododendron root rot: a healthy plant (left) beside an infected plant (right).](images/rhododendron-root-rot.jpg)
 :::
 
-::: {.photo-strip .two}
+::: photo-strip
 ![Sampling for *Phytophthora* in an Oregon nursery.](images/nursery-survey.jpg)
 
 ![Rhododendron field planting affected by *Phytophthora* root rot.](images/rhododendron-field.jpg)
+
+![Viburnum root systems from an experiment on flooding and *Phytophthora* disease severity, laid out for assessment.](images/viburnum-flooding-roots.jpg)
 :::

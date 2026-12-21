@@ -154,6 +154,8 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 ::: gallery
 ![The Grünwald and Chang labs in 2023.](images/lab-group-2023.jpg)
 
+![Bow ties all round. From left: Shankar Shakya, Nik Grünwald, Zhian Kamvar, Javier Tabima, Brian Knaus and Zach Foster.](images/lab-bowties.jpg)
+
 ![Nick Cauldron's PhD graduation at Oregon State University, 2023.](images/cauldron-graduation-2023.jpg)
 
 ![At the APS meeting in Denver: Nik Grünwald, Shankar Shakya and Jeff Chang.](images/aps-denver-shakya-chang.jpg)
@@ -161,4 +163,6 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 ![As APS President, Nik hosts keynote speaker Charity Dean at Plant Health 2024.](images/aps-keynote-plant-health-2024.jpg)
 
 ![Nik moderates an APS session on plant health technology and innovation at Plant Health 2024.](images/aps-panel-plant-health-2024.jpg)
+
+![Nik with an Oxford Nanopore MinION sequencer in the lab.](images/grunwald-minion.jpg){.top}
 :::

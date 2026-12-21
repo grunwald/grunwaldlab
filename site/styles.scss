@@ -198,3 +198,9 @@ img.dashboard, .dashboard img { width: 100%; border-radius: 12px; border: 1px so
 
 /* Keep faces in frame on news cards (portrait photos) */
 .quarto-listing .card-img-top img, .quarto-listing img.card-img-top { object-fit: cover; object-position: center 20%; }
+
+/* Portrait photo beside a wide figure */
+.photo-strip.pair { grid-template-columns: minmax(0,1fr) minmax(0,2.3fr); align-items: start;
+  img { aspect-ratio: auto; object-fit: contain; height: auto; }
+}
+.gallery img.top, .gallery .top img { object-position: center 25%; }
