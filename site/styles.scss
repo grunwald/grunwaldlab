@@ -204,3 +204,9 @@ img.dashboard, .dashboard img { width: 100%; border-radius: 12px; border: 1px so
   img { aspect-ratio: auto; object-fit: contain; height: auto; }
 }
 .gallery img.top, .gallery .top img { object-position: center 25%; }
+
+/* 2 x 2 photo grid */
+.photo-strip.grid2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+
+/* two photos side by side, cropped to the same shape */
+.photo-strip.two-photos { grid-template-columns: repeat(2, minmax(0,1fr)); }

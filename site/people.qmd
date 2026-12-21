@@ -165,4 +165,8 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 ![Nik moderates an APS session on plant health technology and innovation at Plant Health 2024.](images/aps-panel-plant-health-2024.jpg)
 
 ![Nik with an Oxford Nanopore MinION sequencer in the lab.](images/grunwald-minion.jpg){.top}
+
+![Culturing isolates and extracting DNA in the lab.](images/lab-culturing-dna.jpg)
+
+![Genotyping by sequencing of plant pathogens.](images/lab-gbs.jpg)
 :::
