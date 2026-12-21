@@ -21,6 +21,9 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Build publication list
+        working-directory: site
+        run: python3 scripts/build_publications.py
       - name: Render site into docs/
         working-directory: site
         run: quarto render

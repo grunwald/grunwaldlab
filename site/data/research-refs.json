@@ -1,0 +1,504 @@
+[
+ {
+  "DOI": "10.12688/f1000research.14013.1",
+  "URL": "https://doi.org/10.12688/f1000research.14013.1",
+  "author": [
+   {
+    "family": "Foster",
+    "given": "Zachary S. L."
+   },
+   {
+    "family": "Chamberlain",
+    "given": "Scott"
+   },
+   {
+    "family": "Grünwald",
+    "given": "Niklaus J."
+   }
+  ],
+  "container-title": "F1000Research",
+  "id": "Foster_2018",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     3
+    ]
+   ]
+  },
+  "page": "272",
+  "publisher": "F1000 Research, Ltd.",
+  "title": "Taxa: An R package implementing data standards and methods for taxonomic data",
+  "title-short": "Taxa",
+  "type": "article-journal",
+  "volume": "7"
+ },
+ {
+  "DOI": "10.1094/MPMI-10-18-0279-TA",
+  "abstract": "Effectors are small, secreted proteins that facilitate infection of host plants by all major groups of plant pathogens. Effector protein identification in oomycetes relies on identification of open reading frames with certain amino acid motifs among additional minor criteria. To date, identification of effectors relies on custom scripts to identify motifs in candidate open reading frames. Here, we developed the R package effectR that provides a convenient tool for rapid prediction of effectors in oomycete genomes, or with custom scripts for any genome, in a reproducible way. The effectR package relies on a combination of regular expressions statements and hidden Markov model approaches to predict candidate RxLR and CRN effectors. Other custom motifs for novel effectors can easily be implemented and added to package updates. The effectR package has been validated with published oomycete genomes. This package provides a convenient tool for wetlab researchers interested in reproducible identification of candidate effectors in oomycete genomes.",
+  "author": [
+   {
+    "family": "Tabima",
+    "given": "Javier F"
+   },
+   {
+    "family": "Grunwald",
+    "given": "Niklaus J"
+   }
+  ],
+  "container-title": "BioRxiv",
+  "id": "tabima2018effectr",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "page": "398404",
+  "publisher": "Cold Spring Harbor Laboratory",
+  "title": "effectR: An expandable R package to predict candidate effectors",
+  "title-short": "effectR",
+  "type": "article-journal"
+ },
+ {
+  "DOI": "10.3389/fgene.2015.00208",
+  "author": [
+   {
+    "family": "Kamvar",
+    "given": "Z. N."
+   },
+   {
+    "family": "Brooks",
+    "given": "J. C."
+   },
+   {
+    "family": "Grünwald",
+    "given": "N. J."
+   }
+  ],
+  "container-title": "Frontiers in Genetics",
+  "id": "Grunwald2015Novel",
+  "issue": "JUN",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "title": "Novel R tools for analysis of genome-wide population genetic data with emphasis on clonality",
+  "type": "article-journal",
+  "volume": "6"
+ },
+ {
+  "DOI": "10.7717/peerj.281",
+  "ISSN": "2167-8359",
+  "URL": "http://dx.doi.org/10.7717/peerj.281",
+  "author": [
+   {
+    "family": "Kamvar",
+    "given": "Zhian N."
+   },
+   {
+    "family": "Tabima",
+    "given": "Javier F."
+   },
+   {
+    "family": "Grünwald",
+    "given": "Niklaus J."
+   }
+  ],
+  "container-title": "PeerJ",
+  "id": "Kamvar_2014",
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     3
+    ]
+   ]
+  },
+  "page": "e281",
+  "publisher": "PeerJ",
+  "title": "Poppr: an R package for genetic analysis of populations with clonal, partially clonal, and/or sexual reproduction",
+  "title-short": "Poppr",
+  "type": "article-journal",
+  "volume": "2"
+ },
+ {
+  "DOI": "10.1111/1755-0998.12549",
+  "URL": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.12549",
+  "abstract": "Abstract Software to call single‐nucleotide polymorphisms or related genetic variants has converged on the variant call format (VCF) as the output format of choice. This has created a need for tools to work with VCF files. While an increasing number of software exists to read VCF data, many only extract the genotypes without including the data associated with each genotype that describes its quality. We created the r package vcfr to address this issue. We developed a VCF file exploration tool implemented in the r language because r provides an interactive experience and an environment that is commonly used for genetic data analysis. Functions to read and write VCF files into r as well as functions to extract portions of the data and to plot summary statistics of the data are implemented. vcfr further provides the ability to visualize how various parameterizations of the data affect the results. Additional tools are included to integrate sequence (fasta) and annotation data (GFF) for visualization of genomic regions such as chromosomes. Conversion functions translate data from the vcfr data structure to formats used by other r genetics packages. Computationally intensive functions are implemented in C++ to improve performance. Use of these tools is intended to facilitate VCF data exploration, including intuitive methods for data quality control and easy export to other r packages for further analysis. vcfr thus provides essential, novel tools currently not available in r.",
+  "author": [
+   {
+    "family": "Knaus",
+    "given": "B. J."
+   },
+   {
+    "family": "Grünwald",
+    "given": "N. J."
+   }
+  ],
+  "container-title": "Molecular Ecology Resources",
+  "id": "Grunwald2016_vcfr",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "title": "vcfr: A package to manipulate and visualize variant call format data in r",
+  "title-short": "Vcfr",
+  "type": "article-journal"
+ },
+ {
+  "DOI": "10.3389/fgene.2018.00123",
+  "URL": "https://www.frontiersin.org/article/10.3389/fgene.2018.00123",
+  "author": [
+   {
+    "family": "Knaus",
+    "given": "Brian J."
+   },
+   {
+    "family": "Grünwald",
+    "given": "Niklaus J."
+   }
+  ],
+  "container-title": "Frontiers in Genetics",
+  "id": "Knaus_2018inferring",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     4
+    ]
+   ]
+  },
+  "publisher": "Frontiers",
+  "title": "Inferring Variation in Copy Number Using High Throughput Sequencing Data in R",
+  "type": "article-journal",
+  "volume": "9"
+ },
+ {
+  "DOI": "10.1111/j.1365-294X.2009.04089.x",
+  "author": [
+   {
+    "family": "Goss",
+    "given": "E. M."
+   },
+   {
+    "family": "Carbone",
+    "given": "I."
+   },
+   {
+    "family": "Grünwald",
+    "given": "N. J."
+   }
+  ],
+  "container-title": "Molecular Ecology",
+  "id": "goss2009Ancient",
+  "issue": "6",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "page": "1161-1174",
+  "title": "Ancient isolation and independent evolution of the three clonal lineages of the exotic sudden oak death pathogen Phytophthora ramorum",
+  "type": "article-journal",
+  "volume": "18"
+ },
+ {
+  "DOI": "10.1111/j.1364-3703.2008.00500.x",
+  "author": [
+   {
+    "family": "Grünwald",
+    "given": "N. J."
+   },
+   {
+    "family": "Goss",
+    "given": "E. M."
+   },
+   {
+    "family": "Press",
+    "given": "C. M."
+   }
+  ],
+  "container-title": "Molecular Plant Pathology",
+  "id": "Grunwald2008ramorum",
+  "issue": "6",
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "page": "729-740",
+  "title": "Phytophthora ramorum: A pathogen with a remarkably wide host range causing sudden oak death on oaks and ramorum blight on woody ornamentals",
+  "title-short": "Phytophthora ramorum",
+  "type": "article-journal",
+  "volume": "9"
+ },
+ {
+  "DOI": "10.1371/journal.ppat.1000583",
+  "URL": "https://doi.org/10.1371/journal.ppat.1000583",
+  "abstract": "Recently introduced, exotic plant pathogens may exhibit low genetic diversity and be limited to clonal reproduction. However, rapidly mutating molecular markers such as microsatellites can reveal genetic variation within these populations and be used to model putative migration patterns. Phytophthora ramorum is the exotic pathogen, discovered in the late 1990s, that is responsible for sudden oak death in California forests and ramorum blight of common ornamentals. The nursery trade has moved this pathogen from source populations on the West Coast to locations across the United States, thus risking introduction to other native forests. We examined the genetic diversity of P. ramorum in United States nurseries by microsatellite genotyping 279 isolates collected from 19 states between 2004 and 2007. Of the three known P. ramorum clonal lineages, the most common and genetically diverse lineage in the sample was NA1. Two eastward migration pathways were revealed in the clustering of NA1 isolates into two groups, one containing isolates from Connecticut, Oregon, and Washington and the other isolates from California and the remaining states. This finding is consistent with trace forward analyses conducted by the US Department of Agriculture’s Animal and Plant Health Inspection Service. At the same time, genetic diversities in several states equaled those observed in California, Oregon, and Washington and two-thirds of multilocus genotypes exhibited limited geographic distributions, indicating that mutation was common during or subsequent to migration. Together, these data suggest that migration, rapid mutation, and genetic drift all play a role in structuring the genetic diversity of P. ramorum in US nurseries. This work demonstrates that fast-evolving genetic markers can be used to examine the evolutionary processes acting on recently introduced pathogens and to infer their putative migration patterns, thus showing promise for the application of forensics to plant pathogens.",
+  "author": [
+   {
+    "family": "Goss",
+    "given": "E. M."
+   },
+   {
+    "family": "Larsen",
+    "given": "M."
+   },
+   {
+    "family": "Chastagner",
+    "given": "G. A."
+   },
+   {
+    "family": "Givens",
+    "given": "D. R."
+   },
+   {
+    "family": "Grünwald",
+    "given": "N. J."
+   }
+  ],
+  "container-title": "PLoS Pathogens",
+  "id": "Goss2009PLospathogens",
+  "issue": "9",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "title": "Population genetic analysis infers migration pathways of Phytophthora ramorum in US nurseries",
+  "type": "article-journal",
+  "volume": "5"
+ },
+ {
+  "DOI": "10.1371/journal.pcbi.1005404",
+  "URL": "https://doi.org/10.1371/journal.pcbi.1005404",
+  "abstract": "Community-level data, the type generated by an increasing number of metabarcoding studies, is often graphed as stacked bar charts or pie graphs that use color to represent taxa. These graph types do not convey the hierarchical structure of taxonomic classifications and are limited by the use of color for categories. As an alternative, we developed metacoder, an R package for easily parsing, manipulating, and graphing publication-ready plots of hierarchical data. Metacoder includes a dynamic and flexible function that can parse most text-based formats that contain taxonomic classifications, taxon names, taxon identifiers, or sequence identifiers. Metacoder can then subset, sample, and order this parsed data using a set of intuitive functions that take into account the hierarchical nature of the data. Finally, an extremely flexible plotting function enables quantitative representation of up to 4 arbitrary statistics simultaneously in a tree format by mapping statistics to the color and size of tree nodes and edges. Metacoder also allows exploration of barcode primer bias by integrating functions to run digital PCR. Although it has been designed for data from metabarcoding research, metacoder can easily be applied to any data that has a hierarchical component such as gene ontology or geographic location data. Our package complements currently available tools for community analysis and is provided open source with an extensive online user manual.",
+  "author": [
+   {
+    "family": "Foster",
+    "given": "Zachary S. L."
+   },
+   {
+    "family": "Sharpton",
+    "given": "Thomas J."
+   },
+   {
+    "family": "Grünwald",
+    "given": "Niklaus J."
+   }
+  ],
+  "container-title": "PLoS Computational Biology",
+  "editor": [
+   {
+    "family": "Poisot",
+    "given": "Timothee"
+   }
+  ],
+  "id": "Foster_2017",
+  "issue": "2",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     2
+    ]
+   ]
+  },
+  "page": "e1005404",
+  "publisher": "Public Library of Science (PLoS)",
+  "title": "Metacoder: An R package for visualization and manipulation of community taxonomic diversity data",
+  "title-short": "Metacoder",
+  "type": "article-journal",
+  "volume": "13"
+ },
+ {
+  "DOI": "10.1016/j.tim.2011.12.006",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0966-842X(11)00227-7",
+  "author": [
+   {
+    "family": "Grünwald",
+    "given": "N. J."
+   },
+   {
+    "family": "Garbelotto",
+    "given": "M."
+   },
+   {
+    "family": "Goss",
+    "given": "E. M."
+   },
+   {
+    "family": "Heungens",
+    "given": "K."
+   },
+   {
+    "family": "Prospero",
+    "given": "S."
+   }
+  ],
+  "container-title": "Trends in Microbiology",
+  "id": "Grunwald2012emergence",
+  "issue": "3",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "page": "131-138",
+  "title": "Emergence of the sudden oak death pathogen Phytophthora ramorum",
+  "type": "article-journal",
+  "volume": "20"
+ },
+ {
+  "DOI": "10.1128/mBio.01280-18",
+  "URL": "https://mbio.asm.org/content/9/4/e01280-18",
+  "abstract": "Rathayibacter toxicus is a species of Gram-positive, corynetoxin-producing bacteria that causes annual ryegrass toxicity, a disease often fatal to grazing animals. A phylogenomic approach was employed to model the evolution of R. toxicus to explain the low genetic diversity observed among isolates collected during a 30-year period of sampling in three regions of Australia, gain insight into the taxonomy of Rathayibacter, and provide a framework for studying these bacteria. Analyses of a data set of more than 100 sequenced Rathayibacter genomes indicated that Rathayibacter forms nine species-level groups. R. toxicus is the most genetically distant, and evidence suggested that this species experienced a dramatic event in its evolution. Its genome is significantly reduced in size but is colinear to those of sister species. Moreover, R. toxicus has low intergroup genomic diversity and almost no intragroup genomic diversity between ecologically separated isolates. R. toxicus is the only species of the genus that encodes a clustered regularly interspaced short palindromic repeat (CRISPR) locus and that is known to host a bacteriophage parasite. The spacers, which represent a chronological history of infections, were characterized for information on past events. We propose a three-stage process that emphasizes the importance of the bacteriophage and CRISPR in the genome reduction and low genetic diversity of the R. toxicus species.IMPORTANCE Rathayibacter toxicus is a toxin-producing species found in Australia and is often fatal to grazing animals. The threat of introduction of the species into the United States led to its inclusion in the Federal Select Agent Program, which makes R. toxicus a highly regulated species. This work provides novel insights into the evolution of R. toxicus. R. toxicus is the only species in the genus to have acquired a CRISPR adaptive immune system to protect against bacteriophages. Results suggest that coexistence with the bacteriophage NCPPB3778 led to the massive shrinkage of the R. toxicus genome, species divergence, and the maintenance of low genetic diversity in extant bacterial groups. This work contributes to an understanding of the evolution and ecology of an agriculturally important species of bacteria.",
+  "author": [
+   {
+    "family": "Davis",
+    "given": "EW"
+   },
+   {
+    "family": "Tabima",
+    "given": "JF"
+   },
+   {
+    "family": "Weisberg",
+    "given": "AJ"
+   },
+   {
+    "family": "Lopes",
+    "given": "LD"
+   },
+   {
+    "family": "Wiseman",
+    "given": "MS"
+   },
+   {
+    "family": "Wiseman",
+    "given": "MS"
+   },
+   {
+    "family": "Pupko",
+    "given": "T"
+   },
+   {
+    "family": "Belcher",
+    "given": "MS"
+   },
+   {
+    "family": "Sechler",
+    "given": "AJ"
+   },
+   {
+    "family": "Tancos",
+    "given": "MA"
+   },
+   {
+    "family": "Schroeder",
+    "given": "BK"
+   },
+   {
+    "family": "Murray",
+    "given": "TD"
+   },
+   {
+    "family": "Luster",
+    "given": "DG"
+   },
+   {
+    "family": "Schneider",
+    "given": "WL"
+   },
+   {
+    "family": "Rogers",
+    "given": "EE"
+   },
+   {
+    "family": "Andreote",
+    "given": "FD"
+   },
+   {
+    "family": "Grünwald",
+    "given": "NJ"
+   },
+   {
+    "family": "Putnam",
+    "given": "ML"
+   },
+   {
+    "family": "Chang",
+    "given": "JH"
+   }
+  ],
+  "container-title": "mBio",
+  "id": "Davise01280_18",
+  "issue": "4",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "page": "e01280-18",
+  "publisher": "American Society for Microbiology",
+  "title": "Evolution of the U.S. Biological Select Agent Rathayibacter toxicus",
+  "type": "article-journal",
+  "volume": "9"
+ },
+ {
+  "DOI": "10.1094/mpmi-10-17-0258-r",
+  "URL": "https://doi.org/10.1094/mpmi-10-17-0258-r",
+  "author": [
+   {
+    "family": "Tabima",
+    "given": "Javier F."
+   },
+   {
+    "family": "Coffey",
+    "given": "Michael D."
+   },
+   {
+    "family": "Zazada",
+    "given": "Inga A."
+   },
+   {
+    "family": "Grünwald",
+    "given": "Niklaus J."
+   }
+  ],
+  "container-title": "Molecular Plant-Microbe Interactions",
+  "id": "Tabima_2018",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     4
+    ]
+   ]
+  },
+  "page": "614-622",
+  "publisher": "Scientific Societies",
+  "title": "Populations of Phytophthora rubi Show Little Differentiation and High Rates of Migration Among States in the Western United States",
+  "type": "article-journal",
+  "volume": "31"
+ }
+]
