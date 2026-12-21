@@ -1,0 +1,70 @@
+---
+title: "New paper: heat-tree brings interactive, embeddable phylogenetic trees to R, Python and the web"
+date: 2026-05-12
+description: "Our paper describing heat-tree, software for interactive phylogenetic tree visualization and editing in JavaScript, R and Python, has been accepted in PhytoFrontiers."
+image: featured.png
+resources:
+  - bansal_2021_tree.nwk
+  - bansal_2021_metadata.tsv
+---
+
+We are excited to share that our paper describing **heat-tree** has been accepted for publication in *PhytoFrontiers*. The work was led by Zach Foster, together with Jeff Chang and Nik Grünwald.
+
+> Foster, Z. S. L., Chang, J. H., and Grünwald, N. J. 2026. Heat-tree: Cross-platform software for interactive and embeddable phylogenetic tree visualization and editing. *PhytoFrontiers*. [https://doi.org/10.1094/PHYTOFR-05-26-0055-SC](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC)
+
+The paper is open access. A preprint is also available on [arXiv](https://arxiv.org/abs/2605.01109).
+
+## Why heat-tree?
+
+Phylogenetic trees are how we communicate evolutionary relationships, but most tree viewers produce static figures, need programming skills, or are tied to one website. Heat-tree is a set of packages for JavaScript, R and Python that makes trees interactive and easy to reuse anywhere:
+
+- **Embed anywhere.** Trees drop into R Markdown, Quarto and Jupyter notebooks, Shiny apps, and any web page.
+- **Map metadata onto the tree.** Columns of sample data become colors, sizes and labels automatically.
+- **Edit interactively.** Re-root, collapse clades and switch between circular and rectangular layouts with the mouse.
+- **Export for publication.** Save the view you built as a publication-quality figure.
+
+Every setting can be changed in code or in the point-and-click controls built into each tree.
+
+## Try it
+
+The tree below is live, built with heat-tree. It shows a core-gene phylogeny of *Xanthomonas* and relatives, with tips colored by lifestyle. Zoom and pan, click a clade to collapse it, or use the menu to recolor the tree by host, location or genome size.
+
+```{=html}
+<div id="heattree-paper-demo" class="widget-stage" aria-label="Interactive phylogenetic tree of Xanthomonas"><div class="widget-loading">Loading interactive tree…</div></div>
+<script>
+(() => {
+  const el = document.getElementById("heattree-paper-demo");
+  const s = document.createElement("script");
+  s.src = "../../widgets/heat-tree.iife.min.js";
+  s.onload = async () => {
+    try {
+      const [tree, meta] = await Promise.all([
+        fetch("bansal_2021_tree.nwk").then(r => r.text()),
+        fetch("bansal_2021_metadata.tsv").then(r => r.text()),
+      ]);
+      el.innerHTML = "";
+      HeatTree.heatTree("#heattree-paper-demo", [{
+        name: "Xanthomonas core-gene phylogeny (Bansal et al. 2021)",
+        tree: tree,
+        metadata: [{ name: "Strain metadata", data: meta }],
+        aesthetics: { tipLabelColor: "Lifestyle" },
+      }], { layout: "circular", autoZoom: "Both", manualZoomAndPanEnabled: true });
+    } catch (err) {
+      el.innerHTML = '<div class="widget-loading">The tree could not load.</div>';
+      console.error(err);
+    }
+  };
+  document.head.appendChild(s);
+})();
+</script>
+```
+
+[Data: core-gene phylogeny and metadata from Bansal et al. 2021, *Genomics* 113:3989–4003, as included with the heattree R package.]{.widget-credit}
+
+## Get heat-tree
+
+- **R:** `install.packages("heattree")` from [CRAN](https://cran.r-project.org/package=heattree) · [documentation](https://grunwaldlab.github.io/heattree/)
+- **Python:** `pip install heattree_py` · [GitHub](https://github.com/grunwaldlab/heattree_py)
+- **JavaScript:** [github.com/grunwaldlab/heat-tree](https://github.com/grunwaldlab/heat-tree) · [documentation](https://grunwaldlab.github.io/heat-tree/)
+
+Heat-tree also powers the interactive trees in our [PathogenSurveillance](https://nf-co.re/pathogensurveillance) reports. Explore more of our interactive tools on the [Software page](../../tools.qmd).

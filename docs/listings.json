@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/news/heat-tree-paper/index.html",
       "/news/pathogensurveillance/index.html",
       "/news/plantopia-podcast/index.html",
       "/news/logan/index.html",
@@ -27,6 +28,7 @@
   {
     "listing": "/news/index.html",
     "items": [
+      "/news/heat-tree-paper/index.html",
       "/news/pathogensurveillance/index.html",
       "/news/plantopia-podcast/index.html",
       "/news/logan/index.html",
