@@ -43,12 +43,19 @@ The tree below is live, built with heat-tree. It shows a core-gene phylogeny of 
         fetch("bansal_2021_metadata.tsv").then(r => r.text()),
       ]);
       el.innerHTML = "";
-      HeatTree.heatTree("#heattree-paper-demo", [{
+      const ht = HeatTree.heatTree("#heattree-paper-demo", [{
         name: "Xanthomonas core-gene phylogeny (Bansal et al. 2021)",
         tree: tree,
         metadata: [{ name: "Strain metadata", data: meta }],
         aesthetics: { tipLabelColor: "Lifestyle" },
       }], { layout: "circular", autoZoom: "Both", manualZoomAndPanEnabled: true });
+      // Distinct, colorblind-safe colors (Okabe-Ito, darkened for text on white),
+      // one per category, most common category first.
+      const palette = ["#C0392B", "#0072B2", "#009E73", "#B07800", "#A2508A", "#8C564B", "#555555"];
+      const aes = ht.getCurrentTreeState().aestheticsScales.tipLabelColor;
+      const n = Math.max(2, Math.min(aes.scale.categories.length, palette.length));
+      const colors = palette.slice(0, n);
+      aes.updateState({ colorPalette: colors, colorPositions: colors.map((_, i) => i / (n - 1)) });
     } catch (err) {
       el.innerHTML = '<div class="widget-loading">The tree could not load.</div>';
       console.error(err);
