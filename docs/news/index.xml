@@ -142,6 +142,34 @@
   <media:content url="https://grunwald.github.io/grunwaldlab/news/pathogensurveillance/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
+  <title>Welcome, Hayden!</title>
+  <link>https://grunwald.github.io/grunwaldlab/news/hayden-johnson/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Please join us in welcoming <a href="https://scholar.google.com/citations?user=jqOiw_oAAAAJ">Dr.&nbsp;Hayden Johnson</a>, who has joined the Uehling and Grünwald labs as a <strong>postdoctoral scientist</strong>.</p>
+<p>Hayden completed his PhD in Biomedical Engineering at the University of Memphis. His research there ranged from applied metabolomics to developing machine learning methods for quantitative NMR spectroscopy.</p>
+<p>A passion for fungi led Hayden to study them on his own, and his interests include fungal biodiversity, metabolomics, symbiosis and insect-pathogenic (entomopathogenic) fungi. He joined the Uehling and Grünwald labs to combine his background in artificial intelligence and computational biology with his enthusiasm for mycology.</p>
+<p>His main project is developing computational tools that identify emerging pathogens from whole genome sequences.</p>
+<p>Outside the lab, Hayden enjoys foraging for mushrooms and playing soccer.</p>
+<p>Welcome, Hayden!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://grunwald.github.io/grunwaldlab/news/hayden-johnson/featured.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Hayden Johnson.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <guid>https://grunwald.github.io/grunwaldlab/news/hayden-johnson/</guid>
+  <pubDate>Tue, 03 Sep 2024 07:00:00 GMT</pubDate>
+  <media:content url="https://grunwald.github.io/grunwaldlab/news/hayden-johnson/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
   <title>Plantopia podcast interview with Matt Kasson</title>
   <link>https://grunwald.github.io/grunwaldlab/news/plantopia-podcast/</link>
   <description><![CDATA[ 
@@ -480,25 +508,6 @@
   <guid>https://grunwald.github.io/grunwaldlab/news/t-shirt/</guid>
   <pubDate>Tue, 23 Oct 2018 07:00:00 GMT</pubDate>
   <media:content url="https://grunwald.github.io/grunwaldlab/news/t-shirt/featured.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-  <title>Bill Fry retires</title>
-  <link>https://grunwald.github.io/grunwaldlab/news/fry/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p><a href="https://pppmb.cals.cornell.edu/people/william-fry"><strong>Bill Fry</strong></a>, my postdoctoral mentor, finally retired from Cornell’s SIPS. He hosted all his lab members for a memorable party. I learned a lot from Bill in terms of conducting research, project management, networking, service to our institutions and field, and how to conduct research. Thanks Bill, for your kind and deep mentorship.</p>
-<p><img src="https://grunwald.github.io/grunwaldlab/news/fry/featured.jpg" class="img-fluid"></p>
-<p><em>Image credit: NJ Grünwald</em></p>
-
-
-
- ]]></description>
-  <guid>https://grunwald.github.io/grunwaldlab/news/fry/</guid>
-  <pubDate>Sat, 11 Aug 2018 07:00:00 GMT</pubDate>
-  <media:content url="https://grunwald.github.io/grunwaldlab/news/fry/featured.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

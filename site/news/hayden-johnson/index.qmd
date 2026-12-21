@@ -1,0 +1,20 @@
+---
+title: "Welcome, Hayden!"
+date: 2024-09-03
+description: "Dr. Hayden Johnson joins the Uehling and Grünwald labs as a postdoc, bringing AI and computational biology to the identification of emerging pathogens."
+image: featured.jpg
+---
+
+Please join us in welcoming [Dr. Hayden Johnson](https://scholar.google.com/citations?user=jqOiw_oAAAAJ), who has joined the Uehling and Grünwald labs as a **postdoctoral scientist**.
+
+Hayden completed his PhD in Biomedical Engineering at the University of Memphis. His research there ranged from applied metabolomics to developing machine learning methods for quantitative NMR spectroscopy.
+
+A passion for fungi led Hayden to study them on his own, and his interests include fungal biodiversity, metabolomics, symbiosis and insect-pathogenic (entomopathogenic) fungi. He joined the Uehling and Grünwald labs to combine his background in artificial intelligence and computational biology with his enthusiasm for mycology.
+
+His main project is developing computational tools that identify emerging pathogens from whole genome sequences.
+
+Outside the lab, Hayden enjoys foraging for mushrooms and playing soccer.
+
+Welcome, Hayden!
+
+![Hayden Johnson.](featured.jpg){width=300}
