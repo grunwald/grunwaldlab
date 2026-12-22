@@ -7,7 +7,6 @@ subtitle: "Open-source tools from the lab — free to use, with tutorials. Sourc
 
 Our JavaScript widgets run in any web browser and power the R and Python packages below. The demos are live: zoom, pan, recolor by metadata and export images from each widget's menu. Together, the three widgets make up the interactive reports of the PathogenSurveillance pipeline.
 
-![A PathogenSurveillance report for 29 *Xanthomonas hortorum* samples: minimum spanning network, sample map and core-gene phylogeny.](images/pathogensurveillance-dashboard.jpg){.dashboard}
 
 ::: widget-demo
 ::: widget-head
@@ -145,7 +144,7 @@ Interactive maps of sample locations, with markers colored and sized by any meta
 A population genomic pipeline for pathogen identification, variant detection and biosurveillance. Takes raw short or long reads from prokaryotes and/or eukaryotes and produces interactive reports with phylogenies and minimum spanning networks.
 
 <div class="links">[Pipeline docs](https://nf-co.re/pathogensurveillance) [GitHub](https://github.com/nf-core/pathogensurveillance) [Preprint](https://doi.org/10.1101/2025.10.31.685798)</div>
-<div class="badges">![](https://img.shields.io/github/v/release/nf-core/pathogensurveillance) ![](https://img.shields.io/github/stars/nf-core/pathogensurveillance?style=social)</div>
+<div class="stats" data-tool="pathogensurveillance"></div>
 </div>
 :::
 
@@ -155,6 +154,7 @@ A population genomic pipeline for pathogen identification, variant detection and
 The browser library behind `heattree` and `heattree_py`: interactive, embeddable phylogenetic trees. Try it above.
 
 <div class="links">[Docs](https://grunwaldlab.github.io/heat-tree/) [GitHub](https://github.com/grunwaldlab/heat-tree) [Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC)</div>
+<div class="stats" data-tool="heat-tree"></div>
 :::
 
 ::: tool-card
@@ -163,6 +163,7 @@ The browser library behind `heattree` and `heattree_py`: interactive, embeddable
 Interactive minimum spanning networks for genomic data, with R and Python wrappers. Try it above.
 
 <div class="links">[GitHub](https://github.com/grunwaldlab/msnwidget) [R](https://github.com/grunwaldlab/msnwidgetR) [Python](https://github.com/grunwaldlab/msnwidget_py)</div>
+<div class="stats" data-tool="msnwidget"></div>
 :::
 
 ::: tool-card
@@ -171,6 +172,7 @@ Interactive minimum spanning networks for genomic data, with R and Python wrappe
 Interactive sample maps colored and sized by metadata, with pie-chart clustering. Try it above.
 
 <div class="links">[GitHub](https://github.com/grunwaldlab/meta-map-widget)</div>
+<div class="stats" data-tool="meta-map-widget"></div>
 :::
 
 ::: tool-card
@@ -179,7 +181,7 @@ Interactive sample maps colored and sized by metadata, with pie-chart clustering
 Population genetic analysis of clonal, partially clonal and sexual populations.
 
 <div class="links">[Paper](https://peerj.com/articles/281/) [Primer](https://grunwaldlab.github.io/Population_Genetics_in_R/) [GitHub](https://github.com/grunwaldlab/poppr) [News](https://grunwaldlab.github.io/poppr/)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/poppr) ![](https://cranlogs.r-pkg.org/badges/grand-total/poppr)</div>
+<div class="stats" data-tool="poppr"></div>
 :::
 
 ::: tool-card
@@ -188,7 +190,7 @@ Population genetic analysis of clonal, partially clonal and sexual populations.
 Quality control, manipulation and visualization of variant call format (VCF) data.
 
 <div class="links">[Paper](https://doi.org/10.1111/1755-0998.12549) [Docs](https://knausb.github.io/vcfR_documentation/) [GitHub](https://github.com/knausb/vcfR)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/vcfR) ![](https://cranlogs.r-pkg.org/badges/grand-total/vcfR)</div>
+<div class="stats" data-tool="vcfR"></div>
 :::
 
 ::: tool-card
@@ -197,7 +199,7 @@ Quality control, manipulation and visualization of variant call format (VCF) dat
 Heat-trees and tools for visualizing and manipulating microbiome community data.
 
 <div class="links">[Paper](https://doi.org/10.1371/journal.pcbi.1005404) [Docs](https://grunwaldlab.github.io/metacoder_documentation/) [GitHub](https://github.com/grunwaldlab/metacoder)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/metacoder) ![](https://cranlogs.r-pkg.org/badges/grand-total/metacoder)</div>
+<div class="stats" data-tool="metacoder"></div>
 :::
 
 ::: tool-card
@@ -206,7 +208,7 @@ Heat-trees and tools for visualizing and manipulating microbiome community data.
 Visualize, edit and export phylogenetic trees with an interactive viewer/editor.
 
 <div class="links">[Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC) [GitHub](https://github.com/grunwaldlab/heattree)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/heattree) ![](https://cranlogs.r-pkg.org/badges/grand-total/heattree)</div>
+<div class="stats" data-tool="heattree"></div>
 :::
 
 ::: tool-card
@@ -215,7 +217,7 @@ Visualize, edit and export phylogenetic trees with an interactive viewer/editor.
 The same interactive phylogenetic tree viewer/editor, for Python and Jupyter.
 
 <div class="links">[Paper](https://doi.org/10.1094/PHYTOFR-05-26-0055-SC) [GitHub](https://github.com/grunwaldlab/heattree_py)</div>
-<div class="badges">![](https://img.shields.io/pypi/v/heattree_py?label=pypi) ![](https://static.pepy.tech/badge/heattree_py)</div>
+<div class="stats" data-tool="heattree_py"></div>
 :::
 
 ::: tool-card
@@ -224,7 +226,7 @@ The same interactive phylogenetic tree viewer/editor, for Python and Jupyter.
 Design CRISPR-Cas and PCR-based diagnostic assays from whole genome or VCF data.
 
 <div class="links">[Paper](https://doi.org/10.1371/journal.pcbi.1012139) [GitHub](https://github.com/grunwaldlab/krisp)</div>
-<div class="badges">![](https://img.shields.io/pypi/v/KRISP?label=pypi) ![](https://static.pepy.tech/badge/KRISP)</div>
+<div class="stats" data-tool="krisp"></div>
 :::
 
 ::: tool-card
@@ -233,7 +235,7 @@ Design CRISPR-Cas and PCR-based diagnostic assays from whole genome or VCF data.
 Simultaneous analysis of multiplexed metabarcodes.
 
 <div class="links">[GitHub](https://github.com/grunwaldlab/demulticoder)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/demulticoder) ![](https://cranlogs.r-pkg.org/badges/grand-total/demulticoder)</div>
+<div class="stats" data-tool="demulticoder"></div>
 :::
 
 ::: tool-card
@@ -242,7 +244,7 @@ Simultaneous analysis of multiplexed metabarcodes.
 Classes and methods for hierarchical and taxonomic data (rOpenSci).
 
 <div class="links">[Paper](https://f1000research.com/articles/7-272/v1) [GitHub](https://github.com/ropensci/taxa)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/taxa) ![](https://cranlogs.r-pkg.org/badges/grand-total/taxa)</div>
+<div class="stats" data-tool="taxa"></div>
 :::
 
 ::: tool-card
@@ -251,7 +253,7 @@ Classes and methods for hierarchical and taxonomic data (rOpenSci).
 Predict candidate RxLR and CRN effectors in pathogen genomes.
 
 <div class="links">[Paper](https://doi.org/10.1094/MPMI-10-18-0279-TA) [GitHub](https://github.com/grunwaldlab/effectR)</div>
-<div class="badges">![](https://www.r-pkg.org/badges/version/effectR) ![](https://cranlogs.r-pkg.org/badges/grand-total/effectR)</div>
+<div class="stats" data-tool="effectR"></div>
 :::
 
 ::: tool-card
@@ -260,10 +262,44 @@ Predict candidate RxLR and CRN effectors in pathogen genomes.
 Import GenAlEx Excel data into `poppr`.
 
 <div class="links">[GitHub](https://github.com/grunwaldlab/popprxl)</div>
-<div class="badges">![](https://cranlogs.r-pkg.org/badges/grand-total/popprxl)</div>
+<div class="stats" data-tool="popprxl"></div>
 :::
 
 :::
+
+[Downloads, GitHub stars and citations (OpenAlex) are refreshed weekly.]{#stats-note .stats-note}
+
+```{=html}
+<script>
+(function () {
+  const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, "") + "M"
+                : n >= 1e4 ? Math.round(n / 1e3) + "k"
+                : n >= 1e3 ? (n / 1e3).toFixed(1).replace(/\.0$/, "") + "k"
+                : String(n);
+  const chip = (cls, icon, text, title) =>
+    `<span class="stat ${cls}" title="${title}"><i class="bi ${icon}" aria-hidden="true"></i>${text}</span>`;
+  fetch("files/tool-stats.json").then(r => r.ok ? r.json() : null).then(data => {
+    if (!data) return;
+    document.querySelectorAll(".stats[data-tool]").forEach(el => {
+      const s = data.tools[el.dataset.tool];
+      if (!s) return;
+      const parts = [];
+      if (s.version) parts.push(chip("ver", "bi-tag", "v" + s.version, "Latest release"));
+      if (s.downloads) parts.push(chip("dl", "bi-download", fmt(s.downloads),
+        (s.downloads_note || "Downloads") + ": " + s.downloads.toLocaleString()));
+      if (s.citations) parts.push(chip("cite", "bi-quote", fmt(s.citations) + " citations",
+        "Citations of the paper(s), from OpenAlex"));
+      if (s.stars) parts.push(chip("star", "bi-star", fmt(s.stars), "GitHub stars"));
+      el.innerHTML = parts.join("");
+    });
+    const note = document.getElementById("stats-note");
+    if (note && data.updated) note.textContent =
+      "Downloads (CRAN all time; PyPI last 6 months), GitHub stars and citations (OpenAlex), updated " +
+      new Date(data.updated + "T12:00").toLocaleDateString("en-US", {year: "numeric", month: "long", day: "numeric"}) + ".";
+  }).catch(() => {});
+})();
+</script>
+```
 
 ## Databases & web tools
 

@@ -103,7 +103,13 @@ code { color: $rust; background: rgba($rust, .07); }
   p { color: $muted; font-size: .95rem; margin: .6rem 0 .9rem; flex-grow: 1; }
   .links { display: flex; gap: .9rem; flex-wrap: wrap; font-size: .88rem; font-weight: 600;
     a { text-decoration: none; } }
-  .badges { margin-top: .7rem; img { height: 20px; margin: 0 .25rem .25rem 0; } }
+  .stats { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .7rem;
+    &:empty { display: none; }
+    .stat { display: inline-flex; align-items: center; gap: .3rem; font-size: .78rem; line-height: 1;
+      padding: .32rem .55rem; border-radius: 999px; background: #eef2ec; color: $forest; white-space: nowrap;
+      i { font-size: .8rem; opacity: .8; } }
+    .stat.cite { background: #f6e9e1; color: #8a3d1d; }
+    .stat.ver { background: transparent; border: 1px solid #d9ddd5; color: #555; } }
 }
 .tool-card.featured { grid-column: 1 / -1; display: grid; grid-template-columns: 220px 1fr; gap: 1.6rem; align-items: center;
   background: linear-gradient(120deg, #fff 60%, rgba($leaf,.12));
@@ -213,3 +219,5 @@ img.dashboard, .dashboard img { width: 100%; border-radius: 12px; border: 1px so
 
 /* Hanging indent for references (Publications page and cited-reference lists) */
 .pub p, div.csl-entry { padding-left: 1.5em; text-indent: -1.5em; }
+
+.stats-note { display: block; font-size: .82rem; color: #6b6b6b; margin: -.5rem 0 1.5rem; }
