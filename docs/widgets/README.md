@@ -22,6 +22,6 @@ options instead, falling back to OpenTopoMap when they are not given:
 - `tileUrl`: a Leaflet tile URL template
 - `tileAttribution`: the attribution HTML for those tiles
 
-The Software page uses the light gray CARTO Positron map. If the bundle is
+The Software page uses the standard OpenStreetMap tiles (no API key needed). If the bundle is
 rebuilt from upstream, re-apply this change (search for `const R=` in the
 bundle) or add the options upstream.

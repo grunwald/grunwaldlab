@@ -269,6 +269,7 @@ meta-map-widget
       metadataIdColumn: "AccessID",
     }, {
       colorBy: "State",
+      distanceCutoff: 12,   // merge genotypes within 12 calls so nodes show pie charts
       measure: { mode: "count", title: "Different genotype calls", unit: "genotype calls" },
     });
     await w.ready;
@@ -281,9 +282,9 @@ meta-map-widget
     el.innerHTML = "";
     PSMapWidget("demo-map", tsv, {
       minRadius: 6, maxRadius: 22, idColumns: ["sample_id"],
-      // Light gray base map (CARTO Positron) instead of the default topographic tiles
-      tileUrl: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-      tileAttribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+      // Standard OpenStreetMap base map (no API key), as in the metaMapWidgetR README
+      tileUrl: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      tileAttribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     });
   }
 
