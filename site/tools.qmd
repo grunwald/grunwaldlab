@@ -115,7 +115,12 @@ Interactive maps of sample locations, with markers colored and sized by any meta
     await load("widgets/meta-map-widget.iife.min.js");
     const tsv = await fetch("widgets/data/pathogensurveillance-test-samples.tsv").then(r => r.text());
     el.innerHTML = "";
-    PSMapWidget("demo-map", tsv, { minRadius: 6, maxRadius: 22, idColumns: ["sample_id"] });
+    PSMapWidget("demo-map", tsv, {
+      minRadius: 6, maxRadius: 22, idColumns: ["sample_id"],
+      // Light gray base map (CARTO Positron) instead of the default topographic tiles
+      tileUrl: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+      tileAttribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    });
   }
 
   const starters = { heattree: startHeatTree, msn: startMsn, map: startMap };
