@@ -6,7 +6,7 @@ csl: data/aps.csl
 reference-section-title: "Selected references"
 ---
 
-The lab is part of the USDA ARS Horticultural Crops Research Unit in Corvallis, Oregon, and affiliated with the Department of Botany and Plant Pathology at Oregon State University. We focus on how plant pathogens emerge and spread, and on building approaches to detect and characterize them.
+The lab is part of the USDA ARS Horticultural Crops Disease and Pest Management Research Unit in Corvallis, Oregon, and affiliated with the Department of Botany and Plant Pathology at Oregon State University. We focus on how plant pathogens emerge and spread, and on building approaches to detect and characterize them.
 
 ::: theme-block
 <div>

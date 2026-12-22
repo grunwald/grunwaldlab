@@ -8,7 +8,7 @@ title: "Contact"
 ## Get in touch
 
 **Niklaus J. Grünwald**<br>
-Horticultural Crops Research Unit<br>
+Horticultural Crops Disease and Pest Management Research Unit<br>
 USDA Agricultural Research Service<br>
 3420 NW Orchard Ave.<br>
 Corvallis, OR 97330, USA
@@ -23,6 +23,6 @@ Phone: +1 (541) 738-4049
 :::
 
 ::: {.column width="40%"}
-<iframe title="Map: USDA ARS Horticultural Crops Research Unit, Corvallis" width="100%" height="340" style="border:0;border-radius:14px" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-123.2950%2C44.5680%2C-123.2750%2C44.5800&amp;layer=mapnik&amp;marker=44.5740%2C-123.2850"></iframe>
+<iframe title="Map: USDA ARS Horticultural Crops Disease and Pest Management Research Unit, Corvallis" width="100%" height="340" style="border:0;border-radius:14px" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-123.2950%2C44.5680%2C-123.2750%2C44.5800&amp;layer=mapnik&amp;marker=44.5740%2C-123.2850"></iframe>
 :::
 ::::

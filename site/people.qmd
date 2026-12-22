@@ -77,7 +77,7 @@ Nik leads the lab's work on the ecology, evolution and genomics of emerging plan
 | Name | Degree | Current position |
 |---|---|---|
 | [Nick Cauldron](https://www.linkedin.com/in/nick-carleson-5a94746b/) (née Carleson) | PhD, Plant Pathology, 2023 | Postdoc, Brown University |
-| [Zach Foster](https://scholar.google.com/citations?user=A_KrMroAAAAJ) | PhD, Molecular & Cellular Biology, 2020 | Postdoc, USDA ARS HCRU |
+| [Zach Foster](https://scholar.google.com/citations?user=A_KrMroAAAAJ) | PhD, Molecular & Cellular Biology, 2020 | Postdoc, USDA ARS HCDPMRU |
 | [Shankar Shakya](https://scholar.google.com/citations?user=qlUOXgEAAAAJ) | PhD, Plant Pathology, 2019 | Data Scientist, Ball Horticultural |
 | [Javier Tabima](http://people.oregonstate.edu/~tabimaj/) | PhD, Plant Pathology, 2017 | Assistant Professor, Clark University |
 | [Zhian Kamvar](https://zkamvar.netlify.com/) | PhD, Plant Pathology, 2016 | Software Engineer, Imperial College |
