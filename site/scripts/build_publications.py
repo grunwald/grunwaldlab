@@ -16,6 +16,50 @@ ROOT = Path(__file__).resolve().parent.parent
 BIB = ROOT / "data" / "lab-biblio.bib"
 OUT = ROOT / "_publications-list.md"
 
+# Genera to italicize in titles (with their species epithets and abbreviations
+# such as "P. infestans"). Add a genus here if a new paper's title needs it.
+GENERA = """Phytophthora Pythium Globisporangium Phytopythium Aphanomyces Plasmopara
+Pseudoperonospora Peronospora Hyaloperonospora Bremia Saprolegnia Podosphaera
+Erysiphe Golovinomyces Botrytis Fusarium Sclerotinia Verticillium Cryphonectria
+Cryptostroma Sphaerulina Alternaria Colletotrichum Puccinia Penicillium Aspergillus
+Agrobacterium Rhizobium Rhodococcus Xanthomonas Pseudomonas Ralstonia Erwinia
+Pectobacterium Dickeya Clavibacter Rathayibacter Lonsdalea Streptomyces
+Stenotrophomonas Pseudoxanthomonas Solanum Rhododendron Viburnum Pieris Kalmia
+Camellia Arbutus Alnus Cornus Carica Humulus Rubus Cinnamomum Ipomoea Quercus
+Notholithocarpus Lithocarpus Umbellularia Vaccinium Fragaria Juglans Acer Pinus
+Pseudotsuga Taxus Fraxinus Nicotiana Arabidopsis""".split()
+
+# Lowercase words that can follow a genus but are not species epithets.
+NOT_EPITHETS = set("""and or in on of to the from with by for at as is are was were
+species spp sp clade subclade complex group genome genomes genomic diversity pathogen
+pathogens isolates isolate population populations challenge enable leaves leaf roots
+root stems damping blight rot disease diseases infection infections resistance
+communities community sequencing strains strain lineages lineage""".split())
+
+
+def italicize_taxa(title, open_tag="*", close_tag="*"):
+    """Italicize genus names, species epithets and abbreviated binomials."""
+    genera = "|".join(GENERA)
+    initials = "".join(sorted({g[0] for g in GENERA}))
+
+    def full(m):
+        out = open_tag + m.group(1)
+        if m.group(3) and m.group(3) not in NOT_EPITHETS:
+            out += m.group(2) + m.group(3)
+            return out + close_tag
+        return out + close_tag + (m.group(2) + m.group(3) if m.group(3) else "")
+
+    title = re.sub(r"\b(" + genera + r")\b(?:(\s+)([a-z]+))?", full, title)
+
+    def abbr(m):
+        if m.group(3) in NOT_EPITHETS:
+            return m.group(0)
+        return open_tag + m.group(1) + m.group(2) + m.group(3) + close_tag
+
+    title = re.sub(r"(?<![\w*>])([" + initials + r"]\.)(\s+)([a-z]{3,})\b", abbr, title)
+    return title
+
+
 # Names to bold (PI). Add lab members' family names here to highlight them too.
 HIGHLIGHT = {"grünwald", "grunwald"}
 
@@ -147,6 +191,7 @@ def main():
         for e in entries:
             title = clean(raw.get(e["id"], e.get("title"))).rstrip(".")
             title = re.sub(r"\\textit|\\emph|\\it\b", "", title).strip()
+            title = italicize_taxa(title)
             journal = clean(e.get("container-title"))
             vol = e.get("volume", "")
             page = re.sub(r"(?<=\d)\s*[-–]+\s*(?=\d)", "–", clean(e.get("page", "")))
@@ -171,7 +216,7 @@ def main():
         titles = raw_titles(bib.read_text(encoding="utf-8"))
         for it in items:
             if it["id"] in titles:
-                it["title"] = clean(titles[it["id"]])
+                it["title"] = italicize_taxa(clean(titles[it["id"]]), "<i>", "</i>")
             if it.get("DOI"):
                 it["DOI"] = doi_url(it["DOI"]).replace("https://doi.org/", "")
         bib.with_suffix(".json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
