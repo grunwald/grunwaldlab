@@ -65,7 +65,7 @@ Whole genome sequencing offers an organism-agnostic way to respond to new pathog
 :::
 
 ::: {.photo-strip .pair}
-![Nik Grünwald with an Oxford Nanopore MinION sequencer and flow cell. Portable long-read sequencing is a cornerstone of our pathogen surveillance work.](images/grunwald-minion.jpg)
+![Nik Grünwald with an Oxford Nanopore MinION sequencer and flow cell, 2014. Portable long-read sequencing is a cornerstone of our pathogen surveillance work.](images/grunwald-minion.jpg)
 
 ![A PathogenSurveillance report: minimum spanning network, sample map and core-gene phylogeny for *Xanthomonas hortorum*.](images/pathogensurveillance-dashboard.jpg)
 :::
@@ -105,11 +105,11 @@ Many *Phytophthora* species cause root rot and foliar blight of ornamental nurse
 :::
 
 ::: {.photo-strip .grid2}
-![Evaluating disease severity of different *Phytophthora* species on rhododendron in a controlled field experiment [@taylor2021growth].](images/rhododendron-field-inoculation.jpg)
+![Evaluating disease severity of different *Phytophthora* species on rhododendron in a controlled field experiment, 2008 [@taylor2021growth].](images/rhododendron-field-inoculation.jpg)
 
 ![Sampling for *Phytophthora* in an Oregon nursery.](images/nursery-survey.jpg)
 
 ![Rhododendron field planting affected by *Phytophthora* root rot.](images/rhododendron-field.jpg)
 
-![Viburnum root systems from an experiment on flooding and *Phytophthora* disease severity, laid out for assessment.](images/viburnum-flooding-roots.jpg)
+![Viburnum root systems from a 2007 experiment on flooding and *Phytophthora* disease severity, laid out for assessment.](images/viburnum-flooding-roots.jpg)
 :::
