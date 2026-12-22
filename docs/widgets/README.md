@@ -13,3 +13,15 @@ Example data:
 | meta-map-widget.iife.min.js | github.com/grunwaldlab/meta-map-widget (`npm run build`), v0.1.1 | fbd2980 | MIT |
 
 - `data/pathogensurveillance-test-samples.tsv` — the 10-sample bacterial test set from the PathogenSurveillance pipeline (via msnwidget notes); coordinates are illustrative.
+
+## Local change to meta-map-widget.iife.min.js
+
+The upstream bundle hard-codes OpenTopoMap tiles. This copy reads two optional
+options instead, falling back to OpenTopoMap when they are not given:
+
+- `tileUrl`: a Leaflet tile URL template
+- `tileAttribution`: the attribution HTML for those tiles
+
+The Software page uses the light gray CARTO Positron map. If the bundle is
+rebuilt from upstream, re-apply this change (search for `const R=` in the
+bundle) or add the options upstream.
