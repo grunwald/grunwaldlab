@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-02a848015a46a82822e0e4333522ae4a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-168fb85e787b1c8919359cae7a4de695.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-141c3171afe2e0f6303eb55baf901cff.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,9 +78,10 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Software, databases &amp; resources – Grünwald Lab">
 <meta property="og:description" content="Open-source tools from the lab — free to use, with tutorials. Source code on GitHub; data and code on OSF.">
-<meta property="og:image" content="https://grunwald.github.io/grunwaldlab/images/pathogensurveillance-dashboard.jpg">
+<meta property="og:image" content="https://grunwald.github.io/grunwaldlab/images/nf-core-logo.png">
 <meta property="og:site_name" content="Grünwald Lab">
-<meta property="og:image:height" content="772">
+<meta property="og:image:alt" content="nf-core">
+<meta property="og:image:height" content="417">
 <meta property="og:image:width" content="1600">
 </head>
 
@@ -172,12 +173,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="interactive-visualization" class="level2">
 <h2 data-anchor-id="interactive-visualization">Interactive visualization</h2>
 <p>Our JavaScript widgets run in any web browser and power the R and Python packages below. The demos are live: zoom, pan, recolor by metadata and export images from each widget’s menu. Together, the three widgets make up the interactive reports of the PathogenSurveillance pipeline.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/pathogensurveillance-dashboard.jpg" class="dashboard img-fluid figure-img"></p>
-<figcaption>A PathogenSurveillance report for 29 <em>Xanthomonas hortorum</em> samples: minimum spanning network, sample map and core-gene phylogeny.</figcaption>
-</figure>
-</div>
 <div class="widget-demo">
 <div class="widget-head">
 <div>
@@ -315,8 +310,8 @@ nf-core/pathogensurveillance
 <div class="links">
 <a href="https://nf-co.re/pathogensurveillance">Pipeline docs</a> <a href="https://github.com/nf-core/pathogensurveillance">GitHub</a> <a href="https://doi.org/10.1101/2025.10.31.685798">Preprint</a>
 </div>
-<div class="badges">
-<img src="https://img.shields.io/github/v/release/nf-core/pathogensurveillance.png" class="img-fluid"> <img src="https://img.shields.io/github/stars/nf-core/pathogensurveillance?style=social.png" class="img-fluid">
+<div class="stats" data-tool="pathogensurveillance">
+
 </div>
 </div>
 </div>
@@ -331,6 +326,9 @@ heat-tree
 <div class="links">
 <a href="https://grunwaldlab.github.io/heat-tree/">Docs</a> <a href="https://github.com/grunwaldlab/heat-tree">GitHub</a> <a href="https://doi.org/10.1094/PHYTOFR-05-26-0055-SC">Paper</a>
 </div>
+<div class="stats" data-tool="heat-tree">
+
+</div>
 </div>
 <div class="tool-card">
 <div class="tool-head">
@@ -342,6 +340,9 @@ msnwidget
 <p>Interactive minimum spanning networks for genomic data, with R and Python wrappers. Try it above.</p>
 <div class="links">
 <a href="https://github.com/grunwaldlab/msnwidget">GitHub</a> <a href="https://github.com/grunwaldlab/msnwidgetR">R</a> <a href="https://github.com/grunwaldlab/msnwidget_py">Python</a>
+</div>
+<div class="stats" data-tool="msnwidget">
+
 </div>
 </div>
 <div class="tool-card">
@@ -355,6 +356,9 @@ meta-map-widget
 <div class="links">
 <a href="https://github.com/grunwaldlab/meta-map-widget">GitHub</a>
 </div>
+<div class="stats" data-tool="meta-map-widget">
+
+</div>
 </div>
 <div class="tool-card">
 <div class="tool-head">
@@ -367,8 +371,8 @@ poppr
 <div class="links">
 <a href="https://peerj.com/articles/281/">Paper</a> <a href="https://grunwaldlab.github.io/Population_Genetics_in_R/">Primer</a> <a href="https://github.com/grunwaldlab/poppr">GitHub</a> <a href="https://grunwaldlab.github.io/poppr/">News</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/poppr.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/poppr.png" class="img-fluid">
+<div class="stats" data-tool="poppr">
+
 </div>
 </div>
 <div class="tool-card">
@@ -382,8 +386,8 @@ vcfR
 <div class="links">
 <a href="https://doi.org/10.1111/1755-0998.12549">Paper</a> <a href="https://knausb.github.io/vcfR_documentation/">Docs</a> <a href="https://github.com/knausb/vcfR">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/vcfR.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/vcfR.png" class="img-fluid">
+<div class="stats" data-tool="vcfR">
+
 </div>
 </div>
 <div class="tool-card">
@@ -397,8 +401,8 @@ metacoder
 <div class="links">
 <a href="https://doi.org/10.1371/journal.pcbi.1005404">Paper</a> <a href="https://grunwaldlab.github.io/metacoder_documentation/">Docs</a> <a href="https://github.com/grunwaldlab/metacoder">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/metacoder.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/metacoder.png" class="img-fluid">
+<div class="stats" data-tool="metacoder">
+
 </div>
 </div>
 <div class="tool-card">
@@ -412,8 +416,8 @@ heattree
 <div class="links">
 <a href="https://doi.org/10.1094/PHYTOFR-05-26-0055-SC">Paper</a> <a href="https://github.com/grunwaldlab/heattree">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/heattree.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/heattree.png" class="img-fluid">
+<div class="stats" data-tool="heattree">
+
 </div>
 </div>
 <div class="tool-card">
@@ -427,8 +431,8 @@ heattree_py
 <div class="links">
 <a href="https://doi.org/10.1094/PHYTOFR-05-26-0055-SC">Paper</a> <a href="https://github.com/grunwaldlab/heattree_py">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://img.shields.io/pypi/v/heattree_py?label=pypi.png" class="img-fluid"> <img src="https://static.pepy.tech/badge/heattree_py.png" class="img-fluid">
+<div class="stats" data-tool="heattree_py">
+
 </div>
 </div>
 <div class="tool-card">
@@ -442,8 +446,8 @@ krisp
 <div class="links">
 <a href="https://doi.org/10.1371/journal.pcbi.1012139">Paper</a> <a href="https://github.com/grunwaldlab/krisp">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://img.shields.io/pypi/v/KRISP?label=pypi.png" class="img-fluid"> <img src="https://static.pepy.tech/badge/KRISP.png" class="img-fluid">
+<div class="stats" data-tool="krisp">
+
 </div>
 </div>
 <div class="tool-card">
@@ -457,8 +461,8 @@ demulticoder
 <div class="links">
 <a href="https://github.com/grunwaldlab/demulticoder">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/demulticoder.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/demulticoder.png" class="img-fluid">
+<div class="stats" data-tool="demulticoder">
+
 </div>
 </div>
 <div class="tool-card">
@@ -472,8 +476,8 @@ taxa
 <div class="links">
 <a href="https://f1000research.com/articles/7-272/v1">Paper</a> <a href="https://github.com/ropensci/taxa">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/taxa.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/taxa.png" class="img-fluid">
+<div class="stats" data-tool="taxa">
+
 </div>
 </div>
 <div class="tool-card">
@@ -487,8 +491,8 @@ effectR
 <div class="links">
 <a href="https://doi.org/10.1094/MPMI-10-18-0279-TA">Paper</a> <a href="https://github.com/grunwaldlab/effectR">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://www.r-pkg.org/badges/version/effectR.png" class="img-fluid"> <img src="https://cranlogs.r-pkg.org/badges/grand-total/effectR.png" class="img-fluid">
+<div class="stats" data-tool="effectR">
+
 </div>
 </div>
 <div class="tool-card">
@@ -502,11 +506,41 @@ popprxl
 <div class="links">
 <a href="https://github.com/grunwaldlab/popprxl">GitHub</a>
 </div>
-<div class="badges">
-<img src="https://cranlogs.r-pkg.org/badges/grand-total/popprxl.png" class="img-fluid">
+<div class="stats" data-tool="popprxl">
+
 </div>
 </div>
 </div>
+<p><span id="stats-note" class="stats-note">Downloads, GitHub stars and citations (OpenAlex) are refreshed weekly.</span></p>
+<script>
+(function () {
+  const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, "") + "M"
+                : n >= 1e4 ? Math.round(n / 1e3) + "k"
+                : n >= 1e3 ? (n / 1e3).toFixed(1).replace(/\.0$/, "") + "k"
+                : String(n);
+  const chip = (cls, icon, text, title) =>
+    `<span class="stat ${cls}" title="${title}"><i class="bi ${icon}" aria-hidden="true"></i>${text}</span>`;
+  fetch("files/tool-stats.json").then(r => r.ok ? r.json() : null).then(data => {
+    if (!data) return;
+    document.querySelectorAll(".stats[data-tool]").forEach(el => {
+      const s = data.tools[el.dataset.tool];
+      if (!s) return;
+      const parts = [];
+      if (s.version) parts.push(chip("ver", "bi-tag", "v" + s.version, "Latest release"));
+      if (s.downloads) parts.push(chip("dl", "bi-download", fmt(s.downloads),
+        (s.downloads_note || "Downloads") + ": " + s.downloads.toLocaleString()));
+      if (s.citations) parts.push(chip("cite", "bi-quote", fmt(s.citations) + " citations",
+        "Citations of the paper(s), from OpenAlex"));
+      if (s.stars) parts.push(chip("star", "bi-star", fmt(s.stars), "GitHub stars"));
+      el.innerHTML = parts.join("");
+    });
+    const note = document.getElementById("stats-note");
+    if (note && data.updated) note.textContent =
+      "Downloads (CRAN all time; PyPI last 6 months), GitHub stars and citations (OpenAlex), updated " +
+      new Date(data.updated + "T12:00").toLocaleDateString("en-US", {year: "numeric", month: "long", day: "numeric"}) + ".";
+  }).catch(() => {});
+})();
+</script>
 </section>
 <section id="databases-web-tools" class="level2">
 <h2 data-anchor-id="databases-web-tools">Databases &amp; web tools</h2>

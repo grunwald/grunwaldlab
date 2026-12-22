@@ -1,0 +1,89 @@
+{
+ "tools": {
+  "demulticoder": {
+   "citations": 2,
+   "downloads": 9204,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 1,
+   "version": "0.1.2"
+  },
+  "effectR": {
+   "citations": 50,
+   "downloads": 27643,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 11,
+   "version": "1.0.2"
+  },
+  "heat-tree": {
+   "citations": 1,
+   "stars": 2
+  },
+  "heattree": {
+   "citations": 1,
+   "downloads": 1644,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 5,
+   "version": "0.3.1"
+  },
+  "heattree_py": {
+   "citations": 1,
+   "downloads": 108,
+   "downloads_note": "PyPI downloads, last 6 months",
+   "stars": 1,
+   "version": "0.1.0"
+  },
+  "krisp": {
+   "citations": 4,
+   "downloads": 403,
+   "downloads_note": "PyPI downloads, last 6 months",
+   "stars": 13,
+   "version": "0.1.6"
+  },
+  "meta-map-widget": {
+   "stars": 0
+  },
+  "metacoder": {
+   "citations": 864,
+   "downloads": 107812,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 149,
+   "version": "0.3.9"
+  },
+  "msnwidget": {
+   "stars": 0
+  },
+  "pathogensurveillance": {
+   "citations": 4,
+   "stars": 64,
+   "version": "1.1.0"
+  },
+  "poppr": {
+   "citations": 4777,
+   "downloads": 618613,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 75,
+   "version": "2.9.8"
+  },
+  "popprxl": {
+   "downloads": 24444,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 0,
+   "version": "0.1.4"
+  },
+  "taxa": {
+   "citations": 45,
+   "downloads": 88638,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 51,
+   "version": "0.4.4"
+  },
+  "vcfR": {
+   "citations": 1327,
+   "downloads": 594146,
+   "downloads_note": "CRAN downloads, all time",
+   "stars": 270,
+   "version": "1.16.0"
+  }
+ },
+ "updated": "2026-12-22"
+}
